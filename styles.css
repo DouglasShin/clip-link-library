@@ -1,0 +1,1265 @@
+/* Clip shared component foundation (from the previous design).
+   B Edition loads edition.css after this file: its product colors, typography,
+   layout and component overrides take precedence. See DESIGN.md. */
+
+/* ---------- 2.1 컬러 토큰 ---------- */
+:root{
+  --clip-color-blue-700:#285986;
+  --clip-color-blue-600:#3368A0;
+  --clip-color-blue-400:#66A3BF;
+  --clip-color-blue-200:#C8DFDB;
+  --clip-color-cream-100:#F2EFE7;
+
+  --clip-color-success:#2F7D63;
+  --clip-color-warning:#B7791F;
+  --clip-color-danger:#C94B4B;
+  --clip-color-favorite:#E5AE32;
+}
+
+:root,
+html[data-theme="light"]{
+  --clip-bg:#F4F7FA;
+  --clip-surface:#FFFFFF;
+  --clip-surface-subtle:#EEF4F7;
+  --clip-surface-hover:#E7F0F4;
+
+  --clip-text:#162231;
+  --clip-text-secondary:#4E6476;
+  --clip-text-muted:#6D8191;
+  --clip-text-on-primary:#FFFFFF;
+
+  --clip-border:#DBE6EC;
+  --clip-border-strong:#BFCFD8;
+
+  --clip-primary:#3368A0;
+  --clip-primary-hover:#285986;
+  --clip-primary-soft:#DCEBF2;
+  --clip-secondary:#66A3BF;
+  --clip-secondary-soft:#E7F1F3;
+
+  --clip-note-bg:#EAF3F6;
+
+  --clip-overlay:rgba(8,18,30,0.52);
+  --clip-focus-ring:rgba(51,104,160,0.30);
+
+  /* 사이드바 / 현재 위치 — 라이트는 기존 동작 유지 (DESIGN.md 4.4) */
+  --clip-sidebar-bg:var(--clip-surface);
+  --clip-nav-active-bg:var(--clip-primary);
+  --clip-nav-active-fg:var(--clip-text-on-primary);
+  --clip-nav-active-indicator:transparent;
+  --clip-thumb-chip:rgba(15,27,42,0.58);   /* 썸네일 위 즐겨찾기·선택 칩 배경 */
+  --clip-favorite-off:rgba(255,255,255,0.88);
+
+  --clip-shadow-none:none;
+  --clip-shadow-hover:0 8px 20px rgba(25,49,73,0.10);
+  --clip-shadow-modal:0 20px 52px rgba(9,22,36,0.24);
+  --clip-shadow-search:0 7px 22px rgba(30,61,87,0.06);
+}
+
+html[data-theme="dark"]{
+  /* DESIGN.md 2.1 다크 모드 · 7.1 블랙·중성 회색 체계
+     블루 계통은 배경·선택·태그·focus 어디에도 쓰지 않는다. */
+  --clip-bg:#0C0D0F;
+  --clip-surface:#16181C;
+  --clip-surface-subtle:#1C1F24;
+  --clip-surface-hover:#24282E;
+
+  --clip-text:#F1F2F4;
+  --clip-text-secondary:#C2C6CC;
+  --clip-text-muted:#8E959E;
+  --clip-text-on-primary:#111316;
+
+  --clip-border:#2A2E34;
+  --clip-border-strong:#3C424A;
+
+  --clip-primary:#E1E4E8;
+  --clip-primary-hover:#F3F4F6;
+  --clip-primary-soft:#30343A;
+  --clip-secondary:#AEB4BC;
+  --clip-secondary-soft:#25292F;
+  --clip-note-bg:#1C1F24;
+
+  --clip-sidebar-bg:#111316;
+  --clip-nav-active-bg:#30343A;
+  --clip-nav-active-fg:var(--clip-text);
+  --clip-nav-active-indicator:#E1E4E8;
+  --clip-thumb-chip:rgba(12,13,15,0.72);
+
+  /* 의미색 — 다크 전용 override (DESIGN.md 2.1 / 7.6) */
+  --clip-color-danger:#E06A6A;
+  --clip-color-favorite:#D7AD4A;
+  --clip-favorite-off:#8E959E;
+
+  --clip-overlay:rgba(0,0,0,0.64);
+  --clip-focus-ring:rgba(235,238,242,0.26);
+
+  --clip-shadow-hover:0 8px 22px rgba(0,0,0,0.20);
+  --clip-shadow-modal:0 22px 56px rgba(0,0,0,0.38);
+  --clip-shadow-search:0 7px 22px rgba(0,0,0,0.16);
+}
+
+/* ---------- 2.2 타이포 ---------- */
+:root{
+  --clip-font-ui:"Noto Sans KR", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --clip-font-number:"Space Grotesk", "Noto Sans KR", system-ui, sans-serif;
+
+  --clip-font-size-11:11px;
+  --clip-font-size-12:12px;
+  --clip-font-size-13:13px;
+  --clip-font-size-14:14px;
+  --clip-font-size-16:16px;
+  --clip-font-size-20:20px;
+  --clip-font-size-24:24px;
+
+  --clip-font-weight-regular:400;
+  --clip-font-weight-medium:500;
+  --clip-font-weight-bold:700;
+
+  --clip-line-tight:1.35;
+  --clip-line-normal:1.5;
+  --clip-line-relaxed:1.65;
+}
+
+/* ---------- 2.3 간격 ---------- */
+:root{
+  --clip-space-1:4px;  --clip-space-2:6px;  --clip-space-3:8px;
+  --clip-space-4:12px; --clip-space-5:16px; --clip-space-6:20px;
+  --clip-space-7:24px; --clip-space-8:32px; --clip-space-9:40px;
+  --clip-space-10:48px;
+}
+
+/* ---------- 2.4 radius ---------- */
+:root{
+  --clip-radius-xs:4px;
+  --clip-radius-sm:7px;
+  --clip-radius-md:10px;
+  --clip-radius-lg:14px;
+  --clip-radius-xl:18px;
+  --clip-radius-round:999px;
+}
+
+/* ---------- 2.6 레이아웃 ---------- */
+:root{
+  --clip-content-max:1760px;
+  --clip-page-gutter:clamp(24px, 2vw, 40px);
+  --clip-sidebar-width:236px;
+  --clip-layout-gap:24px;
+  --clip-card-min-width:230px;
+  --clip-card-gap:14px;
+  --clip-card-body-height:132px;
+  --clip-control-height:42px;
+}
+
+/* ============================================================
+   기본
+   ============================================================ */
+*{ box-sizing:border-box; }
+html,body{ margin:0; }
+/* 7.2 — 목록 길이가 달라져도 세로 스크롤바 때문에 본문이 좌우로 움직이지 않게 */
+html{ scrollbar-gutter:stable; }
+@supports not (scrollbar-gutter: stable){ html{ overflow-y:scroll; } }
+body{
+  background:var(--clip-bg);
+  color:var(--clip-text);
+  font-family:var(--clip-font-ui);
+  font-size:var(--clip-font-size-14);
+  font-weight:var(--clip-font-weight-regular);
+  line-height:var(--clip-line-normal);
+  -webkit-font-smoothing:antialiased;
+}
+button,input,select,textarea{ font:inherit; color:inherit; }
+button{ cursor:pointer; }
+a{ color:inherit; text-decoration:none; }   /* UA 기본 링크 파랑 제거 */
+.clip-num{ font-family:var(--clip-font-number); }
+:focus-visible{ outline:3px solid var(--clip-focus-ring); outline-offset:2px; }
+svg{ flex:0 0 auto; }
+/* 모든 아이콘은 icons.js 의 icon() 이 만드는 .clip-icon 하나로 통일한다 (DESIGN.md 4.3) */
+.clip-icon{ width:16px; height:16px; flex:0 0 auto; }
+.is-mobile-only{ display:none !important; }
+[hidden]{ display:none !important; }
+@media(prefers-reduced-motion:reduce){ *{ transition:none !important; animation:none !important; } }
+
+/* ============================================================
+   셸 / 레이아웃
+   ============================================================ */
+.clip-shell{
+  width:100%;
+  max-width:var(--clip-content-max);
+  margin-inline:auto;
+  background:var(--clip-bg);
+  min-height:100vh;
+}
+.clip-layout{
+  display:grid;
+  grid-template-columns:var(--clip-sidebar-width) minmax(0,1fr);
+}
+
+/* ---------- 사이드바 (ISSUE-003 최종 규격) ----------
+   1) 상단 기본 탐색  2) 스크롤 폴더 영역  3) 하단 고정(휴지통·설정) */
+.clip-side{
+  background:var(--clip-sidebar-bg);
+  border-right:1px solid var(--clip-border);
+  padding:24px 14px;
+  display:flex;
+  flex-direction:column;
+  position:sticky;
+  top:0;
+  height:100vh;
+  min-height:0;
+  overflow:hidden;
+}
+.clip-brand{
+  display:flex; align-items:center; gap:10px;
+  padding:0 10px 25px;
+  font-size:var(--clip-font-size-20);
+  font-weight:var(--clip-font-weight-medium);
+  letter-spacing:-.03em;
+  flex:0 0 auto;
+}
+.clip-mark{
+  width:30px; height:30px; border-radius:9px;
+  background:var(--clip-primary);
+  display:grid; place-items:center;
+  color:var(--clip-text-on-primary);
+  flex:0 0 auto;
+}
+.clip-mark .clip-icon{ width:17px; height:17px; }
+
+/* 그룹 행 42px · 하위 폴더 행 34px · 하위 들여쓰기 26px */
+.clip-nav{
+  display:flex; align-items:center; gap:10px;
+  width:100%; min-height:42px;
+  border:0; border-radius:var(--clip-radius-md);
+  background:transparent;
+  color:var(--clip-text-muted);
+  padding:0 11px;
+  text-align:left;
+  position:relative;
+  flex:0 0 auto;
+}
+.clip-nav:hover{ background:var(--clip-surface-subtle); color:var(--clip-text); }
+.clip-nav.is-active{ background:var(--clip-nav-active-bg); color:var(--clip-nav-active-fg); }
+.clip-nav.is-active .clip-count{ color:var(--clip-nav-active-fg); }
+/* 밝은 버튼으로 채우지 않고 왼쪽 표시선으로 현재 위치를 알린다 (라이트는 transparent) */
+.clip-nav.is-active::before{
+  content:""; position:absolute;
+  left:0; top:8px; bottom:8px; width:2px;
+  border-radius:2px;
+  background:var(--clip-nav-active-indicator);
+}
+.clip-nav .clip-icon{ width:17px; height:17px; }
+.clip-nav[data-state="drop-target"]{
+  background:var(--clip-primary-soft);
+  box-shadow:inset 0 0 0 1px var(--clip-primary);
+  color:var(--clip-text);
+}
+.clip-nav[data-state="dragging"]{ opacity:.45; }
+.clip-nav.insert-before{ box-shadow:inset 0 3px 0 -1px var(--clip-primary); }
+.clip-nav.insert-after{ box-shadow:inset 0 -3px 0 -1px var(--clip-primary); }
+
+.clip-nav.is-sub{ min-height:34px; padding-left:26px; }
+.clip-nav.is-group{ min-height:42px; }
+
+/* 휴지통 — 기본은 danger 아님, hover/활성에서만 */
+.clip-nav.is-trash:hover{ background:var(--clip-surface-hover); color:var(--clip-color-danger); }
+.clip-nav.is-trash.is-active{ background:var(--clip-color-danger); color:var(--clip-text-on-primary); }
+
+.clip-nav-label{ flex:1 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; outline:none; }
+.clip-nav-label[contenteditable="true"]{ box-shadow:0 0 0 2px var(--clip-focus-ring); border-radius:var(--clip-radius-xs); }
+.clip-count{
+  margin-left:auto;
+  font-size:var(--clip-font-size-12);
+  font-family:var(--clip-font-number);
+  font-variant-numeric:tabular-nums;
+  color:var(--clip-text-muted);
+  flex:0 0 auto;
+  width:22px;
+  text-align:right;
+  overflow:hidden; white-space:nowrap;
+  position:relative;
+  z-index:3;
+}
+.clip-count + .clip-nav-more-btn{ margin-left:0; }
+.clip-swatch{ width:8px; height:8px; border-radius:3px; flex:0 0 auto; }
+.clip-swatch.is-empty{ background:transparent; border:1px dashed var(--clip-text-muted); }
+
+/* chevron 은 접기/펼치기 전용 */
+.clip-nav-toggle{
+  width:20px; height:20px; margin-left:-6px;
+  border:0; background:none; color:inherit;
+  display:inline-flex; align-items:center; justify-content:center;
+  border-radius:var(--clip-radius-xs); flex:0 0 auto;
+}
+.clip-nav-toggle .clip-icon{ width:16px; height:16px; transition:transform .15s ease; }
+.clip-nav-toggle:hover{ background:var(--clip-surface-hover); }
+.clip-group-block.is-collapsed .clip-nav-toggle .clip-icon{ transform:rotate(-90deg); }
+.clip-group-block.is-collapsed .clip-group-sub{ display:none; }
+
+/* 폴더 이름 수정·삭제 — 데스크톱 직접 조작 (DESIGN.md 7.3)
+   숫자 앞에 absolute 로 겹쳐 나타나므로 개수 위치를 밀지 않는다. */
+.clip-folder-actions{
+  display:none;                       /* 761px 이상에서만 사용 */
+  position:absolute;
+  right:37px;                         /* 좌우 padding 11 + 개수 22 + 4 */
+  top:0; bottom:0;
+  align-items:center;
+  gap:1px;
+  padding-left:18px;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .12s;
+  z-index:2;
+  background:linear-gradient(to right, transparent 0, var(--clip-sidebar-bg) 18px);
+}
+.clip-folder-action{
+  width:24px; height:24px;
+  border:0; border-radius:var(--clip-radius-xs);
+  background:transparent;
+  color:var(--clip-text-muted);
+  padding:0;
+  display:grid; place-items:center;
+}
+.clip-folder-action .clip-icon{ width:14px; height:14px; }
+.clip-folder-action:hover,
+.clip-folder-action:focus-visible{ background:var(--clip-surface-hover); color:var(--clip-text); }
+.clip-folder-action.is-delete:hover,
+.clip-folder-action.is-delete:focus-visible{ color:var(--clip-color-danger); }
+
+/* 인라인 이름 수정 */
+.clip-rename{
+  flex:1 1 auto; min-width:0;
+  height:25px;
+  border:1px solid var(--clip-border-strong);
+  border-radius:5px;
+  background:var(--clip-surface-subtle);
+  color:var(--clip-text);
+  padding:0 6px;
+  outline:none;
+}
+.clip-rename:focus{ box-shadow:0 0 0 3px var(--clip-focus-ring); }
+
+/* 항상 보이는 … 메뉴 버튼 (760px 이하 전용) */
+.clip-nav-more-btn{
+  width:32px; height:32px;
+  border:0; background:none;
+  color:var(--clip-text-muted);
+  border-radius:var(--clip-radius-sm);
+  display:inline-flex; align-items:center; justify-content:center;
+  padding:0; flex:0 0 auto;
+  margin-right:-6px;
+}
+.clip-nav-more-btn:hover,
+.clip-nav-more-btn:focus-visible{ background:var(--clip-surface-hover); color:var(--clip-text); }
+.clip-nav.is-active .clip-nav-more-btn{ color:var(--clip-text-on-primary); }
+.clip-nav.is-active .clip-nav-more-btn:hover{ background:var(--clip-primary-hover); }
+
+/* 761px 이상 — hover / focus-within 에서만 연필·휴지통 노출 (DESIGN.md 7.3) */
+@media(min-width:761px){
+  .clip-nav .clip-nav-more-btn{ display:none; }
+  .clip-folder-actions{ display:flex; }
+  .clip-nav:hover .clip-folder-actions,
+  .clip-nav:focus-within .clip-folder-actions{ opacity:1; pointer-events:auto; }
+  /* gradient 는 현재 행 배경과 이어져야 한다 */
+  .clip-nav:hover .clip-folder-actions{
+    background:linear-gradient(to right, transparent 0, var(--clip-surface-subtle) 18px);
+  }
+  .clip-nav.is-active .clip-folder-actions,
+  .clip-nav.is-active:hover .clip-folder-actions,
+  .clip-nav.is-active:focus-within .clip-folder-actions{
+    background:linear-gradient(to right, transparent 0, var(--clip-nav-active-bg) 18px);
+  }
+  .clip-nav.is-active .clip-folder-action{ color:var(--clip-nav-active-fg); }
+}
+
+/* + 새 폴더 — 점선 박스 없이 투명 텍스트 버튼 */
+.clip-add-folder{
+  width:100%; min-height:34px;
+  border:0; border-radius:var(--clip-radius-md);
+  background:transparent; color:var(--clip-text-muted);
+  font-size:var(--clip-font-size-12);
+  display:flex; align-items:center; gap:var(--clip-space-2);
+  padding:0 11px 0 26px;
+  text-align:left;
+}
+.clip-add-folder:hover{ background:var(--clip-surface-subtle); color:var(--clip-primary); }
+.clip-add-folder .clip-icon{ width:14px; height:14px; }
+
+/* 1) 상단 · 2) 스크롤 · 3) 하단 고정 */
+.clip-side-primary{ display:flex; flex-direction:column; flex:0 0 auto; }
+.clip-side-drawer{ display:flex; flex-direction:column; flex:1 1 auto; min-height:0; }
+.clip-drawer-scroll{ flex:1 1 auto; min-height:0; overflow-y:auto; scrollbar-width:thin; }
+.clip-side-folders{ display:flex; flex-direction:column; }
+.clip-side-bottom{ flex:0 0 auto; padding-top:var(--clip-space-3); }
+.clip-side-more{ display:none; }
+.clip-drawer-backdrop{ display:none; position:fixed; inset:0; z-index:890; background:var(--clip-overlay); }
+.clip-drawer-head{ display:none; }
+
+/* ---------- 메인 ---------- */
+.clip-main{ min-width:0; width:100%; padding:26px var(--clip-page-gutter) 54px; }
+/* 7.2 — 모든 route 가 같은 컨테이너를 쓴다. route별 max-width/margin/padding 금지 */
+.clip-main-inner{ width:100%; min-width:0; }
+.clip-toolbar,
+.clip-filter-row,
+.clip-select-bar,
+.clip-list-header,
+.clip-capture,
+#cards,
+.clip-card-grid{ width:100%; min-width:0; }
+.clip-top{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:18px; margin-bottom:var(--clip-layout-gap);
+}
+.clip-page-title{
+  font-size:var(--clip-font-size-24);
+  font-weight:var(--clip-font-weight-medium);
+  letter-spacing:-.035em;
+  margin:0;
+}
+.clip-page-sub{
+  color:var(--clip-text-muted);
+  font-size:var(--clip-font-size-13);
+  margin-top:3px;
+}
+.clip-add{
+  display:inline-flex; align-items:center; justify-content:center; gap:7px;
+  height:40px; border:0; border-radius:var(--clip-radius-md);
+  background:var(--clip-primary); color:var(--clip-text-on-primary);
+  padding:0 15px; white-space:nowrap;
+}
+.clip-add:hover{ background:var(--clip-primary-hover); }
+.clip-add:disabled{ opacity:.45; pointer-events:none; }
+.clip-add svg{ width:16px; height:16px; }
+
+/* ============================================================
+   홈
+   ============================================================ */
+.clip-library{ display:none; }
+.clip-app[data-view="library"] .clip-home{ display:none; }
+.clip-app[data-view="library"] .clip-library{ display:block; }
+
+.clip-home-search{
+  display:flex; align-items:center; gap:11px;
+  max-width:760px; height:50px;
+  background:var(--clip-surface);
+  border:1px solid var(--clip-border);
+  border-radius:13px;
+  padding:0 15px;
+  box-shadow:var(--clip-shadow-search);
+}
+.clip-home-search:focus-within{ border-color:var(--clip-primary); }
+.clip-home-search svg{ width:18px; height:18px; color:var(--clip-text-muted); }
+.clip-home-search input{
+  width:100%; min-width:0; border:0; outline:0;
+  background:transparent; color:var(--clip-text);
+}
+.clip-home-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1.5fr) minmax(260px,.7fr);
+  gap:22px; margin-top:30px;
+}
+.clip-home-grid > div{ min-width:0; }
+.clip-block-title{
+  display:flex; align-items:center; justify-content:space-between;
+  margin:0 0 13px;
+  font-size:15px; font-weight:var(--clip-font-weight-medium);
+}
+.clip-block-title span{
+  font-size:var(--clip-font-size-12);
+  color:var(--clip-text-muted);
+  font-weight:var(--clip-font-weight-regular);
+}
+.clip-quick-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:var(--clip-space-4);
+}
+.clip-quick{
+  display:grid; grid-template-columns:116px minmax(0,1fr);
+  height:116px;
+  background:var(--clip-surface);
+  border:1px solid var(--clip-border);
+  border-radius:13px;
+  overflow:hidden;
+  text-align:left; color:var(--clip-text);
+  padding:0;
+  text-decoration:none;
+}
+.clip-quick:hover{ border-color:var(--clip-secondary); }
+.clip-quick-thumb{
+  position:relative; overflow:hidden;
+  background:var(--clip-secondary-soft);
+  display:flex; align-items:center; justify-content:center;
+}
+.clip-quick-thumb img{ width:100%; height:100%; object-fit:cover; display:block; }
+.clip-quick-thumb .clip-fallback-icon{ width:22px; height:22px; color:var(--clip-secondary); }
+.clip-quick-body{ padding:14px; min-width:0; display:flex; flex-direction:column; }
+.clip-quick-name{
+  font-weight:var(--clip-font-weight-medium);
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+.clip-quick .clip-tag{
+  max-width:96px;
+  white-space:nowrap; overflow:hidden;
+  margin-top:var(--clip-space-2);
+}
+.clip-quick-meta{
+  margin-top:auto;
+  color:var(--clip-text-muted);
+  font-size:var(--clip-font-size-12);
+}
+.clip-inbox{
+  background:var(--clip-surface);
+  border:1px solid var(--clip-border);
+  border-radius:var(--clip-radius-lg);
+  padding:18px;
+}
+.clip-inbox-row{
+  display:flex; align-items:center; gap:var(--clip-space-4);
+  padding:var(--clip-space-4) 0;
+  border-bottom:1px solid var(--clip-border);
+  width:100%; border-left:0; border-right:0; border-top:0;
+  background:none; text-align:left;
+}
+.clip-inbox-row:last-child{ border-bottom:0; }
+.clip-inbox-icon{
+  width:34px; height:34px; border-radius:var(--clip-radius-md);
+  background:var(--clip-primary-soft); color:var(--clip-primary);
+  display:grid; place-items:center; flex:0 0 auto;
+}
+.clip-inbox-icon svg{ width:16px; height:16px; }
+.clip-inbox-row b{ display:block; font-size:var(--clip-font-size-13); font-weight:var(--clip-font-weight-medium); }
+.clip-inbox-row small{ color:var(--clip-text-muted); font-size:var(--clip-font-size-12); }
+
+/* ============================================================
+   보관함 툴바
+   ============================================================ */
+.clip-capture{
+  display:flex; align-items:center; gap:10px;
+  background:var(--clip-surface);
+  border:1px dashed var(--clip-secondary);
+  border-radius:13px;
+  padding:11px 12px;
+  margin-bottom:var(--clip-card-gap);
+}
+.clip-capture svg{ width:18px; height:18px; color:var(--clip-primary); }
+.clip-capture input{
+  flex:1; min-width:0; border:0; outline:0;
+  background:transparent; color:var(--clip-text);
+}
+.clip-capture[data-state="flash"],
+.clip-capture.flash{ border-color:var(--clip-primary); background:var(--clip-primary-soft); }
+.clip-compact-add{
+  height:34px; border:0; border-radius:var(--clip-radius-sm);
+  padding:0 12px;
+  background:var(--clip-primary); color:var(--clip-text-on-primary);
+}
+.clip-compact-add:hover{ background:var(--clip-primary-hover); }
+.clip-capture-ghost{
+  height:34px; border:1px solid var(--clip-border);
+  border-radius:var(--clip-radius-sm); padding:0 12px;
+  background:var(--clip-surface); color:var(--clip-text-muted);
+  font-size:var(--clip-font-size-12); white-space:nowrap;
+}
+.clip-capture-ghost:hover{ border-color:var(--clip-border-strong); color:var(--clip-text); }
+
+.clip-toolbar{
+  display:grid;
+  grid-template-columns:minmax(220px,1fr) auto auto auto auto;
+  gap:var(--clip-space-3);
+  margin-bottom:var(--clip-space-3);
+}
+.clip-searchbox{
+  height:var(--clip-control-height);
+  display:flex; align-items:center; gap:9px;
+  background:var(--clip-surface);
+  border:1px solid var(--clip-border);
+  border-radius:var(--clip-radius-md);
+  padding:0 12px;
+  min-width:0;
+}
+.clip-searchbox:hover{ border-color:var(--clip-border-strong); }
+.clip-searchbox:focus-within{ border-color:var(--clip-primary); }
+.clip-searchbox svg{ width:16px; height:16px; color:var(--clip-text-muted); }
+.clip-searchbox input{
+  border:0; outline:0; background:transparent; color:var(--clip-text);
+  min-width:0; width:100%;
+}
+.clip-search-clear{
+  width:24px; height:24px; border:0; background:none;
+  color:var(--clip-text-muted); border-radius:var(--clip-radius-xs);
+  display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto;
+}
+.clip-search-clear:hover{ background:var(--clip-surface-hover); color:var(--clip-text); }
+.clip-search-clear svg{ width:14px; height:14px; }
+
+.clip-select{
+  height:var(--clip-control-height);
+  border:1px solid var(--clip-border);
+  border-radius:var(--clip-radius-md);
+  background:var(--clip-surface); color:var(--clip-text);
+  padding:0 10px;
+}
+.clip-select:hover{ border-color:var(--clip-border-strong); }
+.clip-view-buttons{
+  display:flex; height:var(--clip-control-height);
+  background:var(--clip-surface);
+  border:1px solid var(--clip-border);
+  border-radius:var(--clip-radius-md);
+  padding:3px;
+}
+.clip-icon-button{
+  width:34px; border:0; border-radius:var(--clip-radius-sm);
+  background:transparent; color:var(--clip-text-muted);
+  display:inline-flex; align-items:center; justify-content:center;
+}
+.clip-icon-button:hover{ background:var(--clip-surface-hover); color:var(--clip-text); }
+.clip-icon-button.is-active{ background:var(--clip-primary-soft); color:var(--clip-primary); }
+.clip-icon-button svg{ width:16px; height:16px; }
+.clip-tool-button{
+  width:var(--clip-control-height); height:var(--clip-control-height);
+  border:1px solid var(--clip-border); border-radius:var(--clip-radius-md);
+  background:var(--clip-surface); color:var(--clip-text-muted);
+  display:inline-flex; align-items:center; justify-content:center;
+}
+.clip-tool-button:hover{ border-color:var(--clip-border-strong); color:var(--clip-text); }
+.clip-tool-button.is-active{ border-color:var(--clip-primary); background:var(--clip-primary-soft); color:var(--clip-primary); }
+.clip-tool-button svg{ width:17px; height:17px; }
+
+.clip-filter-row{
+  display:flex; align-items:center; gap:7px; flex-wrap:wrap;
+  margin:13px 0 18px;
+}
+.clip-filter-row svg{ width:15px; height:15px; color:var(--clip-text-muted); }
+.clip-filter{
+  border:0; border-radius:var(--clip-radius-sm);
+  background:var(--clip-primary-soft); color:var(--clip-primary);
+  padding:5px 10px; font-size:var(--clip-font-size-12);
+  max-width:180px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+}
+.clip-filter.is-active{ background:var(--clip-primary); color:var(--clip-text-on-primary); }
+.clip-filter-more{
+  border:0; background:none; color:var(--clip-text-muted);
+  font-size:var(--clip-font-size-12); padding:5px 6px; white-space:nowrap;
+}
+.clip-filter-more:hover{ color:var(--clip-primary); }
+
+.clip-list-header{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:var(--clip-space-4);
+  margin:18px 0 var(--clip-space-4);
+}
+.clip-list-header h3{ font-size:var(--clip-font-size-16); margin:0; font-weight:var(--clip-font-weight-bold); }
+.clip-list-header span{ font-size:var(--clip-font-size-12); color:var(--clip-text-muted); font-family:var(--clip-font-number); }
+
+/* 일괄 선택 바 */
+.clip-select-bar{
+  display:flex; align-items:center; gap:var(--clip-space-3);
+  background:var(--clip-surface);
+  border:1px solid var(--clip-border-strong);
+  border-radius:var(--clip-radius-md);
+  padding:var(--clip-space-3) var(--clip-space-4);
+  margin-bottom:var(--clip-space-4);
+  font-size:var(--clip-font-size-13);
+}
+.clip-select-actions{ margin-left:auto; display:flex; gap:var(--clip-space-3); flex-wrap:wrap; }
+.clip-select-actions button{
+  height:32px; padding:0 12px; border-radius:var(--clip-radius-sm);
+  border:1px solid var(--clip-border); background:var(--clip-surface);
+  color:var(--clip-text); font-size:var(--clip-font-size-12);
+}
+.clip-select-actions button:hover{ background:var(--clip-surface-hover); }
+.clip-select-actions button.is-danger:hover{ border-color:var(--clip-color-danger); color:var(--clip-color-danger); }
+
+/* 안내 배너 */
+.clip-hint{
+  font-size:var(--clip-font-size-12);
+  color:var(--clip-text-muted);
+  background:var(--clip-surface);
+  border:1px solid var(--clip-border);
+  border-radius:var(--clip-radius-md);
+  padding:var(--clip-space-3) var(--clip-space-4);
+  margin-bottom:var(--clip-space-4);
+  display:flex; align-items:center; justify-content:space-between; gap:var(--clip-space-4);
+}
+
+/* ============================================================
+   그룹 / 카드 그리드
+   ============================================================ */
+.clip-group{ margin-bottom:26px; border-radius:var(--clip-radius-lg); }
+.clip-group[data-state="drop-target"]{
+  background:var(--clip-primary-soft);
+  box-shadow:0 0 0 6px var(--clip-primary-soft);
+}
+.clip-group-head{
+  display:flex; align-items:center; gap:9px;
+  margin:0 0 var(--clip-space-4);
+}
+.clip-group-head h4{ margin:0; font-size:var(--clip-font-size-14); font-weight:var(--clip-font-weight-bold); }
+.clip-group-head .clip-count{ margin-left:0; }
+.clip-section{ margin-bottom:var(--clip-space-8); }
+.clip-section-head{
+  display:flex; align-items:center; gap:var(--clip-space-3);
+  font-size:var(--clip-font-size-16); font-weight:var(--clip-font-weight-bold);
+  margin:0 0 var(--clip-space-5);
+  padding-bottom:var(--clip-space-3);
+  border-bottom:1px solid var(--clip-border);
+}
+.clip-section-head .clip-dot{ width:10px; height:10px; border-radius:50%; flex:0 0 auto; }
+.clip-section-head svg{ width:18px; height:18px; color:var(--clip-text-muted); }
+.clip-section-head .clip-count{ margin-left:0; }
+
+.clip-card-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(var(--clip-card-min-width),1fr));
+  gap:var(--clip-card-gap);
+}
+.clip-card{
+  background:var(--clip-surface);
+  border:1px solid var(--clip-border);
+  border-radius:var(--clip-radius-lg);
+  overflow:hidden;
+  display:flex; flex-direction:column;
+  color:var(--clip-text);
+  position:relative;
+  min-width:0;
+  transition:border-color .12s, box-shadow .12s;
+}
+.clip-card:hover{ border-color:var(--clip-border-strong); box-shadow:var(--clip-shadow-hover); }
+.clip-card:focus-visible{ outline:3px solid var(--clip-focus-ring); outline-offset:2px; }
+.clip-card.is-selected{ outline:2px solid var(--clip-primary); outline-offset:-1px; }
+.clip-card[data-state="dragging"]{ opacity:.5; }
+
+/* 썸네일 — 16:9 고정 */
+.clip-card-thumb{
+  aspect-ratio:16/9;
+  flex:0 0 auto;
+  min-height:0;
+  background:var(--clip-secondary-soft);
+  position:relative;
+  overflow:hidden;
+  display:block;
+}
+img.clip-thumb-img{
+  position:absolute; inset:0;
+  width:100%; height:100%;
+  object-fit:cover; display:block;
+}
+[data-thumb="ok"] .clip-thumb-fallback{ display:none; }
+[data-thumb]:not([data-thumb="ok"]) .clip-thumb-img{ display:none; }
+.clip-thumb-fallback{
+  pointer-events:none;
+  position:absolute; inset:0;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  gap:var(--clip-space-2);
+  background:var(--clip-secondary-soft);
+  color:var(--clip-text-muted);
+  font-size:var(--clip-font-size-12);
+  padding:0 var(--clip-space-4);
+}
+.clip-thumb-fallback img{
+  width:32px; height:32px; border-radius:var(--clip-radius-sm);
+  background:var(--clip-surface); padding:var(--clip-space-2);
+  object-fit:contain;
+}
+.clip-thumb-fallback svg{ width:22px; height:22px; color:var(--clip-secondary); }
+.clip-thumb-fallback span{
+  max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+}
+.clip-card-thumb .clip-open{
+  position:absolute; inset:0;
+  color:#fff;
+  display:flex; align-items:center; justify-content:center;
+  background:rgba(0,0,0,0);
+  transition:background .15s;
+}
+.clip-card-thumb:hover .clip-open{ background:var(--clip-overlay); }
+.clip-open svg{ width:34px; height:34px; color:#fff; opacity:0; transition:opacity .15s; }
+.clip-card-thumb:hover .clip-open svg{ opacity:1; }
+
+.clip-fav{
+  position:absolute; right:9px; top:9px;
+  width:32px; height:32px;
+  border:0; border-radius:50%;
+  background:var(--clip-thumb-chip);
+  color:var(--clip-favorite-off);
+  display:grid; place-items:center;
+  z-index:2;
+}
+/* DESIGN.md 7.4 — 해제: muted 빈 별 / 선택: favorite 색으로 내부까지 채움 */
+.clip-fav[aria-pressed="false"] .clip-icon{ fill:none; stroke:currentColor; }
+.is-favorite[aria-pressed="true"]{ color:var(--clip-color-favorite); }
+.is-favorite[aria-pressed="true"] svg{ fill:currentColor; stroke:currentColor; }
+.clip-fav svg{ width:16px; height:16px; }
+.clip-sel{
+  position:absolute; left:9px; top:9px;
+  width:26px; height:26px;
+  border:2px solid #fff; border-radius:var(--clip-radius-sm);
+  background:var(--clip-thumb-chip);
+  color:#fff;
+  display:grid; place-items:center;
+  z-index:3;
+}
+.clip-card.is-selected .clip-sel{ background:var(--clip-primary); border-color:var(--clip-primary); }
+.clip-sel svg{ width:14px; height:14px; }
+
+/* 카드 본문 — 132px 고정 */
+.clip-card-body{
+  flex:0 0 var(--clip-card-body-height);
+  height:var(--clip-card-body-height);
+  padding:10px 12px;
+  display:grid;
+  grid-template-rows:36px 16px 18px 24px;
+  row-gap:var(--clip-space-1);
+  min-width:0;
+}
+.clip-card-title{
+  font-size:var(--clip-font-size-13);
+  font-weight:var(--clip-font-weight-medium);
+  line-height:1.4;
+  min-height:36px;
+  display:-webkit-box;
+  -webkit-box-orient:vertical;
+  -webkit-line-clamp:2;
+  overflow:hidden;
+  min-width:0;
+  outline:none;
+  margin:0;
+}
+.clip-card-title[contenteditable="true"]{
+  display:block; overflow:auto;
+  box-shadow:0 0 0 2px var(--clip-focus-ring);
+  border-radius:var(--clip-radius-xs);
+}
+.clip-note{
+  margin:0; padding:0 0 0 7px;
+  border-left:2px solid var(--clip-secondary);
+  font-size:var(--clip-font-size-12);
+  line-height:16px;
+  color:var(--clip-text-muted);
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+  min-width:0;
+}
+.clip-note:empty{ border-left-color:transparent; }
+.clip-card-tags{
+  display:flex; align-items:center; gap:5px;
+  margin:0; overflow:hidden; min-width:0;
+}
+.clip-tag{
+  display:inline-flex; align-items:center;
+  border-radius:var(--clip-radius-sm);
+  background:var(--clip-primary-soft);
+  color:var(--clip-primary);
+  padding:2px 7px;
+  font-size:var(--clip-font-size-11);
+  border:0;
+  width:max-content;
+}
+.clip-card-tags .clip-tag{
+  margin:0; max-width:96px;
+  white-space:nowrap; overflow:hidden;
+  flex:0 1 auto;
+}
+/* 긴 태그 말줄임 (DESIGN.md 5.4) — inline-flex 위에서는 text-overflow가 먹지 않아 내부 span에 건다 */
+.clip-tag > span{
+  min-width:0; max-width:100%;
+  overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+}
+.clip-tag.is-active{ background:var(--clip-primary); color:var(--clip-text-on-primary); }
+.clip-tag-overflow{ font-size:var(--clip-font-size-11); color:var(--clip-text-muted); flex:0 0 auto; }
+.clip-card-meta{
+  display:flex; align-items:center; gap:7px;
+  border-top:1px solid var(--clip-border);
+  margin:0; padding-top:5px;
+  color:var(--clip-text-muted);
+  font-size:var(--clip-font-size-12);
+  min-width:0;
+}
+.clip-kind{
+  color:var(--clip-primary); background:var(--clip-primary-soft);
+  border-radius:var(--clip-radius-xs); padding:2px 6px;
+  flex:0 0 auto;
+}
+.clip-ago{ white-space:nowrap; overflow:hidden; text-overflow:ellipsis; min-width:0; }
+.clip-unread-dot{
+  width:6px; height:6px; border-radius:50%;
+  background:var(--clip-primary); flex:0 0 auto;
+}
+.clip-card-actions{ margin-left:auto; display:flex; align-items:center; gap:2px; flex:0 0 auto; }
+.clip-action-pair{ display:flex; align-items:center; gap:2px; }
+.clip-card-actions button{
+  width:24px; height:24px; border:0; background:transparent;
+  color:var(--clip-text-muted);
+  display:grid; place-items:center; padding:0;
+  border-radius:var(--clip-radius-xs);
+}
+.clip-card-actions .clip-icon{ width:15px; height:15px; }
+.clip-action-edit:hover, .clip-action-edit:focus-visible{ background:var(--clip-surface-hover); color:var(--clip-primary); }
+.clip-action-del:hover,  .clip-action-del:focus-visible{ background:var(--clip-surface-hover); color:var(--clip-color-danger); }
+.clip-card-actions .clip-action-menu{ display:none; }
+.clip-action-menu:hover, .clip-action-menu:focus-visible{ background:var(--clip-surface-hover); color:var(--clip-text); }
+
+/* ---------- 리스트 보기 ---------- */
+.clip-card-grid.is-list{ display:flex; flex-direction:column; gap:var(--clip-space-3); }
+.clip-card-grid.is-list .clip-card{
+  height:76px;
+  display:grid;
+  grid-template-columns:116px minmax(0,1fr);
+  align-items:center;
+}
+.clip-card-grid.is-list .clip-card-thumb{ width:116px; height:76px; min-height:0; aspect-ratio:auto; }
+.clip-card-grid.is-list .clip-card-body{
+  height:auto;
+  flex:1 1 auto;
+  display:grid;
+  grid-template-columns:minmax(160px,1.6fr) minmax(140px,1fr) minmax(130px,1fr) auto;
+  grid-template-rows:1fr;
+  align-items:center;
+  gap:var(--clip-space-4);
+  min-width:0;
+  padding:8px 12px;
+}
+.clip-card-grid.is-list .clip-card-title{
+  min-height:0; display:block;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+.clip-card-grid.is-list .clip-note{ margin:0; }
+.clip-card-grid.is-list .clip-card-tags{ margin:0; }
+.clip-card-grid.is-list .clip-card-meta{ border:0; margin:0; padding:0; justify-content:flex-end; }
+.clip-card-grid.is-list .clip-fav{ right:8px; top:22px; }
+.clip-card-grid.is-list .clip-sel{ left:8px; top:25px; }
+.clip-card-grid.is-list .clip-open svg{ width:24px; height:24px; }
+
+/* ---------- 빈 상태 ---------- */
+.clip-empty{
+  grid-column:1/-1;
+  text-align:center;
+  padding:60px 20px;
+  color:var(--clip-text-muted);
+  background:var(--clip-surface);
+  border:1px dashed var(--clip-border-strong);
+  border-radius:var(--clip-radius-lg);
+}
+.clip-empty b{
+  display:block;
+  color:var(--clip-text);
+  font-size:var(--clip-font-size-16);
+  font-weight:var(--clip-font-weight-bold);
+  margin-bottom:var(--clip-space-2);
+}
+.clip-empty button{ margin-top:var(--clip-space-5); }
+
+/* ============================================================
+   토스트 / 모달
+   ============================================================ */
+.clip-toast{
+  position:fixed; left:50%; bottom:22px;
+  transform:translate(-50%,20px);
+  opacity:0;
+  background:var(--clip-text); color:var(--clip-bg);
+  border-radius:var(--clip-radius-md);
+  padding:10px 15px;
+  font-size:var(--clip-font-size-12);
+  transition:.2s;
+  z-index:1200;
+  pointer-events:none;
+  max-width:90%;
+  white-space:pre-line;
+}
+.clip-toast.is-visible,
+.clip-toast.show{ opacity:1; transform:translate(-50%,0); }
+.clip-toast[data-tone="error"]{ background:var(--clip-color-danger); color:var(--clip-text-on-primary); }
+
+.clip-modal-backdrop{
+  display:none;
+  position:fixed; inset:0;
+  background:var(--clip-overlay);
+  z-index:1000;
+  align-items:center; justify-content:center;
+  padding:20px;
+}
+.clip-modal-backdrop.is-open{ display:flex; }
+#confirmModal{ z-index:1100; }
+.clip-modal{
+  width:min(420px,100%);
+  background:var(--clip-surface);
+  border:1px solid var(--clip-border);
+  border-radius:var(--clip-radius-xl);
+  padding:20px;
+  box-shadow:var(--clip-shadow-modal);
+  max-height:88vh;
+  overflow:auto;
+}
+.clip-modal h3{
+  font-size:17px; font-weight:var(--clip-font-weight-medium);
+  margin:0 0 17px;
+}
+.clip-modal-msg{
+  font-size:var(--clip-font-size-13);
+  line-height:var(--clip-line-relaxed);
+  color:var(--clip-text-secondary);
+  white-space:pre-line;
+  margin-bottom:18px;
+}
+.clip-form-label{
+  display:block; color:var(--clip-text-muted);
+  font-size:var(--clip-font-size-12);
+  margin:13px 0 5px;
+}
+.clip-field{
+  width:100%;
+  border:1px solid var(--clip-border);
+  border-radius:9px;
+  background:var(--clip-bg); color:var(--clip-text);
+  padding:9px 10px;
+}
+.clip-field:focus-visible{ border-color:var(--clip-primary); }
+textarea.clip-field{ min-height:78px; resize:vertical; }
+.clip-modal-actions{
+  display:flex; justify-content:flex-end; gap:var(--clip-space-3);
+  margin-top:18px; flex-wrap:wrap;
+}
+.clip-modal-actions.is-stacked{ flex-direction:column; align-items:stretch; }
+.clip-secondary{
+  height:38px; border:1px solid var(--clip-border);
+  border-radius:9px;
+  background:var(--clip-surface); color:var(--clip-text);
+  padding:0 13px;
+}
+.clip-secondary:hover{ background:var(--clip-surface-hover); }
+.clip-secondary.is-danger{ border-color:var(--clip-color-danger); color:var(--clip-color-danger); }
+.clip-secondary.is-danger:hover{ background:var(--clip-color-danger); color:var(--clip-text-on-primary); }
+.clip-theme-options{ display:grid; grid-template-columns:repeat(3,1fr); gap:7px; }
+.clip-theme-option{
+  height:var(--clip-control-height);
+  border:1px solid var(--clip-border); border-radius:9px;
+  background:var(--clip-bg); color:var(--clip-text);
+}
+.clip-theme-option.is-active{
+  border-color:var(--clip-primary);
+  background:var(--clip-primary-soft);
+  color:var(--clip-primary);
+}
+.clip-set-row{ display:flex; gap:var(--clip-space-3); flex-wrap:wrap; }
+.clip-set-row .clip-secondary{ flex:1; min-width:120px; }
+
+/* 태그 편집 */
+.clip-tag-edit{ display:flex; gap:var(--clip-space-2); flex-wrap:wrap; margin-bottom:7px; }
+.clip-tag-edit:empty{ display:none; }
+.clip-tag-edit .clip-tag{ padding:3px 5px 3px 9px; gap:5px; }
+.clip-tag-edit .clip-tag button{
+  border:0; background:none; color:inherit;
+  display:inline-flex; align-items:center; padding:0 2px;
+}
+.clip-tag-edit .clip-tag svg{ width:11px; height:11px; }
+
+/* 복원 지점 */
+.clip-snaps{ display:flex; flex-direction:column; gap:7px; }
+.clip-snap{
+  display:flex; align-items:center; gap:var(--clip-space-3);
+  background:var(--clip-bg);
+  border:1px solid var(--clip-border);
+  border-radius:var(--clip-radius-md);
+  padding:9px 11px;
+}
+.clip-snap-info{ flex:1 1 auto; min-width:0; }
+.clip-snap-label{ font-size:var(--clip-font-size-12); font-weight:var(--clip-font-weight-medium); color:var(--clip-text); }
+.clip-snap-meta{
+  font-size:var(--clip-font-size-12); color:var(--clip-text-muted); margin-top:2px;
+  overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+}
+.clip-snap .clip-secondary{ flex:0 0 auto; height:30px; padding:0 11px; font-size:var(--clip-font-size-12); }
+.clip-snap-empty{ font-size:var(--clip-font-size-12); color:var(--clip-text-muted); line-height:var(--clip-line-normal); }
+
+/* 통계 */
+.clip-stats{ display:flex; flex-direction:column; gap:var(--clip-space-4); }
+.clip-stat-cards{ display:flex; gap:var(--clip-space-3); }
+.clip-stat-card{ flex:1; background:var(--clip-bg); border-radius:var(--clip-radius-md); padding:10px 12px; min-width:0; }
+.clip-stat-card .lab{ font-size:var(--clip-font-size-12); color:var(--clip-text-muted); }
+.clip-stat-card .val{ font-size:var(--clip-font-size-20); font-weight:var(--clip-font-weight-medium); font-family:var(--clip-font-number); margin-top:2px; }
+.clip-stat-card .val.is-accent{ color:var(--clip-primary); }
+.clip-stat-note{ font-size:var(--clip-font-size-12); color:var(--clip-text-muted); }
+.clip-stat-bar{ display:flex; height:9px; border-radius:5px; overflow:hidden; margin:var(--clip-space-2) 0 5px; background:var(--clip-border); }
+.clip-stat-legend{ display:flex; gap:var(--clip-space-5); font-size:var(--clip-font-size-12); color:var(--clip-text-muted); }
+.clip-stat-legend .sw{ display:inline-block; width:8px; height:8px; border-radius:2px; margin-right:var(--clip-space-1); }
+.clip-stat-tag{ display:flex; align-items:center; gap:9px; margin-top:7px; }
+.clip-stat-tag .nm{ font-size:var(--clip-font-size-12); color:var(--clip-text); width:74px; flex:0 0 auto; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.clip-stat-tag .tb{ flex:1; height:7px; background:var(--clip-border); border-radius:var(--clip-radius-xs); overflow:hidden; }
+.clip-stat-tag .tb > div{ height:100%; background:var(--clip-primary); }
+.clip-stat-tag .cn{ font-size:var(--clip-font-size-11); color:var(--clip-text-muted); width:24px; text-align:right; font-family:var(--clip-font-number); }
+
+/* ---------- 팝오버 메뉴 (폴더 … · 카드 …) ---------- */
+.clip-menu{
+  position:fixed;
+  z-index:1150;
+  min-width:168px;
+  background:var(--clip-surface);
+  border:1px solid var(--clip-border);
+  border-radius:var(--clip-radius-md);
+  box-shadow:var(--clip-shadow-modal);
+  padding:var(--clip-space-1);
+  display:flex; flex-direction:column;
+}
+.clip-menu-item{
+  display:flex; align-items:center; gap:var(--clip-space-3);
+  width:100%; min-height:36px;
+  border:0; border-radius:var(--clip-radius-sm);
+  background:transparent; color:var(--clip-text);
+  font-size:var(--clip-font-size-13);
+  padding:0 var(--clip-space-4);
+  text-align:left;
+}
+.clip-menu-item:hover, .clip-menu-item:focus-visible{ background:var(--clip-surface-hover); }
+.clip-menu-item .clip-icon{ width:15px; height:15px; color:var(--clip-text-muted); }
+.clip-menu-item.is-danger:hover,
+.clip-menu-item.is-danger:focus-visible{ color:var(--clip-color-danger); }
+.clip-menu-item.is-danger:hover .clip-icon,
+.clip-menu-item.is-danger:focus-visible .clip-icon{ color:var(--clip-color-danger); }
+
+/* 키보드 런처 / 중복 하이라이트 */
+.clip-card.is-kbd{ outline:2px solid var(--clip-primary); outline-offset:2px; }
+.clip-card.is-flash{ animation:clipFlash 1.6s ease; }
+@keyframes clipFlash{ 0%,100%{ box-shadow:none; } 15%{ box-shadow:0 0 0 3px var(--clip-primary); } }
+
+/* ============================================================
+   5.11 반응형
+   ============================================================ */
+/* 5.9 리스트 보기 — 폭이 줄면 메모 → 태그 순으로 숨기고 제목·조작은 마지막까지 유지 */
+@media(max-width:1023px){
+  .clip-card-grid.is-list .clip-card-body{ grid-template-columns:minmax(160px,2fr) minmax(130px,1fr) auto; }
+  .clip-card-grid.is-list .clip-note{ display:none; }
+}
+@media(max-width:760px){
+  .clip-card-grid.is-list .clip-card-body{ grid-template-columns:minmax(140px,1fr) auto; }
+  .clip-card-grid.is-list .clip-card-tags{ display:none; }
+}
+
+@media(max-width:1023px){
+  .clip-layout{ grid-template-columns:200px minmax(0,1fr); }
+  .clip-home-grid{ grid-template-columns:minmax(0,1fr); }
+  .clip-toolbar{ grid-template-columns:minmax(0,1fr) auto auto auto; }
+  .clip-toolbar .clip-period{ display:none; }
+}
+@media(max-width:900px){
+  .clip-card-grid{ grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); }
+}
+@media(max-width:760px){
+  .clip-toolbar{ grid-template-columns:minmax(0,1fr) auto auto; }
+  .clip-toolbar .clip-sort{ display:none; }
+  /* 편집·삭제 두 개 대신 … 하나 (ISSUE-008) */
+  .clip-card-actions .clip-action-pair{ display:none; }
+  .clip-card-actions .clip-action-menu{ display:grid; }
+  .clip-menu-item{ min-height:44px; }
+}
+@media(max-width:620px){
+  .is-mobile-only{ display:flex !important; }
+  .is-desktop-only{ display:none !important; }
+
+  .clip-layout{ display:block; }
+  .clip-shell{ min-height:0; }
+
+  /* 하단 5열 탐색 (ISSUE-004) — 바 높이 64px */
+  .clip-side{
+    position:fixed;
+    left:0; right:0; bottom:0; top:auto;
+    height:64px; min-height:0;
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    align-items:stretch;
+    padding:6px 8px;
+    border-right:0;
+    border-top:1px solid var(--clip-border);
+    z-index:900;
+    overflow:visible;
+  }
+  .clip-brand{ display:none; }
+  .clip-side-primary{ display:contents; }
+  .clip-side-more{ display:flex; }
+  .clip-side .clip-nav{
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:var(--clip-space-1);
+    min-height:52px;
+    padding:0 var(--clip-space-1);
+  }
+  .clip-side .clip-nav .clip-icon{ width:20px; height:20px; }
+  .clip-side .clip-nav .clip-nav-label{
+    flex:0 0 auto;
+    font-size:var(--clip-font-size-12);
+    text-align:center;
+    width:100%;
+  }
+  .clip-side .clip-nav .clip-count,
+  .clip-side .clip-nav .clip-nav-toggle,
+  .clip-side .clip-nav .clip-nav-more-btn{ display:none; }
+
+  /* 드로어 */
+  .clip-side-drawer{
+    position:fixed;
+    left:0; right:0; bottom:64px;
+    max-height:60vh;
+    background:var(--clip-surface);
+    border-top:1px solid var(--clip-border);
+    border-radius:var(--clip-radius-xl) var(--clip-radius-xl) 0 0;
+    padding:0 10px var(--clip-space-4);
+    z-index:901;
+    display:none;
+    flex-direction:column;
+    box-shadow:var(--clip-shadow-modal);
+  }
+  .clip-side-drawer.is-open{ display:flex; }
+  .clip-drawer-head{
+    display:flex; align-items:center; justify-content:space-between;
+    gap:var(--clip-space-4);
+    min-height:48px;
+    flex:0 0 auto;
+    border-bottom:1px solid var(--clip-border);
+    margin-bottom:var(--clip-space-3);
+  }
+  .clip-drawer-title{ font-size:var(--clip-font-size-14); font-weight:var(--clip-font-weight-medium); color:var(--clip-text); padding-left:var(--clip-space-1); }
+  .clip-drawer-close{
+    width:32px; height:32px; border:0; background:none;
+    color:var(--clip-text-muted); border-radius:var(--clip-radius-sm);
+    display:inline-flex; align-items:center; justify-content:center;
+  }
+  .clip-drawer-close:hover, .clip-drawer-close:focus-visible{ background:var(--clip-surface-hover); color:var(--clip-text); }
+  /* 드로어 안의 행은 세로 목록 그대로 */
+  .clip-side-drawer .clip-nav{
+    flex-direction:row;
+    justify-content:flex-start;
+    gap:10px;
+    min-height:44px;
+    padding:0 11px;
+  }
+  .clip-side-drawer .clip-nav.is-sub{ min-height:44px; padding-left:26px; }
+  .clip-side-drawer .clip-nav .clip-icon{ width:17px; height:17px; }
+  .clip-side-drawer .clip-nav .clip-nav-label{ flex:1 1 auto; font-size:var(--clip-font-size-14); text-align:left; width:auto; }
+  .clip-side-drawer .clip-nav .clip-count,
+  .clip-side-drawer .clip-nav .clip-nav-toggle,
+  .clip-side-drawer .clip-nav .clip-nav-more-btn{ display:inline-flex; }
+  .clip-side-drawer .clip-add-folder{ min-height:44px; }
+  .clip-drawer-backdrop.is-open{ display:block; }
+
+  .clip-main{ padding:20px 14px 96px; }
+  .clip-top{ align-items:flex-start; }
+  .clip-page-title{ font-size:21px; }
+  .clip-quick-grid{ grid-template-columns:1fr; }
+  .clip-toolbar{ grid-template-columns:minmax(0,1fr) auto auto; }
+  .clip-capture{ flex-wrap:wrap; }
+  .clip-capture input{ flex:1 1 140px; }
+  .clip-capture .clip-capture-ghost{ flex:1 1 auto; }
+  .clip-card-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; }
+  .clip-card-grid.is-list .clip-card{ grid-template-columns:86px minmax(0,1fr); height:70px; }
+  .clip-card-grid.is-list .clip-card-thumb{ width:86px; height:70px; aspect-ratio:auto; }
+  .clip-card-grid.is-list .clip-card-body{
+    height:auto; display:flex; align-items:center; gap:var(--clip-space-3);
+    padding:8px 10px;
+  }
+  .clip-card-grid.is-list .clip-card-title{ flex:1; min-width:0; }
+  .clip-card-grid.is-list .clip-note,
+  .clip-card-grid.is-list .clip-card-tags{ display:none; }
+  .clip-toast{ bottom:88px; }
+}
+@media(max-width:420px){
+  .clip-card-grid{ grid-template-columns:1fr; }
+}
