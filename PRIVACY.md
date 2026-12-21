@@ -6,7 +6,7 @@
 
 - Applies to: the Chrome extension "Clip — Link Library" v1.33.0 and later
 - Effective date: December 21, 2026
-- Contact: https://ko-fi.com/douglasshin
+- Contact: nakin4768@gmail.com
 
 ### Summary
 
@@ -54,7 +54,7 @@ Because Clip collects no user data, it does not sell, transfer, or share user da
 
 ### 8. Changes and contact
 
-If this policy changes, the new version will be posted here with a new effective date. Questions: https://ko-fi.com/douglasshin
+If this policy changes, the new version will be posted here with a new effective date. Questions: nakin4768@gmail.com
 
 ---
 
@@ -62,7 +62,7 @@ If this policy changes, the new version will be posted here with a new effective
 
 - 대상: 크롬 확장 프로그램 "클립 — 링크 보관함" v1.33.0 이후
 - 시행일: 2026년 12월 21일
-- 문의: https://ko-fi.com/douglasshin
+- 문의: nakin4768@gmail.com
 
 ### 요약
 
@@ -110,4 +110,4 @@ If this policy changes, the new version will be posted here with a new effective
 
 ### 8. 변경과 문의
 
-이 방침이 바뀌면 이 페이지에 새 시행일과 함께 게시합니다. 문의: https://ko-fi.com/douglasshin
+이 방침이 바뀌면 이 페이지에 새 시행일과 함께 게시합니다. 문의: nakin4768@gmail.com
