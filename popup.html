@@ -1,0 +1,59 @@
+<!doctype html>
+<html data-theme-source="system">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clip</title>
+  <script src="theme-init.js"></script>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="edition.css">
+  <link rel="stylesheet" href="clip-v128.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body class="clip-popup" hidden>
+  <main>
+    <header class="popup-brand"><img src="icons/icon48.png" width="26" height="26" alt=""><b>clip<span>.</span></b></header>
+    <section class="popup-current" aria-labelledby="currentLabel">
+      <h1 id="currentLabel">__MSG_popupCurrent__</h1>
+      <div class="popup-current-page">
+        <span id="currentIcon" class="popup-favicon" aria-hidden="true"></span>
+        <div class="popup-page-text">
+          <div id="currentTitle"></div>
+          <div id="currentSite" class="popup-site"></div>
+        </div>
+      </div>
+      <button type="button" id="popupSave" disabled><span data-icon="paperclip" data-icon-size="18"></span><span id="popupSaveLabel">__MSG_popupSave__</span></button>
+      <div id="popupSaved" hidden>
+        <span class="popup-saved-chip" id="popupSavedChip"><span data-icon="check"></span>__MSG_saved__</span>
+        <button type="button" id="popupEdit" class="popup-secondary"><span data-icon="pencil"></span>__MSG_popupEdit__</button>
+      </div>
+      <p id="popupMessage" role="status"></p>
+      <span id="popupAnnouncement" class="popup-visually-hidden" role="status"></span>
+    </section>
+    <form class="popup-search" id="popupSearchForm">
+      <span data-icon="search"></span>
+      <input type="search" id="popupSearch" placeholder="__MSG_popupSearch__" aria-label="__MSG_popupSearch__" autocomplete="off">
+    </form>
+    <section aria-labelledby="popupListLabel">
+      <h2 id="popupListLabel">__MSG_recentSaved__</h2>
+      <ul id="popupList"></ul>
+      <p id="popupEmpty" role="status" hidden></p>
+    </section>
+    <footer>
+      <div class="popup-footer">
+        <button type="button" id="popupLibrary" class="popup-secondary"><span data-icon="external-link"></span>__MSG_menuOpenLibrary__</button>
+        <button type="button" id="popupSettings" class="popup-secondary" aria-label="__MSG_settings__" title="__MSG_settings__"><span data-icon="settings" data-icon-size="18"></span></button>
+      </div>
+      <div class="popup-hint" id="popupHint" hidden><span id="popupKeys"></span><span>__MSG_popupHint__</span></div>
+      <a id="popupDonate" target="_blank" rel="noopener noreferrer" hidden>__MSG_donate__</a>
+    </footer>
+  </main>
+  <script src="icons.js"></script>
+  <script src="release-config.js"></script>
+  <script src="i18n.js"></script>
+  <script src="save-page.js"></script>
+  <script src="core.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

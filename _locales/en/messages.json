@@ -1,0 +1,1365 @@
+{
+  "pageTitle": {
+    "message": "Clip · Library"
+  },
+  "brandHome": {
+    "message": "Clip home"
+  },
+  "mainNav": {
+    "message": "Main navigation"
+  },
+  "home": {
+    "message": "Home"
+  },
+  "favorites": {
+    "message": "Favorites"
+  },
+  "library": {
+    "message": "Library"
+  },
+  "search": {
+    "message": "Search titles, sites, tags, notes"
+  },
+  "clearSearch": {
+    "message": "Clear search"
+  },
+  "toggleTheme": {
+    "message": "Switch light/dark theme"
+  },
+  "saveLinks": {
+    "message": "Save links"
+  },
+  "libraryNav": {
+    "message": "Library navigation"
+  },
+  "coverKicker": {
+    "message": "KEEP WHAT MOVES YOU."
+  },
+  "coverTitleFirst": {
+    "message": "Curate what"
+  },
+  "coverTitleSecond": {
+    "message": "you love."
+  },
+  "coverDescriptionFirst": {
+    "message": "Go straight to your top sites."
+  },
+  "coverDescriptionSecond": {
+    "message": "Your favorites are right below."
+  },
+  "frequent": {
+    "message": "Top sites"
+  },
+  "editPins": {
+    "message": "Edit pins"
+  },
+  "pinOrder": {
+    "message": "Pinned first · Then most visited"
+  },
+  "favoriteFolders": {
+    "message": "Favorite folders"
+  },
+  "viewFavoritesInLibrary": {
+    "message": "See all in Library →"
+  },
+  "libraryKicker": {
+    "message": "THE COLLECTION"
+  },
+  "libraryDescription": {
+    "message": "Organize saved links with folders, tags, and search."
+  },
+  "pasteUrl": {
+    "message": "Paste a link"
+  },
+  "linkTypes": {
+    "message": "Link types"
+  },
+  "allTypes": {
+    "message": "All"
+  },
+  "websites": {
+    "message": "Websites"
+  },
+  "videos": {
+    "message": "Videos"
+  },
+  "sort": {
+    "message": "Sort"
+  },
+  "newestFirst": {
+    "message": "Newest first"
+  },
+  "oldestFirst": {
+    "message": "Oldest first"
+  },
+  "titleOrder": {
+    "message": "Title (A–Z)"
+  },
+  "mostOpened": {
+    "message": "Most opened"
+  },
+  "savedThisWeekOnly": {
+    "message": "Saved this week"
+  },
+  "timeRange": {
+    "message": "Date range"
+  },
+  "allTime": {
+    "message": "All time"
+  },
+  "today": {
+    "message": "Today"
+  },
+  "thisWeek": {
+    "message": "This week"
+  },
+  "thisMonth": {
+    "message": "This month"
+  },
+  "layout": {
+    "message": "Layout"
+  },
+  "gridView": {
+    "message": "Card view"
+  },
+  "cards": {
+    "message": "Cards"
+  },
+  "listView": {
+    "message": "List view"
+  },
+  "list": {
+    "message": "List"
+  },
+  "selectMode": {
+    "message": "Selection mode"
+  },
+  "selectedItems": {
+    "message": "Selected items"
+  },
+  "noSelection": {
+    "message": "0 selected"
+  },
+  "bulkFavorite": {
+    "message": "★ Favorite"
+  },
+  "moveFolderShort": {
+    "message": "Move"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "clearSelection": {
+    "message": "Clear selection"
+  },
+  "all": {
+    "message": "All"
+  },
+  "viewLibrary": {
+    "message": "See all in Library"
+  },
+  "rediscoverLinks": {
+    "message": "Rediscover saved links"
+  },
+  "pickOfTheDay": {
+    "message": "Revisit today"
+  },
+  "rediscoverKicker": {
+    "message": "SAVED, NOT FORGOTTEN"
+  },
+  "openPick": {
+    "message": "Open link"
+  },
+  "nextUnread": {
+    "message": "Next unread link"
+  },
+  "footerTagline": {
+    "message": "Curiosity is worth saving."
+  },
+  "secondaryNav": {
+    "message": "Secondary navigation"
+  },
+  "trash": {
+    "message": "Trash"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "mobileNav": {
+    "message": "Main navigation (mobile)"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "pasteMultiple": {
+    "message": "Paste or type one or more links"
+  },
+  "fromClipboard": {
+    "message": "From clipboard"
+  },
+  "currentPage": {
+    "message": "Current page"
+  },
+  "captureShortcuts": {
+    "message": "Alt+C saves the page · Alt+Z undoes within 60 seconds"
+  },
+  "editItem": {
+    "message": "Edit item"
+  },
+  "title": {
+    "message": "Title"
+  },
+  "note": {
+    "message": "Note"
+  },
+  "notePlaceholder": {
+    "message": "Why you saved it (optional)"
+  },
+  "tags": {
+    "message": "Tags"
+  },
+  "tagPlaceholder": {
+    "message": "Type a tag and press Enter"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "theme": {
+    "message": "Theme"
+  },
+  "themeSystem": {
+    "message": "System"
+  },
+  "themeLight": {
+    "message": "Light"
+  },
+  "themeDark": {
+    "message": "Dark"
+  },
+  "backup": {
+    "message": "Backup"
+  },
+  "export": {
+    "message": "Export"
+  },
+  "import": {
+    "message": "Import"
+  },
+  "restorePoint": {
+    "message": "Restore point"
+  },
+  "stats": {
+    "message": "Stats"
+  },
+  "extensionName": {
+    "message": "Clip — Link Library"
+  },
+  "extensionDescription": {
+    "message": "Save web and YouTube links, then organize them with tags, folders and search. Titles and thumbnails auto-fill. No ads."
+  },
+  "actionTitle": {
+    "message": "Clip · Open dashboard"
+  },
+  "saveCommand": {
+    "message": "Save current page to Clip"
+  },
+  "undoCommand": {
+    "message": "Undo last save"
+  },
+  "pinLimit": {
+    "message": "You can pin up to 6 sites. Unpin one first."
+  },
+  "pinSaveFailed": {
+    "message": "Couldn’t save your pins. Try again."
+  },
+  "shortcutUnpinned": {
+    "message": "Shortcut unpinned"
+  },
+  "shortcutPinned": {
+    "message": "Shortcut pinned"
+  },
+  "movedToTrashCount": {
+    "message": "Moved to Trash: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoritedCount": {
+    "message": "Added to Favorites: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "wrongTypeSkipped": {
+    "message": " · Skipped (wrong type): $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveCountWithDetails": {
+    "message": "Moved: $COUNT$$DETAILS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "details": {
+        "content": "$2"
+      }
+    }
+  },
+  "noMatchingFolderItems": {
+    "message": "This folder can only take links of the same type."
+  },
+  "folderName": {
+    "message": "Folder name"
+  },
+  "deleteFolderPrompt": {
+    "message": "Delete this folder?"
+  },
+  "deleteNamedFolder": {
+    "message": "“$NAME$” will be deleted.\n",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFolderKeepLinks": {
+    "message": "Links moved to Unfiled: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteEmptyFolder": {
+    "message": "This folder is empty."
+  },
+  "folderDeleted": {
+    "message": "Folder deleted"
+  },
+  "toggleNamedFolder": {
+    "message": "Expand or collapse $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "renameNamedFolder": {
+    "message": "Rename $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "rename": {
+    "message": "Rename"
+  },
+  "deleteNamed": {
+    "message": "Delete $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "namedMenu": {
+    "message": "$NAME$ menu",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unread": {
+    "message": "Unread"
+  },
+  "unfiled": {
+    "message": "Unfiled"
+  },
+  "websiteFolders": {
+    "message": "Website folders"
+  },
+  "videoFolders": {
+    "message": "Video folders"
+  },
+  "smartFolders": {
+    "message": "Collections"
+  },
+  "addFavoriteFolder": {
+    "message": "Add favorite folder"
+  },
+  "libraryFolders": {
+    "message": "Library folders"
+  },
+  "folderShortcuts": {
+    "message": "Folder shortcuts"
+  },
+  "web": {
+    "message": "Web"
+  },
+  "collapse": {
+    "message": "Show less"
+  },
+  "moreTags": {
+    "message": "More +$COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "webPage": {
+    "message": "Web page"
+  },
+  "select": {
+    "message": "Select"
+  },
+  "openNamed": {
+    "message": "Open $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "editItemDetails": {
+    "message": "Edit title, note, and tags"
+  },
+  "edit": {
+    "message": "Edit"
+  },
+  "moveToTrash": {
+    "message": "Move to Trash"
+  },
+  "itemMenu": {
+    "message": "Item menu"
+  },
+  "restore": {
+    "message": "Restore"
+  },
+  "deleteForever": {
+    "message": "Delete forever"
+  },
+  "favoritePath": {
+    "message": "Favorites / "
+  },
+  "trashDaysLeft": {
+    "message": "Auto-deletes in $DAYS$d",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleted": {
+    "message": "Deleted"
+  },
+  "savedYouTubeVideos": {
+    "message": "Saved YouTube videos"
+  },
+  "viewAll": {
+    "message": "See all"
+  },
+  "youtubeSearchAliases": {
+    "message": " youtube 유튜브"
+  },
+  "unfiledFavoritePath": {
+    "message": "Favorites / Unfiled"
+  },
+  "youtubeVideos": {
+    "message": "YouTube videos"
+  },
+  "unfiledWebsitePath": {
+    "message": "Websites / Unfiled"
+  },
+  "unfiledVideoPath": {
+    "message": "YouTube videos / Unfiled"
+  },
+  "libraryPath": {
+    "message": "Library / "
+  },
+  "itemCount": {
+    "message": "$COUNT$ items",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "trashRetention": {
+    "message": "Items are deleted after 7 days."
+  },
+  "trashEmpty": {
+    "message": "Trash is empty"
+  },
+  "trashEmptyHint": {
+    "message": "Deleted links stay here for 7 days."
+  },
+  "emptyTrash": {
+    "message": "Empty Trash"
+  },
+  "recent": {
+    "message": "Recently saved"
+  },
+  "recentEmpty": {
+    "message": "Waiting for your first link"
+  },
+  "recentEmptyHint": {
+    "message": "Choose Save links or click the Clip icon on a web page."
+  },
+  "recentLibrary": {
+    "message": "Library →"
+  },
+  "searchResults": {
+    "message": "Search results"
+  },
+  "searchResultsFor": {
+    "message": "Results for “$QUERY$”",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchEmpty": {
+    "message": "No results"
+  },
+  "searchEmptyHint": {
+    "message": "Try a different search."
+  },
+  "clearQuery": {
+    "message": "Clear search"
+  },
+  "filteredByTag": {
+    "message": "Filtered by tag."
+  },
+  "tagEmpty": {
+    "message": "No links with this tag"
+  },
+  "libraryEmpty": {
+    "message": "Your library is empty"
+  },
+  "libraryEmptyHint": {
+    "message": "Copy a web or YouTube link and paste it above."
+  },
+  "frequentDescription": {
+    "message": "Links opened at least $MINIMUM$ times that aren’t favorites.",
+    "placeholders": {
+      "minimum": {
+        "content": "$1"
+      }
+    }
+  },
+  "frequentEmpty": {
+    "message": "No top links yet"
+  },
+  "frequentEmptyHint": {
+    "message": "Links show up here after $MINIMUM$ opens, unless they’re favorites.",
+    "placeholders": {
+      "minimum": {
+        "content": "$1"
+      }
+    }
+  },
+  "unreadDescription": {
+    "message": "Saved links you haven’t opened yet."
+  },
+  "unreadEmpty": {
+    "message": "You’re all caught up"
+  },
+  "unreadEmptyHint": {
+    "message": "Saved links you haven’t opened appear here."
+  },
+  "favoritesDescription": {
+    "message": "Organize your favorite links in folders."
+  },
+  "favoritesEmpty": {
+    "message": "No favorites yet"
+  },
+  "favoritesEmptyHint": {
+    "message": "Click ★ on any card to add it here."
+  },
+  "unfiledFavoriteHeading": {
+    "message": "Favorites · Unfiled"
+  },
+  "folderEmpty": {
+    "message": "This folder is empty"
+  },
+  "favoriteFolderEmptyHint": {
+    "message": "Drag favorite cards here."
+  },
+  "favoriteHeading": {
+    "message": "Favorites · "
+  },
+  "folderEmptyHint": {
+    "message": "Drag cards into this folder."
+  },
+  "unfiledHeadingSuffix": {
+    "message": " · Unfiled"
+  },
+  "folder": {
+    "message": "Folder"
+  },
+  "unpinShortcut": {
+    "message": "Unpin shortcut"
+  },
+  "pinShortcut": {
+    "message": "Pin shortcut"
+  },
+  "noMatchingCategoryItems": {
+    "message": "No links match this category."
+  },
+  "pinnedPrefix": {
+    "message": "Pinned · "
+  },
+  "unpin": {
+    "message": "Unpin"
+  },
+  "pin": {
+    "message": "Pin"
+  },
+  "namedPin": {
+    "message": "$ACTION$ shortcut for $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "action": {
+        "content": "$2"
+      }
+    }
+  },
+  "favoritesShelfEmptyHint": {
+    "message": "Click ★ on a card to add it here for quick access."
+  },
+  "seeAllCount": {
+    "message": "See all $COUNT$ →",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "done": {
+    "message": "Done"
+  },
+  "pinSlots": {
+    "message": "Add pins · $COUNT$/6",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSitesToPin": {
+    "message": "No more sites to pin"
+  },
+  "rediscoverEmptyTitle": {
+    "message": "Waiting for your next discovery"
+  },
+  "rediscoverDefaultNote": {
+    "message": "You saved this link but haven’t opened it yet."
+  },
+  "rediscoverEmptyHint": {
+    "message": "Your unread links will show up here."
+  },
+  "shortcutsEmpty": {
+    "message": "Save a site for quick access"
+  },
+  "shortcutsEmptyHint": {
+    "message": "Save a site you often visit, like the YouTube homepage."
+  },
+  "savedCount": {
+    "message": "Links saved: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "alreadySaved": {
+    "message": "Already saved"
+  },
+  "noLinkFound": {
+    "message": "No link found"
+  },
+  "clipboardEmpty": {
+    "message": "Clipboard is empty"
+  },
+  "clipboardBlocked": {
+    "message": "Clipboard access was blocked. Paste with Ctrl+V or ⌘V."
+  },
+  "cannotSavePage": {
+    "message": "This page can’t be saved. Paste a link instead."
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "exportDescription": {
+    "message": "Back up this browser’s library as a JSON file."
+  },
+  "exportFile": {
+    "message": "Save to file"
+  },
+  "importDescription": {
+    "message": "Merge a JSON file into your library. Clip creates a restore point first."
+  },
+  "importFile": {
+    "message": "Import from file"
+  },
+  "importLinksResult": {
+    "message": "Links: $ADDED$ added · $DUPLICATES$ already saved",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "duplicates": {
+        "content": "$2"
+      }
+    }
+  },
+  "importInvalidItems": {
+    "message": "      Invalid links skipped: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importSkipped": {
+    "message": " · $COUNT$ skipped",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importFoldersResult": {
+    "message": "Folders: $ADDED$ added · $UPDATED$ updated$DETAILS$",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "updated": {
+        "content": "$2"
+      },
+      "details": {
+        "content": "$3"
+      }
+    }
+  },
+  "importFavoriteFoldersResult": {
+    "message": "Favorite folders: $ADDED$ added · $UPDATED$ updated$DETAILS$",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "updated": {
+        "content": "$2"
+      },
+      "details": {
+        "content": "$3"
+      }
+    }
+  },
+  "importFavoritesKept": {
+    "message": "Links kept in their favorite folders: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importOrphanFavorites": {
+    "message": "Links moved to recovered favorite folders: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importCategoryOrder": {
+    "message": "Category order restored from backup"
+  },
+  "importLegacyBackup": {
+    "message": "\nThis older backup has no favorite folder information.\nYour current favorite folders were kept."
+  },
+  "importCurrentTotals": {
+    "message": "\nLibrary now: $LINKS$ links · $FOLDERS$ folders · $FAVORITE_FOLDERS$ favorite folders",
+    "placeholders": {
+      "links": {
+        "content": "$1"
+      },
+      "folders": {
+        "content": "$2"
+      },
+      "favorite_folders": {
+        "content": "$3"
+      }
+    }
+  },
+  "importComplete": {
+    "message": "Import complete"
+  },
+  "undoImport": {
+    "message": "Undo import"
+  },
+  "importUndone": {
+    "message": "Import undone"
+  },
+  "restoreFailed": {
+    "message": "Couldn’t restore the library"
+  },
+  "beforeFileImport": {
+    "message": "Before file import"
+  },
+  "importStopped": {
+    "message": "Import stopped"
+  },
+  "libraryUnchangedSuffix": {
+    "message": "\nYour library is unchanged."
+  },
+  "importFailed": {
+    "message": "Import failed"
+  },
+  "invalidBackupUnchanged": {
+    "message": "This isn’t a valid backup file.\nYour library is unchanged."
+  },
+  "selectedCount": {
+    "message": "$COUNT$ selected",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelected": {
+    "message": "Delete selected"
+  },
+  "deleteSelectedPrompt": {
+    "message": "Move selected links to Trash ($COUNT$)? They’ll be deleted after 7 days.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedToFavoritesCount": {
+    "message": "Added to Favorites: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveSameKindOnly": {
+    "message": "Select only videos or only websites to move them."
+  },
+  "noFoldersToMoveTo": {
+    "message": "Create a folder first."
+  },
+  "moveToUnfiled": {
+    "message": "Move to Unfiled"
+  },
+  "moveToFolder": {
+    "message": "Move to folder"
+  },
+  "moveSelectedPrompt": {
+    "message": "Choose a folder for the selected links ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "movedCount": {
+    "message": "Moved: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeTag": {
+    "message": "Remove tag"
+  },
+  "frequentTags": {
+    "message": "Top tags"
+  },
+  "noTags": {
+    "message": "No tags yet."
+  },
+  "totalClips": {
+    "message": "Total clips"
+  },
+  "savedThisWeek": {
+    "message": "Saved this week"
+  },
+  "categoryDistribution": {
+    "message": "By category"
+  },
+  "youtubeCount": {
+    "message": "YouTube $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "webCount": {
+    "message": "Web $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRestorePoints": {
+    "message": "No restore points yet. Importing a JSON file saves your current library here."
+  },
+  "restorePointMeta": {
+    "message": "$DATE$ · Links $LINKS$ · Folders $FOLDERS$ · Favorite folders $FAVORITE_FOLDERS$",
+    "placeholders": {
+      "date": {
+        "content": "$1"
+      },
+      "links": {
+        "content": "$2"
+      },
+      "folders": {
+        "content": "$3"
+      },
+      "favorite_folders": {
+        "content": "$4"
+      }
+    }
+  },
+  "revert": {
+    "message": "Revert"
+  },
+  "revertPrompt": {
+    "message": "Revert to this restore point?"
+  },
+  "revertDetails": {
+    "message": "$LABEL$\n$DATE$\n\nAfter: $RESTORED_LINKS$ links · $RESTORED_FOLDERS$ folders · $RESTORED_FAVORITE_FOLDERS$ favorite folders\nNow: $CURRENT_LINKS$ links · $CURRENT_FOLDERS$ folders · $CURRENT_FAVORITE_FOLDERS$ favorite folders\n\nClip saves the current library first, so you can undo this.",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      },
+      "restored_links": {
+        "content": "$3"
+      },
+      "restored_folders": {
+        "content": "$4"
+      },
+      "restored_favorite_folders": {
+        "content": "$5"
+      },
+      "current_links": {
+        "content": "$6"
+      },
+      "current_folders": {
+        "content": "$7"
+      },
+      "current_favorite_folders": {
+        "content": "$8"
+      }
+    }
+  },
+  "reverted": {
+    "message": "Library restored"
+  },
+  "recoveredFolder": {
+    "message": "Recovered folder"
+  },
+  "serializeFailed": {
+    "message": "Couldn’t prepare data for saving"
+  },
+  "savingRecovered": {
+    "message": "Saving is working again"
+  },
+  "storageFull": {
+    "message": "Storage is full. Empty Trash or back up and clear space."
+  },
+  "storageFailed": {
+    "message": "Couldn’t save your changes."
+  },
+  "defaultFolderName": {
+    "message": "Folder $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "movedToFolder": {
+    "message": "Moved to folder"
+  },
+  "removedFromFolder": {
+    "message": "Removed from folder"
+  },
+  "defaultFavoriteFolderName": {
+    "message": "Favorite folder $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "movedToFavoriteFolder": {
+    "message": "Moved to favorite folder"
+  },
+  "movedToUnfiledFavorites": {
+    "message": "Moved to Unfiled in Favorites"
+  },
+  "trashedItem": {
+    "message": "Moved to Trash for 7 days"
+  },
+  "restored": {
+    "message": "Restored"
+  },
+  "deletedForever": {
+    "message": "Permanently deleted"
+  },
+  "trashEmptied": {
+    "message": "Trash emptied"
+  },
+  "backupExported": {
+    "message": "Backup exported · Links: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "exportFailed": {
+    "message": "Couldn’t export the backup"
+  },
+  "backupNotObject": {
+    "message": "This backup must be a JSON object."
+  },
+  "backupNoItems": {
+    "message": "This backup has no items list."
+  },
+  "backupTooNew": {
+    "message": "This backup uses format v$VERSION$. Update Clip first.",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "backupUnreadable": {
+    "message": "Couldn’t read the JSON. Check that it’s a valid backup."
+  },
+  "importWriteFailed": {
+    "message": "Couldn’t save the import. Your library is unchanged."
+  },
+  "restorePointWriteFailed": {
+    "message": "Couldn’t create a restore point. If storage is full, empty Trash or export a backup before trying again."
+  },
+  "beforeRevert": {
+    "message": "Before reverting"
+  },
+  "youtube": {
+    "message": "YouTube"
+  },
+  "justNow": {
+    "message": "Just now"
+  },
+  "menuOpenLibrary": {
+    "message": "Open Library"
+  },
+  "menuEnterUrl": {
+    "message": "Enter a URL…"
+  },
+  "aboutClip": {
+    "message": "About Clip"
+  },
+  "donate": {
+    "message": "Support on Ko-fi"
+  },
+  "searchInScope": {
+    "message": "Search in $SCOPE$",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeFavorite": {
+    "message": "Remove from Favorites"
+  },
+  "addFavorite": {
+    "message": "Add to Favorites"
+  },
+  "favoriteWebsitesEmpty": {
+    "message": "No favorite websites in this folder yet."
+  },
+  "favoriteVideosEmpty": {
+    "message": "No favorite videos in this folder yet."
+  },
+  "videoFallbackTitle": {
+    "message": "YouTube video · $VIDEO_ID$",
+    "placeholders": {
+      "video_id": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesAgo": {
+    "message": "$MINUTES$m ago",
+    "placeholders": {
+      "minutes": {
+        "content": "$1"
+      }
+    }
+  },
+  "hoursAgo": {
+    "message": "$HOURS$h ago",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "daysAgo": {
+    "message": "$DAYS$d ago",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "addWebsiteFolder": {
+    "message": "Add website folder"
+  },
+  "addVideoFolder": {
+    "message": "Add video folder"
+  },
+  "favoriteType": {
+    "message": "Favorite $TYPE$",
+    "placeholders": {
+      "type": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupCurrent": {
+    "message": "Current page"
+  },
+  "popupSave": {
+    "message": "Save this page"
+  },
+  "popupSaving": {
+    "message": "Saving…"
+  },
+  "popupEdit": {
+    "message": "Edit tags & note"
+  },
+  "popupSearch": {
+    "message": "Search titles, sites, tags, notes"
+  },
+  "recentSaved": {
+    "message": "Recently saved"
+  },
+  "popupHint": {
+    "message": "to save instantly"
+  },
+  "popupEmpty": {
+    "message": "No saved links yet"
+  },
+  "popupDemoTitle": {
+    "message": "Weekend sourdough — fermentation times"
+  },
+  "popupDemoBread": {
+    "message": "Weekend sourdough"
+  },
+  "popupDemoTravel": {
+    "message": "Kyoto travel map"
+  },
+  "popupDemoCss": {
+    "message": "CSS layouts"
+  },
+  "popupDemoPoster": {
+    "message": "Poster inspiration"
+  },
+  "popupDemoVideo": {
+    "message": "5-minute morning stretch · Demo"
+  },
+  "welcomeTitle": {
+    "message": "Welcome to Clip"
+  },
+  "welcomeSubtitle": {
+    "message": "Welcome — here’s a quick tour"
+  },
+  "welcomeSkip": {
+    "message": "Skip"
+  },
+  "welcomeBack": {
+    "message": "Back"
+  },
+  "welcomeNext": {
+    "message": "Next"
+  },
+  "welcomeStart": {
+    "message": "Get started"
+  },
+  "welcomeShortcutsTitle": {
+    "message": "Getting started · How to save"
+  },
+  "welcomeIcon": {
+    "message": "Click the Clip icon → open dashboard"
+  },
+  "welcomeIconDesc": {
+    "message": "Save, search and recent links in one place. Opening it doesn’t save"
+  },
+  "welcomeSave": {
+    "message": "Save instantly"
+  },
+  "welcomeSaveDesc": {
+    "message": "Puts the page you’re viewing in your library"
+  },
+  "welcomeUndo": {
+    "message": "Undo save"
+  },
+  "welcomeUndoDesc": {
+    "message": "Reverses the last save (within 60 seconds)"
+  },
+  "welcomeJump": {
+    "message": "Jump to search"
+  },
+  "welcomeJumpDesc": {
+    "message": "Press it inside your library"
+  },
+  "welcomeDashboardTitle": {
+    "message": "Dashboard · Opens from one icon"
+  },
+  "welcomeDashboardSave": {
+    "message": "Saves the page you’re viewing in one click. If it’s already saved, you’ll see “Saved”."
+  },
+  "welcomeDashboardSearch": {
+    "message": "Finds titles, sites, tags and notes right away."
+  },
+  "welcomeDashboardRecent": {
+    "message": "Your last 5 saves. Click one to open the link."
+  },
+  "welcomeDashboardLibrary": {
+    "message": "Organize all your links in the library."
+  },
+  "welcomeOrganizeTitle": {
+    "message": "Organize · Find links again"
+  },
+  "welcomeTags": {
+    "message": "Add tags"
+  },
+  "welcomeTagsDesc": {
+    "message": "Tag each link, then filter with the tag chips at the top."
+  },
+  "welcomeSearch": {
+    "message": "Search"
+  },
+  "welcomeSearchDesc": {
+    "message": "Finds titles, sites, tags and notes at once."
+  },
+  "welcomeNotes": {
+    "message": "Write notes"
+  },
+  "welcomeFolders": {
+    "message": "Folders"
+  },
+  "welcomeFoldersDesc": {
+    "message": "Sort links into folders and open them from the left list."
+  },
+  "welcomeBackupTitle": {
+    "message": "Backup · Keep your links safe"
+  },
+  "welcomeLocalOnly": {
+    "message": "only in this browser"
+  },
+  "welcomeExportDesc": {
+    "message": "Saves your links as one file"
+  },
+  "welcomeImportDesc": {
+    "message": "Restores links from a backup file"
+  },
+  "welcomeBackupWarning": {
+    "message": "Removing the extension can delete your links too. Export a backup now and then."
+  },
+  "welcomeGuide": {
+    "message": "How to use"
+  },
+  "welcomeReplay": {
+    "message": "View again"
+  },
+  "welcomeReplayDesc": {
+    "message": "Replay the Clip tour"
+  },
+  "welcomePage": {
+    "message": "$PAGE$ / $TOTAL$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "welcomeChangeShortcuts": {
+    "message": "You can change shortcuts at $LOCATION$",
+    "placeholders": {
+      "location": {
+        "content": "$1"
+      }
+    }
+  },
+  "welcomeNotesDesc": {
+    "message": "Use “$EDIT$” in the card ··· menu.",
+    "placeholders": {
+      "edit": {
+        "content": "$1"
+      }
+    }
+  },
+  "welcomeLocalStorage": {
+    "message": "Your link library is stored $LOCAL$.",
+    "placeholders": {
+      "local": {
+        "content": "$1"
+      }
+    }
+  },
+  "welcomeBackupPath": {
+    "message": "$SETTINGS$ → $BACKUP$ → $ACTION$",
+    "placeholders": {
+      "settings": {
+        "content": "$1"
+      },
+      "backup": {
+        "content": "$2"
+      },
+      "action": {
+        "content": "$3"
+      }
+    }
+  }
+}

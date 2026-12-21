@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "클립 — 링크 보관함",
-  "version": "1.31.1",
-  "description": "유튜브·웹 링크를 클릭 한 번으로 저장하고 태그·폴더·검색으로 정리하세요. 제목과 썸네일은 자동으로 채워지고, 보관함 데이터는 이 브라우저에만 저장됩니다.",
+  "default_locale": "en",
+  "name": "__MSG_extensionName__",
+  "version": "1.33.2",
+  "description": "__MSG_extensionDescription__",
   "permissions": [
     "activeTab",
     "storage",
@@ -14,7 +15,8 @@
     "*://*/*"
   ],
   "action": {
-    "default_title": "클립 · 클릭해서 이 페이지 저장 (우클릭: 메뉴)",
+    "default_popup": "popup.html",
+    "default_title": "__MSG_actionTitle__",
     "default_icon": {
       "16": "icons/icon16.png",
       "32": "icons/icon32.png",
@@ -37,13 +39,13 @@
       "suggested_key": {
         "default": "Alt+C"
       },
-      "description": "지금 보는 페이지를 클립에 저장"
+      "description": "__MSG_saveCommand__"
     },
     "undo-save": {
       "suggested_key": {
         "default": "Alt+Z"
       },
-      "description": "방금 저장 취소"
+      "description": "__MSG_undoCommand__"
     }
   }
 }

@@ -2,6 +2,8 @@
    completes even after the popup closes. Local release: no cloud sync or Drive backup.
    MV3-safe: work runs inside event handlers; a 1-minute alarm backfills anything missed. */
 
+importScripts("i18n.js", "save-page.js");
+
 const KEY = "clip-yt-saver-v1";
 const MAX_META_TRY = 6;
 
@@ -37,21 +39,22 @@ let writeFailNotified = false;
 function queueWrite(mutate){
   writeChain = writeChain.then(async ()=>{
     const cur = await getLocal();
-    if(!mutate(cur)) return;                 // 바뀐 게 없으면 쓰지 않는다
+    if(!mutate(cur)) return true;                 // 바뀐 게 없으면 쓰지 않는다
     await setLocal(cur);
     writeFailNotified = false;
+    return true;
   }).catch(err=>{
-    console.error("[clip bg] 저장 실패:", err);
+    console.error("[clip bg] 저장 실패:", err); // i18n-ignore: developer log
     if(!writeFailNotified){                  // 서비스워커에는 UI가 없으니 배지로 알린다
       writeFailNotified = true;
       flashBadge("!", "#C0392B", 6000);
     }
+    return false;
   });
   return writeChain;
 }
 
 /* ---------- metadata fetch ---------- */
-function hostOf(u){ try{ return new URL(u).hostname.replace(/^www\./,""); }catch(e){ return u; } }
 function decodeEntities(s){
   return (s||"")
     .replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">")
@@ -115,7 +118,10 @@ async function fetchWebMeta(url){
 }
 
 function ytNeedsTitle(it){
-  return !it.titleEdited && (!it.title || it.title === "영상 불러오는 중…" || it.title === ("유튜브 영상 · " + it.id));
+  // Previously saved placeholders can predate localization or come from another UI locale.
+  const prefixes = ["유튜브 영상 · ", "YouTube video · "]; // i18n-ignore: persisted titles
+  return !it.titleEdited && (!it.title || it.title === "영상 불러오는 중…" || // i18n-ignore: persisted title
+    it.title === msg("videoFallbackTitle", it.id) || prefixes.some(prefix=>it.title === prefix + it.id));
 }
 function webNeedsTitle(it){ return !it.titleEdited && (!it.title || it.title === hostOf(it.url)); }
 function needsEnrich(it){
@@ -169,27 +175,12 @@ async function enrich(){
       });
     }
   }catch(e){
-    console.error("[clip bg] enrich 실패:", e);
+    console.error("[clip bg] enrich 실패:", e); // i18n-ignore: developer log
   } finally { enriching = false; }
 }
 
-/* ---------- one-click save (toolbar icon) ---------- */
-function ytIdFromUrl(u){
-  try{
-    const url = new URL(u);
-    const h = url.hostname.replace(/^www\./,"");
-    if(h === "youtube.com" || h === "m.youtube.com" || h === "music.youtube.com"){
-      if(url.pathname === "/watch") return url.searchParams.get("v");
-      const m = url.pathname.match(/^\/(shorts|embed|live)\/([\w-]{11})/); if(m) return m[2];
-    }
-    if(h === "youtu.be"){ const id = url.pathname.slice(1).split("/")[0]; if(id && id.length>=11) return id.slice(0,11); }
-  }catch(e){}
-  return null;
-}
-/* 보관함 화면(core.js normalizeUrl)과 같은 규칙: #해시와 끝 / 만 무시하고 ?쿼리는 유지한다 */
-function normUrl(u){ try{ const url = new URL(u); url.hash = ""; return url.toString().replace(/\/$/,""); }catch(e){ return u; } }
-
-const ICON_UNDO_MS = 5000;    // 아이콘 재클릭으로 취소 가능한 창
+/* ---------- current tab save and undo ---------- */
+const SAVE_BADGE_MS = 5000;
 const KEY_UNDO_MS = 60000;    // Alt+Z(취소 전용 키)로 취소 가능한 창
 let badgeTimer = null;
 /* 방금 저장 취소 정보 { at, id, url, prev }  prev = item snapshot before the save (null if newly created)
@@ -206,50 +197,49 @@ function flashBadge(text, color, ms){
     badgeTimer = setTimeout(()=>{ try{ chrome.action.setBadgeText({ text:"" }); }catch(e){} }, ms);
   }catch(e){}
 }
-function sameUrlPair(a, b){
-  const ya = ytIdFromUrl(a), yb = ytIdFromUrl(b);
-  if(ya || yb) return ya === yb;
-  return normUrl(a||"") === normUrl(b||"");
-}
-
 /* 저장도 enrich와 같은 직렬 큐를 통과시킨다 → 서로 덮어쓰지 않는다 */
 async function saveTab(tab){
-  if(!tab || !tab.url || !/^https?:\/\//.test(tab.url)){ flashBadge("×", "#C0392B"); return; }  // not a savable page
+  if(!canSavePage(tab?.url)){ flashBadge("×", "#C0392B"); return null; }  // not a savable page
   const now = Date.now();
   const ytId = ytIdFromUrl(tab.url);
-  let result = "added", prev = null, savedId = null, wrote = false;
+  let duplicate = false, prev = null, savedId = null;
 
-  await queueWrite(local=>{
+  const committed = await queueWrite(local=>{
+    const ex = findSavedPage(local.items, tab.url);
     if(ytId){
-      const ex = local.items.find(it=> it.kind==="yt" && it.id===ytId);
       if(ex){
         savedId = ex.id;
-        if(ex.deletedAt || ex.purged){ prev = JSON.parse(JSON.stringify(ex)); ex.deletedAt=null; ex.purged=null; ex.addedAt=now; ex.title=(tab.title||"").trim() || ("유튜브 영상 · " + ytId); ex.titleTried=false; ex.mTry=0; ex.u=now; result="revived"; }
-        else { result="dup"; return false; }                   // 이미 있으면 쓰지 않는다
+        if(ex.deletedAt || ex.purged){ prev = JSON.parse(JSON.stringify(ex)); ex.deletedAt=null; ex.purged=null; ex.addedAt=now; ex.title=(tab.title||"").trim() || msg("videoFallbackTitle", ytId); ex.titleTried=false; ex.mTry=0; ex.u=now; }
+        else { duplicate=true; return false; }                   // 이미 있으면 쓰지 않는다
       } else {
         savedId = ytId;
-        const title = (tab.title && tab.title.trim()) ? tab.title.trim() : "유튜브 영상 · " + ytId;
+        const title = (tab.title && tab.title.trim()) ? tab.title.trim() : msg("videoFallbackTitle", ytId);
         local.items.unshift({ id:ytId, kind:"yt", url:"https://www.youtube.com/watch?v="+ytId, title, folderId:null, tags:[], opens:0, addedAt:now, deletedAt:null, u:now });
       }
     } else {
-      const norm = normUrl(tab.url);
-      const ex = local.items.find(it=> it.kind==="web" && normUrl(it.url)===norm);
       if(ex){
         savedId = ex.id;
-        if(ex.deletedAt || ex.purged){ prev = JSON.parse(JSON.stringify(ex)); ex.deletedAt=null; ex.purged=null; ex.addedAt=now; ex.mTry=0; ex.u=now; result="revived"; }
-        else { result="dup"; return false; }
+        if(ex.deletedAt || ex.purged){ prev = JSON.parse(JSON.stringify(ex)); ex.deletedAt=null; ex.purged=null; ex.addedAt=now; ex.mTry=0; ex.u=now; }
+        else { duplicate=true; return false; }
       } else {
         savedId = "w"+now+Math.random().toString(36).slice(2,6);
         const title = (tab.title && tab.title.trim()) ? tab.title.trim() : hostOf(tab.url);
         local.items.unshift({ id:savedId, kind:"web", url:tab.url, title, thumb:null, folderId:null, tags:[], opens:0, addedAt:now, deletedAt:null, u:now });
       }
     }
-    wrote = true;
     return true;
   });
 
-  if(result === "dup"){ await setUndo(null); flashBadge("=", "#8A8A8A"); }          // already saved
-  else if(wrote){ await setUndo({ at: now, id: savedId, url: tab.url, prev }); flashBadge("✓", "#0F9E75", ICON_UNDO_MS); enrich(); }   // saved → undo window open
+  if(!committed) return null;
+  if(duplicate){
+    await setUndo(null);
+    flashBadge("=", "#8A8A8A");
+  }else{
+    await setUndo({ at: now, id: savedId, url: tab.url, prev });
+    flashBadge("✓", "#0F9E75", SAVE_BADGE_MS);
+    enrich();
+  }
+  return savedId;
 }
 async function undoLast(windowMs){
   const u = await getUndo();
@@ -264,11 +254,13 @@ async function undoLast(windowMs){
   });
   flashBadge("↩", "#5B4BC7");
 }
-chrome.action.onClicked.addListener(async (tab)=>{
-  const url = tab && tab.url;
-  const lastUndo = await getUndo();
-  if(lastUndo && (Date.now()-lastUndo.at) <= ICON_UNDO_MS && url && sameUrlPair(url, lastUndo.url)) undoLast(ICON_UNDO_MS);   // re-click same page → undo
-  else saveTab(tab);
+chrome.runtime.onMessage.addListener((message, sender, respond)=>{
+  if(message?.type !== "clip-save-tab" || sender.url !== chrome.runtime.getURL("popup.html")) return;
+  chrome.tabs.get(message.tabId).then(tab=>{
+    // The active tab may have navigated since the dashboard showed its title.
+    return tab.url === message.url ? saveTab(tab) : null;
+  }).then(id=>respond({ id }), ()=>respond({ id:null }));
+  return true;
 });
 chrome.commands.onCommand.addListener(async (cmd)=>{
   if(cmd === "save-page"){ try{ const [t] = await chrome.tabs.query({ active:true, currentWindow:true }); if(t) saveTab(t); }catch(e){} }
@@ -280,8 +272,8 @@ function openLibrary(hash){ chrome.tabs.create({ url: chrome.runtime.getURL("lib
 function buildMenus(){
   try{
     chrome.contextMenus.removeAll(()=>{
-      chrome.contextMenus.create({ id:"clip-open",  title:"보관함 열기",       contexts:["action"] });
-      chrome.contextMenus.create({ id:"clip-input", title:"주소 직접 입력…",   contexts:["action"] });
+      chrome.contextMenus.create({ id:"clip-open",  title:msg("menuOpenLibrary"),       contexts:["action"] });
+      chrome.contextMenus.create({ id:"clip-input", title:msg("menuEnterUrl"),   contexts:["action"] });
     });
   }catch(e){}
 }
@@ -299,7 +291,11 @@ chrome.storage.onChanged.addListener((changes, area)=>{
   }
 });
 chrome.runtime.onStartup.addListener(()=> enrich());
-chrome.runtime.onInstalled.addListener(()=>{ buildMenus(); enrich(); });
+chrome.runtime.onInstalled.addListener(({reason})=>{
+  buildMenus();
+  enrich();
+  if(reason === "install") openLibrary("#welcome");
+});
 chrome.runtime.onStartup.addListener(()=> buildMenus());
 chrome.alarms.create("clip-enrich", { periodInMinutes: 1 });
 chrome.alarms.onAlarm.addListener(a=>{ if(a.name === "clip-enrich") enrich(); });

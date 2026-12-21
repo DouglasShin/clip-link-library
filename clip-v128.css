@@ -339,3 +339,12 @@ body .clip-menu-item{border-radius:10px}
   .clip-launcher-tile,body .clip-card-thumb,.clip-header-actions .clip-add{transition:none}
   .clip-launcher-tile:hover,body .clip-card:hover .clip-card-thumb{transform:none}
 }
+
+.clip-settings-actions{justify-content:space-between;align-items:flex-end}
+.clip-settings-actions .clip-form-label{margin:0 0 5px}
+.clip-about-row{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px;color:var(--clip-text-muted)}
+.clip-about-row a{color:var(--clip-text);text-decoration:underline;text-underline-offset:3px}
+.clip-footer-donate{display:inline-flex;align-items:center;padding:8px 0;color:var(--clip-text-muted)}
+.clip-footer-donate:hover{color:var(--clip-text)}
+.clip-footer-donate[hidden]{display:none}
+:lang(en) .clip-cover-main h1{font-size:clamp(32px,3.6vw,64px)}

@@ -1,50 +1,51 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>클립 · 보관함</title>
+<title>__MSG_pageTitle__</title>
 <script src="theme-init.js"></script>
 <link href="fonts.css" rel="stylesheet">
 <link href="styles.css" rel="stylesheet">
 <link href="edition.css" rel="stylesheet">
 <link href="library-browser.css" rel="stylesheet">
 <link href="clip-v128.css" rel="stylesheet">
+<link href="welcome.css" rel="stylesheet">
 </head>
-<body>
+<body hidden>
 
 <div class="clip-app" id="app" data-view="home">
   <div class="clip-shell">
     <div class="clip-layout">
 
       <header class="clip-edition-header">
-        <button type="button" class="clip-edition-brand" id="brandHome" aria-label="클립 펼쳐보기"><img src="icons/icon128.png" width="34" height="34" alt="">clip<span>.</span></button>
-        <nav class="clip-tabs" id="mainTabs" aria-label="주 탐색">
-          <button type="button" data-tab="home">펼쳐보기</button>
-          <button type="button" data-tab="fav"><span data-icon="star"></span>즐겨찾기<span class="clip-tab-count" id="tabFavCount"></span></button>
-          <button type="button" data-tab="lib">보관함<span class="clip-tab-count" id="tabLibCount"></span></button>
+        <button type="button" class="clip-edition-brand" id="brandHome" aria-label="__MSG_brandHome__"><img src="icons/icon128.png" width="34" height="34" alt="">clip<span>.</span></button>
+        <nav class="clip-tabs" id="mainTabs" aria-label="__MSG_mainNav__">
+          <button type="button" data-tab="home">__MSG_home__</button>
+          <button type="button" data-tab="fav"><span data-icon="star"></span>__MSG_favorites__<span class="clip-tab-count" id="tabFavCount"></span></button>
+          <button type="button" data-tab="lib">__MSG_library__<span class="clip-tab-count" id="tabLibCount"></span></button>
         </nav>
         <label class="clip-searchbox">
           <span data-icon="search"></span>
-          <input id="searchInput" type="text" placeholder="제목·사이트·태그·메모 검색" autocomplete="off">
-          <button type="button" class="clip-search-clear" id="searchClear" aria-label="검색 지우기" hidden><span data-icon="x" data-icon-size="14"></span></button>
+          <input id="searchInput" type="text" placeholder="__MSG_search__" autocomplete="off">
+          <button type="button" class="clip-search-clear" id="searchClear" aria-label="__MSG_clearSearch__" hidden><span data-icon="x" data-icon-size="14"></span></button>
           <kbd class="clip-search-kbd" aria-hidden="true">/</kbd>
         </label>
-        <div class="clip-header-actions"><span class="clip-version">v1.31.1</span><button type="button" id="quickTheme" class="clip-tool-button" aria-label="라이트·다크 전환"><span data-icon="sun-moon"></span></button><button type="button" class="clip-add" id="homeSaveBtn"><span data-icon="plus"></span><span>링크 저장</span></button></div>
+        <div class="clip-header-actions"><span class="clip-version"></span><button type="button" id="quickTheme" class="clip-tool-button" aria-label="__MSG_toggleTheme__"><span data-icon="sun-moon"></span></button><button type="button" class="clip-add" id="homeSaveBtn"><span data-icon="plus"></span><span>__MSG_saveLinks__</span></button></div>
       </header>
-      <aside class="clip-side" id="sidebar" aria-label="보관함 탐색"></aside>
+      <aside class="clip-side" id="sidebar" aria-label="__MSG_libraryNav__"></aside>
       <div class="clip-drawer-backdrop" id="drawerBackdrop"></div>
 
       <main class="clip-main">
 
         <!-- 펼쳐보기: 표지(자주 가는 곳) → 즐겨찾기 선반 → 다시 발견 · 최근 저장 -->
-        <section class="clip-home" aria-label="펼쳐보기">
+        <section class="clip-home" aria-label="__MSG_home__">
           <div class="clip-edition-cover">
-            <div class="clip-cover-main"><div class="clip-cover-kicker">KEEP WHAT MOVES YOU.</div><h1>취향은<br><span>쌓인다.</span></h1><p class="clip-cover-description">자주 가는 곳으로, 바로.<br>즐겨찾기는 바로 아래에.</p></div>
-            <section class="clip-launcher" id="quickSection" aria-labelledby="quickTitle"><div class="clip-launcher-heading"><h2 id="quickTitle">자주 가는 곳</h2><button type="button" id="manageQuick" aria-pressed="false">고정 편집</button></div><div class="clip-launcher-grid" id="quickList"></div><div class="clip-pin-tray" id="pinTray" hidden></div><p class="clip-launcher-caption">고정한 곳 먼저 · 나머지는 자주 연 웹사이트</p></section>
+            <div class="clip-cover-main"><div class="clip-cover-kicker">__MSG_coverKicker__</div><h1>__MSG_coverTitleFirst__<br><span>__MSG_coverTitleSecond__</span></h1><p class="clip-cover-description">__MSG_coverDescriptionFirst__<br>__MSG_coverDescriptionSecond__</p></div>
+            <section class="clip-launcher" id="quickSection" aria-labelledby="quickTitle"><div class="clip-launcher-heading"><h2 id="quickTitle">__MSG_frequent__</h2><button type="button" id="manageQuick" aria-pressed="false">__MSG_editPins__</button></div><div class="clip-launcher-grid" id="quickList"></div><div class="clip-pin-tray" id="pinTray" hidden></div><p class="clip-launcher-caption">__MSG_pinOrder__</p></section>
           </div>
           <section class="clip-fav-shelf" id="favShelf" aria-labelledby="favShelfTitle">
-            <div class="clip-fav-head"><h2 id="favShelfTitle"><span data-icon="star"></span>즐겨찾기</h2><div class="clip-fav-chips" id="favChips" role="tablist" aria-label="즐겨찾기 폴더"></div><button type="button" class="clip-fav-all" id="favAll">보관함에서 전부 보기 →</button></div>
+            <div class="clip-fav-head"><h2 id="favShelfTitle"><span data-icon="star"></span>__MSG_favorites__</h2><div class="clip-fav-chips" id="favChips" role="tablist" aria-label="__MSG_favoriteFolders__"></div><button type="button" class="clip-fav-all" id="favAll">__MSG_viewFavoritesInLibrary__</button></div>
             <div id="favRows"></div>
           </section>
         </section>
@@ -54,86 +55,86 @@
           <div class="clip-main-inner" id="mainInner">
           <div class="clip-top">
             <div>
-              <span class="clip-edition-kicker">THE COLLECTION</span><div class="clip-library-breadcrumb" id="libraryBreadcrumb"></div>
-              <h2 class="clip-page-title"><span id="libraryTitle">보관함</span><span class="clip-title-count clip-num" id="libraryCount"></span></h2>
-              <div class="clip-page-sub" id="librarySub">저장한 링크를 폴더·태그·검색으로 정리해요.</div>
+              <span class="clip-edition-kicker">__MSG_libraryKicker__</span><div class="clip-library-breadcrumb" id="libraryBreadcrumb"></div>
+              <h2 class="clip-page-title"><span id="libraryTitle">__MSG_library__</span><span class="clip-title-count clip-num" id="libraryCount"></span></h2>
+              <div class="clip-page-sub" id="librarySub">__MSG_libraryDescription__</div>
             </div>
-            <button type="button" class="clip-secondary" id="captureToggle" aria-expanded="false" aria-controls="capture">주소 붙여넣기 <span data-icon="plus"></span></button>
+            <button type="button" class="clip-secondary" id="captureToggle" aria-expanded="false" aria-controls="capture">__MSG_pasteUrl__ <span data-icon="plus"></span></button>
           </div>
 
           <div class="clip-toolbar">
-            <div class="clip-kind-filter" id="kindFilter" role="group" aria-label="링크 종류">
-              <button type="button" data-kind-filter="all" aria-pressed="true">모두 <span class="clip-num" data-kind-count="all"></span></button>
-              <button type="button" data-kind-filter="web" aria-pressed="false">웹사이트 <span class="clip-num" data-kind-count="web"></span></button>
-              <button type="button" data-kind-filter="yt" aria-pressed="false"><span class="clip-youtube"><span data-icon="play"></span></span>영상 <span class="clip-num" data-kind-count="yt"></span></button>
+            <div class="clip-kind-filter" id="kindFilter" role="group" aria-label="__MSG_linkTypes__">
+              <button type="button" data-kind-filter="all" aria-pressed="true">__MSG_allTypes__ <span class="clip-num" data-kind-count="all"></span></button>
+              <button type="button" data-kind-filter="web" aria-pressed="false">__MSG_websites__ <span class="clip-num" data-kind-count="web"></span></button>
+              <button type="button" data-kind-filter="yt" aria-pressed="false"><span class="clip-youtube"><span data-icon="play"></span></span>__MSG_videos__ <span class="clip-num" data-kind-count="yt"></span></button>
             </div>
-            <select class="clip-select clip-sort" id="sortSel" aria-label="정렬">
-              <option value="new">최근 저장순</option>
-              <option value="old">오래된순</option>
-              <option value="title">제목순 (ㄱ→ㅎ)</option>
-              <option value="opens">자주 연 순</option>
-              <option value="week">이번 주 저장만</option>
+            <select class="clip-select clip-sort" id="sortSel" aria-label="__MSG_sort__">
+              <option value="new">__MSG_newestFirst__</option>
+              <option value="old">__MSG_oldestFirst__</option>
+              <option value="title">__MSG_titleOrder__</option>
+              <option value="opens">__MSG_mostOpened__</option>
+              <option value="week">__MSG_savedThisWeekOnly__</option>
             </select>
-            <select class="clip-select clip-period" id="periodSel" aria-label="기간" hidden>
-              <option value="all">전체 기간</option>
-              <option value="today">오늘</option>
-              <option value="week">이번 주</option>
-              <option value="month">이번 달</option>
+            <select class="clip-select clip-period" id="periodSel" aria-label="__MSG_timeRange__" hidden>
+              <option value="all">__MSG_allTime__</option>
+              <option value="today">__MSG_today__</option>
+              <option value="week">__MSG_thisWeek__</option>
+              <option value="month">__MSG_thisMonth__</option>
             </select>
-            <div class="clip-view-buttons" id="viewSeg" aria-label="보기 방식">
-              <button type="button" class="clip-icon-button" data-layout="grid" aria-label="카드 보기" aria-pressed="false"><span data-icon="layout-grid"></span><span class="clip-layout-label">카드</span></button>
-              <button type="button" class="clip-icon-button" data-layout="list" aria-label="목록 보기" aria-pressed="false"><span data-icon="list"></span><span class="clip-layout-label">목록</span></button>
+            <div class="clip-view-buttons" id="viewSeg" aria-label="__MSG_layout__">
+              <button type="button" class="clip-icon-button" data-layout="grid" aria-label="__MSG_gridView__" aria-pressed="false"><span data-icon="layout-grid"></span><span class="clip-layout-label">__MSG_cards__</span></button>
+              <button type="button" class="clip-icon-button" data-layout="list" aria-label="__MSG_listView__" aria-pressed="false"><span data-icon="list"></span><span class="clip-layout-label">__MSG_list__</span></button>
             </div>
-            <button type="button" class="clip-tool-button" id="selectToggle" aria-label="선택 모드" aria-pressed="false" hidden><span data-icon="square-check-big" data-icon-size="17"></span></button>
+            <button type="button" class="clip-tool-button" id="selectToggle" aria-label="__MSG_selectMode__" aria-pressed="false" hidden><span data-icon="square-check-big" data-icon-size="17"></span></button>
           </div>
           <div class="clip-filter-row" id="tagBar" hidden></div>
 
-          <div class="clip-select-bar" id="selectBar" role="toolbar" aria-label="선택한 항목" hidden>
-            <span id="selCount">0개 선택됨</span>
+          <div class="clip-select-bar" id="selectBar" role="toolbar" aria-label="__MSG_selectedItems__" hidden>
+            <span id="selCount">__MSG_noSelection__</span>
             <div class="clip-select-actions">
-              <button type="button" id="selFav">★ 즐겨찾기</button>
-              <button type="button" id="selMove">폴더 이동</button>
-              <button type="button" id="selTrash" class="is-danger">삭제</button>
-              <button type="button" id="selCancel" aria-label="선택 해제">✕</button>
+              <button type="button" id="selFav">__MSG_bulkFavorite__</button>
+              <button type="button" id="selMove">__MSG_moveFolderShort__</button>
+              <button type="button" id="selTrash" class="is-danger">__MSG_delete__</button>
+              <button type="button" id="selCancel" aria-label="__MSG_clearSelection__">✕</button>
             </div>
           </div>
 
           <div class="clip-list-header">
-            <h3 id="listTitle">전체</h3>
+            <h3 id="listTitle">__MSG_all__</h3>
             <span class="clip-num" id="listCount"></span>
           </div>
 
           <div id="cards" aria-live="polite"></div>
-          <div class="clip-edition-end" id="editionEnd" hidden><button type="button" class="clip-secondary" id="seeAll">보관함 전체 보기 <span data-icon="external-link"></span></button></div>
-          <section class="clip-rediscover-section" aria-label="저장한 링크 다시 발견">
-            <div class="clip-rediscover"><div class="clip-pick-top"><span>오늘 펼쳐볼 링크</span><span id="pickIndex"></span></div><div class="clip-pick-middle"><span class="clip-pick-kicker">SAVED, NOT FORGOTTEN</span><h2 id="pickTitle"></h2><p id="pickNote"></p></div><div class="clip-pick-bottom"><button type="button" id="pickOpen">꺼내보기 <span data-icon="external-link"></span></button><button type="button" id="pickNext" aria-label="다음 안 읽은 링크"><span data-icon="chevron-down"></span></button></div></div>
+          <div class="clip-edition-end" id="editionEnd" hidden><button type="button" class="clip-secondary" id="seeAll">__MSG_viewLibrary__ <span data-icon="external-link"></span></button></div>
+          <section class="clip-rediscover-section" aria-label="__MSG_rediscoverLinks__">
+            <div class="clip-rediscover"><div class="clip-pick-top"><span>__MSG_pickOfTheDay__</span><span id="pickIndex"></span></div><div class="clip-pick-middle"><span class="clip-pick-kicker">__MSG_rediscoverKicker__</span><h2 id="pickTitle"></h2><p id="pickNote"></p></div><div class="clip-pick-bottom"><button type="button" id="pickOpen">__MSG_openPick__ <span data-icon="external-link"></span></button><button type="button" id="pickNext" aria-label="__MSG_nextUnread__"><span data-icon="chevron-down"></span></button></div></div>
           </section>
           </div>
         </section>
 
       </main>
-      <footer class="clip-edition-footer"><div><strong>clip.</strong><span>호기심은 저장할 가치가 있다.</span></div><nav aria-label="보조 탐색"><button type="button" id="footerFrequent">자주 가는 곳</button><button type="button" id="footerTrash">휴지통 <span id="footerTrashCount"></span></button><button type="button" id="footerSettings">설정</button></nav></footer>
+      <footer class="clip-edition-footer"><div><strong>clip.</strong><span>__MSG_footerTagline__</span></div><nav aria-label="__MSG_secondaryNav__"><button type="button" id="footerFrequent">__MSG_frequent__</button><button type="button" id="footerTrash">__MSG_trash__ <span id="footerTrashCount"></span></button><button type="button" id="footerSettings">__MSG_settings__</button><a id="footerDonate" class="clip-footer-donate" target="_blank" rel="noopener noreferrer" aria-label="__MSG_donate__" title="__MSG_donate__" hidden><span data-icon="heart"></span></a></nav></footer>
     </div>
   </div>
-  <nav class="clip-bottom-tabs" aria-label="주 탐색 (모바일)">
-    <button type="button" data-tab="home"><span data-icon="house"></span><span>펼쳐보기</span></button>
-    <button type="button" data-tab="fav"><span data-icon="star"></span><span>즐겨찾기</span></button>
-    <button type="button" id="bottomSave" aria-label="링크 저장"><span class="clip-bottom-plus"><span data-icon="plus"></span></span><span>저장</span></button>
-    <button type="button" data-tab="lib"><span data-icon="folder"></span><span>보관함</span></button>
+  <nav class="clip-bottom-tabs" aria-label="__MSG_mobileNav__">
+    <button type="button" data-tab="home"><span data-icon="house"></span><span>__MSG_home__</span></button>
+    <button type="button" data-tab="fav"><span data-icon="star"></span><span>__MSG_favorites__</span></button>
+    <button type="button" id="bottomSave" aria-label="__MSG_saveLinks__"><span class="clip-bottom-plus"><span data-icon="plus"></span></span><span>__MSG_save__</span></button>
+    <button type="button" data-tab="lib"><span data-icon="folder"></span><span>__MSG_library__</span></button>
   </nav>
 </div>
 
 <!-- 링크 저장 (데스크톱 대화상자 · 모바일 하단 시트) -->
 <div class="clip-capture-scrim" id="captureScrim" hidden></div>
 <div class="clip-capture" id="capture" role="dialog" aria-modal="true" aria-labelledby="captureTitle" hidden>
-  <div class="clip-capture-head"><h3 id="captureTitle">링크 저장</h3><button type="button" id="captureClose" aria-label="닫기"><span data-icon="x"></span></button></div>
-  <div class="clip-capture-row"><span data-icon="link-2" data-icon-size="18"></span><input id="urlInput" type="text" placeholder="링크를 붙여넣거나 입력 · 여러 개도 OK" autocomplete="off"></div>
+  <div class="clip-capture-head"><h3 id="captureTitle">__MSG_saveLinks__</h3><button type="button" id="captureClose" aria-label="__MSG_close__"><span data-icon="x"></span></button></div>
+  <div class="clip-capture-row"><span data-icon="link-2" data-icon-size="18"></span><input id="urlInput" type="text" placeholder="__MSG_pasteMultiple__" autocomplete="off"></div>
   <div class="clip-capture-actions">
-    <button type="button" class="clip-capture-ghost" id="clipBtn">클립보드에서</button>
-    <button type="button" class="clip-capture-ghost" id="libSaveBtn">지금 보는 페이지</button>
-    <button type="button" class="clip-compact-add" id="addBtn">저장</button>
+    <button type="button" class="clip-capture-ghost" id="clipBtn">__MSG_fromClipboard__</button>
+    <button type="button" class="clip-capture-ghost" id="libSaveBtn">__MSG_currentPage__</button>
+    <button type="button" class="clip-compact-add" id="addBtn">__MSG_save__</button>
   </div>
-  <p class="clip-capture-hint">Alt+C 현재 페이지 저장 · Alt+Z 60초 안에 취소</p>
+  <p class="clip-capture-hint">__MSG_captureShortcuts__</p>
 </div>
 
 <div id="toast" class="clip-toast" role="status" aria-live="polite"></div>
@@ -153,18 +154,18 @@
 <!-- 항목 편집 모달 -->
 <div id="itemModal" class="clip-modal-backdrop">
   <div class="clip-modal" role="dialog" aria-modal="true" aria-labelledby="itemModalTitle">
-    <h3 id="itemModalTitle">항목 편집</h3>
-    <label class="clip-form-label" for="imTitle">제목</label>
+    <h3 id="itemModalTitle">__MSG_editItem__</h3>
+    <label class="clip-form-label" for="imTitle">__MSG_title__</label>
     <input type="text" id="imTitle" class="clip-field">
-    <label class="clip-form-label" for="imNote">메모</label>
-    <textarea id="imNote" class="clip-field" placeholder="왜 저장했는지, 어디를 참고할지 (선택)"></textarea>
-    <label class="clip-form-label" for="imTagInput">태그</label>
+    <label class="clip-form-label" for="imNote">__MSG_note__</label>
+    <textarea id="imNote" class="clip-field" placeholder="__MSG_notePlaceholder__"></textarea>
+    <label class="clip-form-label" for="imTagInput">__MSG_tags__</label>
     <div id="imTags" class="clip-tag-edit"></div>
-    <input type="text" id="imTagInput" class="clip-field" placeholder="태그 입력 후 Enter" list="tagOptions" autocomplete="off">
+    <input type="text" id="imTagInput" class="clip-field" placeholder="__MSG_tagPlaceholder__" list="tagOptions" autocomplete="off">
     <datalist id="tagOptions"></datalist>
     <div class="clip-modal-actions">
-      <button type="button" class="clip-secondary" id="imCancel">취소</button>
-      <button type="button" class="clip-add" id="imSave">저장</button>
+      <button type="button" class="clip-secondary" id="imCancel">__MSG_cancel__</button>
+      <button type="button" class="clip-add" id="imSave">__MSG_save__</button>
     </div>
   </div>
 </div>
@@ -172,36 +173,71 @@
 <!-- 설정 모달 -->
 <div id="settingsModal" class="clip-modal-backdrop">
   <div class="clip-modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
-    <h3 id="settingsTitle">설정</h3>
+    <h3 id="settingsTitle">__MSG_settings__</h3>
 
-    <span class="clip-form-label">테마</span>
+    <span class="clip-form-label">__MSG_theme__</span>
     <div class="clip-theme-options" id="themeSeg">
-      <button type="button" class="clip-theme-option" data-theme-choice="system">시스템</button>
-      <button type="button" class="clip-theme-option" data-theme-choice="light">라이트</button>
-      <button type="button" class="clip-theme-option" data-theme-choice="dark">다크</button>
+      <button type="button" class="clip-theme-option" data-theme-choice="system">__MSG_themeSystem__</button>
+      <button type="button" class="clip-theme-option" data-theme-choice="light">__MSG_themeLight__</button>
+      <button type="button" class="clip-theme-option" data-theme-choice="dark">__MSG_themeDark__</button>
     </div>
 
-    <span class="clip-form-label">백업</span>
+    <span class="clip-form-label">__MSG_backup__</span>
     <div class="clip-set-row">
-      <button type="button" class="clip-secondary" id="setExport">내보내기</button>
-      <button type="button" class="clip-secondary" id="setImport">가져오기</button>
+      <button type="button" class="clip-secondary" id="setExport">__MSG_export__</button>
+      <button type="button" class="clip-secondary" id="setImport">__MSG_import__</button>
     </div>
 
-    <span class="clip-form-label">복원 지점</span>
+    <span class="clip-form-label">__MSG_welcomeGuide__</span>
+    <div class="clip-replay-row">
+      <span>__MSG_welcomeReplayDesc__</span>
+      <button type="button" class="clip-secondary" id="setReplay"><span data-icon="book-open"></span>__MSG_welcomeReplay__</button>
+    </div>
+
+    <span class="clip-form-label">__MSG_restorePoint__</span>
     <div id="setSnapshots" class="clip-snaps"></div>
 
-    <span class="clip-form-label">통계</span>
+    <span class="clip-form-label">__MSG_stats__</span>
     <div id="setStats" class="clip-stats"></div>
 
-    <div class="clip-modal-actions">
-      <button type="button" class="clip-secondary" id="setClose">닫기</button>
+    <div class="clip-modal-actions clip-settings-actions">
+      <div>
+        <span class="clip-form-label">__MSG_aboutClip__</span>
+        <div class="clip-about-row">
+          <span id="aboutVersion" class="clip-num"></span>
+          <a id="settingsDonate" target="_blank" rel="noopener noreferrer" hidden>__MSG_donate__</a>
+        </div>
+      </div>
+      <button type="button" class="clip-secondary" id="setClose">__MSG_close__</button>
+    </div>
+  </div>
+</div>
+
+<div id="welcomeModal" class="clip-modal-backdrop">
+  <div class="clip-modal" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+    <button type="button" id="welcomeClose" aria-label="__MSG_close__"><span data-icon="x" data-icon-size="18"></span></button>
+    <div class="welcome-header">
+      <img src="icons/icon128.png" width="48" height="48" alt="">
+      <div><h3 id="welcomeTitle">__MSG_welcomeTitle__</h3><p>__MSG_welcomeSubtitle__</p></div>
+    </div>
+    <div id="welcomeSteps"></div>
+    <div class="welcome-footer">
+      <button type="button" id="welcomeSkip" class="welcome-skip">__MSG_welcomeSkip__</button>
+      <div id="welcomeDots" role="img" aria-live="polite"><span></span><span></span><span></span><span></span></div>
+      <div class="welcome-actions">
+        <button type="button" id="welcomeBack" class="clip-secondary"><span data-icon="chevron-left"></span>__MSG_welcomeBack__</button>
+        <button type="button" id="welcomeNext" class="clip-add">__MSG_welcomeNext__</button>
+      </div>
     </div>
   </div>
 </div>
 
 <script src="icons.js"></script>
 <script src="release-config.js"></script>
+<script src="i18n.js"></script>
+<script src="save-page.js"></script>
 <script src="core.js"></script>
+<script src="welcome.js"></script>
 <script src="library.js"></script>
 </body>
 </html>

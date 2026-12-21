@@ -1,0 +1,1365 @@
+{
+  "pageTitle": {
+    "message": "클립 · 보관함"
+  },
+  "brandHome": {
+    "message": "클립 펼쳐보기"
+  },
+  "mainNav": {
+    "message": "주 탐색"
+  },
+  "home": {
+    "message": "펼쳐보기"
+  },
+  "favorites": {
+    "message": "즐겨찾기"
+  },
+  "library": {
+    "message": "보관함"
+  },
+  "search": {
+    "message": "제목·사이트·태그·메모 검색"
+  },
+  "clearSearch": {
+    "message": "검색 지우기"
+  },
+  "toggleTheme": {
+    "message": "라이트·다크 전환"
+  },
+  "saveLinks": {
+    "message": "링크 저장"
+  },
+  "libraryNav": {
+    "message": "보관함 탐색"
+  },
+  "coverKicker": {
+    "message": "KEEP WHAT MOVES YOU."
+  },
+  "coverTitleFirst": {
+    "message": "취향은"
+  },
+  "coverTitleSecond": {
+    "message": "쌓인다."
+  },
+  "coverDescriptionFirst": {
+    "message": "자주 가는 곳으로, 바로."
+  },
+  "coverDescriptionSecond": {
+    "message": "즐겨찾기는 바로 아래에."
+  },
+  "frequent": {
+    "message": "자주 가는 곳"
+  },
+  "editPins": {
+    "message": "고정 편집"
+  },
+  "pinOrder": {
+    "message": "고정한 곳 먼저 · 나머지는 자주 연 웹사이트"
+  },
+  "favoriteFolders": {
+    "message": "즐겨찾기 폴더"
+  },
+  "viewFavoritesInLibrary": {
+    "message": "보관함에서 전부 보기 →"
+  },
+  "libraryKicker": {
+    "message": "THE COLLECTION"
+  },
+  "libraryDescription": {
+    "message": "저장한 링크를 폴더·태그·검색으로 정리해요."
+  },
+  "pasteUrl": {
+    "message": "주소 붙여넣기"
+  },
+  "linkTypes": {
+    "message": "링크 종류"
+  },
+  "allTypes": {
+    "message": "모두"
+  },
+  "websites": {
+    "message": "웹사이트"
+  },
+  "videos": {
+    "message": "영상"
+  },
+  "sort": {
+    "message": "정렬"
+  },
+  "newestFirst": {
+    "message": "최근 저장순"
+  },
+  "oldestFirst": {
+    "message": "오래된순"
+  },
+  "titleOrder": {
+    "message": "제목순 (ㄱ→ㅎ)"
+  },
+  "mostOpened": {
+    "message": "자주 연 순"
+  },
+  "savedThisWeekOnly": {
+    "message": "이번 주 저장만"
+  },
+  "timeRange": {
+    "message": "기간"
+  },
+  "allTime": {
+    "message": "전체 기간"
+  },
+  "today": {
+    "message": "오늘"
+  },
+  "thisWeek": {
+    "message": "이번 주"
+  },
+  "thisMonth": {
+    "message": "이번 달"
+  },
+  "layout": {
+    "message": "보기 방식"
+  },
+  "gridView": {
+    "message": "카드 보기"
+  },
+  "cards": {
+    "message": "카드"
+  },
+  "listView": {
+    "message": "목록 보기"
+  },
+  "list": {
+    "message": "목록"
+  },
+  "selectMode": {
+    "message": "선택 모드"
+  },
+  "selectedItems": {
+    "message": "선택한 항목"
+  },
+  "noSelection": {
+    "message": "0개 선택됨"
+  },
+  "bulkFavorite": {
+    "message": "★ 즐겨찾기"
+  },
+  "moveFolderShort": {
+    "message": "폴더 이동"
+  },
+  "delete": {
+    "message": "삭제"
+  },
+  "clearSelection": {
+    "message": "선택 해제"
+  },
+  "all": {
+    "message": "전체"
+  },
+  "viewLibrary": {
+    "message": "보관함 전체 보기"
+  },
+  "rediscoverLinks": {
+    "message": "저장한 링크 다시 발견"
+  },
+  "pickOfTheDay": {
+    "message": "오늘 펼쳐볼 링크"
+  },
+  "rediscoverKicker": {
+    "message": "SAVED, NOT FORGOTTEN"
+  },
+  "openPick": {
+    "message": "꺼내보기"
+  },
+  "nextUnread": {
+    "message": "다음 안 읽은 링크"
+  },
+  "footerTagline": {
+    "message": "호기심은 저장할 가치가 있다."
+  },
+  "secondaryNav": {
+    "message": "보조 탐색"
+  },
+  "trash": {
+    "message": "휴지통"
+  },
+  "settings": {
+    "message": "설정"
+  },
+  "mobileNav": {
+    "message": "주 탐색 (모바일)"
+  },
+  "save": {
+    "message": "저장"
+  },
+  "close": {
+    "message": "닫기"
+  },
+  "pasteMultiple": {
+    "message": "링크를 붙여넣거나 입력 · 여러 개도 OK"
+  },
+  "fromClipboard": {
+    "message": "클립보드에서"
+  },
+  "currentPage": {
+    "message": "지금 보는 페이지"
+  },
+  "captureShortcuts": {
+    "message": "Alt+C 현재 페이지 저장 · Alt+Z 60초 안에 취소"
+  },
+  "editItem": {
+    "message": "항목 편집"
+  },
+  "title": {
+    "message": "제목"
+  },
+  "note": {
+    "message": "메모"
+  },
+  "notePlaceholder": {
+    "message": "왜 저장했는지, 어디를 참고할지 (선택)"
+  },
+  "tags": {
+    "message": "태그"
+  },
+  "tagPlaceholder": {
+    "message": "태그 입력 후 Enter"
+  },
+  "cancel": {
+    "message": "취소"
+  },
+  "theme": {
+    "message": "테마"
+  },
+  "themeSystem": {
+    "message": "시스템"
+  },
+  "themeLight": {
+    "message": "라이트"
+  },
+  "themeDark": {
+    "message": "다크"
+  },
+  "backup": {
+    "message": "백업"
+  },
+  "export": {
+    "message": "내보내기"
+  },
+  "import": {
+    "message": "가져오기"
+  },
+  "restorePoint": {
+    "message": "복원 지점"
+  },
+  "stats": {
+    "message": "통계"
+  },
+  "extensionName": {
+    "message": "클립 — 링크 보관함"
+  },
+  "extensionDescription": {
+    "message": "유튜브·웹 링크를 저장하고 태그·폴더·검색으로 정리하세요. 제목과 썸네일은 자동으로 채워지고, 데이터는 이 브라우저에만 저장됩니다. 광고 없음."
+  },
+  "actionTitle": {
+    "message": "클립 · 대시보드 열기"
+  },
+  "saveCommand": {
+    "message": "지금 보는 페이지를 클립에 저장"
+  },
+  "undoCommand": {
+    "message": "방금 저장 취소"
+  },
+  "pinLimit": {
+    "message": "고정은 최대 6개예요. 먼저 다른 사이트의 고정을 해제해주세요."
+  },
+  "pinSaveFailed": {
+    "message": "고정 설정을 저장하지 못했어요. 다시 시도해주세요."
+  },
+  "shortcutUnpinned": {
+    "message": "바로 가기 고정 해제됨"
+  },
+  "shortcutPinned": {
+    "message": "바로 가기에 고정됨"
+  },
+  "movedToTrashCount": {
+    "message": "$COUNT$개 휴지통으로 이동",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoritedCount": {
+    "message": "$COUNT$개 즐겨찾기로",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "wrongTypeSkipped": {
+    "message": " · $COUNT$개 종류 달라 제외",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveCountWithDetails": {
+    "message": "$COUNT$개 이동됨$DETAILS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "details": {
+        "content": "$2"
+      }
+    }
+  },
+  "noMatchingFolderItems": {
+    "message": "이 폴더로 옮길 수 있는 항목이 없어요(종류 불일치)"
+  },
+  "folderName": {
+    "message": "폴더 이름"
+  },
+  "deleteFolderPrompt": {
+    "message": "폴더를 삭제할까요?"
+  },
+  "deleteNamedFolder": {
+    "message": "“$NAME$”을 삭제합니다.\n",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFolderKeepLinks": {
+    "message": "안에 있던 링크 $COUNT$개는 지워지지 않고 미분류로 이동해요.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteEmptyFolder": {
+    "message": "안에 링크가 없어요."
+  },
+  "folderDeleted": {
+    "message": "폴더를 삭제했어요"
+  },
+  "toggleNamedFolder": {
+    "message": "$NAME$ 접기/펼치기",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "renameNamedFolder": {
+    "message": "$NAME$ 이름 수정",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "rename": {
+    "message": "이름 수정"
+  },
+  "deleteNamed": {
+    "message": "$NAME$ 삭제",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "namedMenu": {
+    "message": "$NAME$ 메뉴",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unread": {
+    "message": "안 읽음"
+  },
+  "unfiled": {
+    "message": "미분류"
+  },
+  "websiteFolders": {
+    "message": "웹사이트 폴더"
+  },
+  "videoFolders": {
+    "message": "영상 폴더"
+  },
+  "smartFolders": {
+    "message": "모아보기"
+  },
+  "addFavoriteFolder": {
+    "message": "즐겨찾기 폴더 추가"
+  },
+  "libraryFolders": {
+    "message": "보관함 폴더"
+  },
+  "folderShortcuts": {
+    "message": "폴더 바로 가기"
+  },
+  "web": {
+    "message": "웹"
+  },
+  "collapse": {
+    "message": "접기"
+  },
+  "moreTags": {
+    "message": "더보기 +$COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "webPage": {
+    "message": "웹페이지"
+  },
+  "select": {
+    "message": "선택"
+  },
+  "openNamed": {
+    "message": "$TITLE$ 열기",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "editItemDetails": {
+    "message": "제목·메모·태그 편집"
+  },
+  "edit": {
+    "message": "편집"
+  },
+  "moveToTrash": {
+    "message": "휴지통으로 이동"
+  },
+  "itemMenu": {
+    "message": "항목 메뉴"
+  },
+  "restore": {
+    "message": "복원"
+  },
+  "deleteForever": {
+    "message": "영구 삭제"
+  },
+  "favoritePath": {
+    "message": "즐겨찾기 / "
+  },
+  "trashDaysLeft": {
+    "message": "$DAYS$일 후 자동 삭제",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleted": {
+    "message": "삭제됨"
+  },
+  "savedYouTubeVideos": {
+    "message": "저장한 YouTube 영상"
+  },
+  "viewAll": {
+    "message": "전체 보기"
+  },
+  "youtubeSearchAliases": {
+    "message": " youtube 유튜브"
+  },
+  "unfiledFavoritePath": {
+    "message": "즐겨찾기 / 미분류"
+  },
+  "youtubeVideos": {
+    "message": "YouTube 영상"
+  },
+  "unfiledWebsitePath": {
+    "message": "웹사이트 / 미분류"
+  },
+  "unfiledVideoPath": {
+    "message": "YouTube 영상 / 미분류"
+  },
+  "libraryPath": {
+    "message": "보관함 / "
+  },
+  "itemCount": {
+    "message": "$COUNT$개",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "trashRetention": {
+    "message": "삭제 후 7일이 지나면 자동으로 사라져요."
+  },
+  "trashEmpty": {
+    "message": "휴지통이 비어 있어요"
+  },
+  "trashEmptyHint": {
+    "message": "삭제한 링크는 7일간 여기 보관된 뒤 자동으로 사라져요."
+  },
+  "emptyTrash": {
+    "message": "휴지통 비우기"
+  },
+  "recent": {
+    "message": "최근 저장"
+  },
+  "recentEmpty": {
+    "message": "첫 번째 발견을 기다리고 있어요"
+  },
+  "recentEmptyHint": {
+    "message": "링크 저장을 누르거나, 웹페이지에서 클립 아이콘을 눌러보세요."
+  },
+  "recentLibrary": {
+    "message": "보관함 →"
+  },
+  "searchResults": {
+    "message": "검색 결과"
+  },
+  "searchResultsFor": {
+    "message": "“$QUERY$” 검색 결과예요.",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchEmpty": {
+    "message": "검색 결과가 없어요"
+  },
+  "searchEmptyHint": {
+    "message": "다른 키워드로 찾아보세요."
+  },
+  "clearQuery": {
+    "message": "검색어 지우기"
+  },
+  "filteredByTag": {
+    "message": "태그로 걸러낸 목록이에요."
+  },
+  "tagEmpty": {
+    "message": "이 태그의 항목이 없어요"
+  },
+  "libraryEmpty": {
+    "message": "아직 비어 있어요"
+  },
+  "libraryEmptyHint": {
+    "message": "유튜브든 웹페이지든, 링크를 복사해서 위에 붙여넣어 보세요."
+  },
+  "frequentDescription": {
+    "message": "$MINIMUM$번 이상 열었는데 즐겨찾기엔 없는 링크예요.",
+    "placeholders": {
+      "minimum": {
+        "content": "$1"
+      }
+    }
+  },
+  "frequentEmpty": {
+    "message": "추천할 게 아직 없어요"
+  },
+  "frequentEmptyHint": {
+    "message": "자주 여는데 즐겨찾기 안 한 링크가 $MINIMUM$번 이상 열리면 여기서 추천해줘요.",
+    "placeholders": {
+      "minimum": {
+        "content": "$1"
+      }
+    }
+  },
+  "unreadDescription": {
+    "message": "저장만 하고 아직 한 번도 열지 않은 링크예요."
+  },
+  "unreadEmpty": {
+    "message": "다 읽었어요"
+  },
+  "unreadEmptyHint": {
+    "message": "저장 후 아직 안 연 링크가 여기 모여요."
+  },
+  "favoritesDescription": {
+    "message": "자주 쓰는 링크를 폴더로 나눠 정리해요."
+  },
+  "favoritesEmpty": {
+    "message": "즐겨찾기가 비어 있어요"
+  },
+  "favoritesEmptyHint": {
+    "message": "카드의 ★ 버튼을 누르면 여기에 모여요."
+  },
+  "unfiledFavoriteHeading": {
+    "message": "즐겨찾기 · 미분류"
+  },
+  "folderEmpty": {
+    "message": "폴더가 비어 있어요"
+  },
+  "favoriteFolderEmptyHint": {
+    "message": "즐겨찾기 카드를 여기로 끌어다 놓아보세요."
+  },
+  "favoriteHeading": {
+    "message": "즐겨찾기 · "
+  },
+  "folderEmptyHint": {
+    "message": "카드를 이 폴더로 끌어다 놓아보세요."
+  },
+  "unfiledHeadingSuffix": {
+    "message": " · 미분류"
+  },
+  "folder": {
+    "message": "폴더"
+  },
+  "unpinShortcut": {
+    "message": "바로 가기 고정 해제"
+  },
+  "pinShortcut": {
+    "message": "바로 가기에 고정"
+  },
+  "noMatchingCategoryItems": {
+    "message": "이 카테고리로 옮길 수 있는 항목이 없어요"
+  },
+  "pinnedPrefix": {
+    "message": "고정됨 · "
+  },
+  "unpin": {
+    "message": "고정 해제"
+  },
+  "pin": {
+    "message": "고정"
+  },
+  "namedPin": {
+    "message": "$TITLE$ 바로 가기 $ACTION$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "action": {
+        "content": "$2"
+      }
+    }
+  },
+  "favoritesShelfEmptyHint": {
+    "message": "카드의 ★를 누르면 여기에 모여요. 홈에서 바로 열 수 있어요."
+  },
+  "seeAllCount": {
+    "message": "전체 $COUNT$개 →",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "done": {
+    "message": "완료"
+  },
+  "pinSlots": {
+    "message": "더 고정하기 · $COUNT$/6",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSitesToPin": {
+    "message": "고정할 웹사이트가 더 없어요"
+  },
+  "rediscoverEmptyTitle": {
+    "message": "다음 발견을 기다리는 중"
+  },
+  "rediscoverDefaultNote": {
+    "message": "저장하고 아직 열지 않은 링크예요."
+  },
+  "rediscoverEmptyHint": {
+    "message": "안 읽은 링크가 생기면 여기서 다시 만나세요."
+  },
+  "shortcutsEmpty": {
+    "message": "바로 갈 웹사이트를 저장해보세요"
+  },
+  "shortcutsEmptyHint": {
+    "message": "YouTube 홈처럼 자주 여는 사이트를 저장하면 여기에 표시돼요."
+  },
+  "savedCount": {
+    "message": "$COUNT$개 저장됨",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "저장됨"
+  },
+  "alreadySaved": {
+    "message": "이미 저장돼 있어요"
+  },
+  "noLinkFound": {
+    "message": "링크를 찾지 못했어요"
+  },
+  "clipboardEmpty": {
+    "message": "클립보드가 비어 있어요"
+  },
+  "clipboardBlocked": {
+    "message": "브라우저가 클립보드 읽기를 막았어요 — Ctrl+V를 써주세요"
+  },
+  "cannotSavePage": {
+    "message": "저장할 수 있는 페이지가 아니에요 — 링크를 붙여넣어 주세요"
+  },
+  "ok": {
+    "message": "확인"
+  },
+  "exportDescription": {
+    "message": "이 브라우저의 보관함을 JSON 파일로 백업해요."
+  },
+  "exportFile": {
+    "message": "로컬 파일로 저장"
+  },
+  "importDescription": {
+    "message": "JSON 파일을 기존 보관함과 병합해요. 가져오기 직전 상태는 복원 지점에 보관해요."
+  },
+  "importFile": {
+    "message": "로컬 파일에서"
+  },
+  "importLinksResult": {
+    "message": "링크  추가 $ADDED$개 · 이미 있어서 건너뜀 $DUPLICATES$개",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "duplicates": {
+        "content": "$2"
+      }
+    }
+  },
+  "importInvalidItems": {
+    "message": "      손상되어 제외 $COUNT$개",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importSkipped": {
+    "message": " · 제외 $COUNT$개",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importFoldersResult": {
+    "message": "폴더  추가 $ADDED$개 · 갱신 $UPDATED$개$DETAILS$",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "updated": {
+        "content": "$2"
+      },
+      "details": {
+        "content": "$3"
+      }
+    }
+  },
+  "importFavoriteFoldersResult": {
+    "message": "즐겨찾기 폴더  추가 $ADDED$개 · 갱신 $UPDATED$개$DETAILS$",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "updated": {
+        "content": "$2"
+      },
+      "details": {
+        "content": "$3"
+      }
+    }
+  },
+  "importFavoritesKept": {
+    "message": "즐겨찾기 폴더에 그대로 들어간 링크 $COUNT$개",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importOrphanFavorites": {
+    "message": "폴더 정보가 없어 새로 만든 즐겨찾기 폴더에 담긴 링크 $COUNT$개",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importCategoryOrder": {
+    "message": "카테고리 순서를 백업 기준으로 맞췄어요"
+  },
+  "importLegacyBackup": {
+    "message": "\n구버전 백업이라 즐겨찾기 폴더 정보가 파일에 없었어요.\n지금 보관함의 즐겨찾기 폴더는 그대로 유지했습니다."
+  },
+  "importCurrentTotals": {
+    "message": "\n지금 보관함: 링크 $LINKS$개 · 폴더 $FOLDERS$개 · 즐겨찾기 폴더 $FAVORITE_FOLDERS$개",
+    "placeholders": {
+      "links": {
+        "content": "$1"
+      },
+      "folders": {
+        "content": "$2"
+      },
+      "favorite_folders": {
+        "content": "$3"
+      }
+    }
+  },
+  "importComplete": {
+    "message": "가져오기 완료"
+  },
+  "undoImport": {
+    "message": "가져오기 전 상태로 되돌리기"
+  },
+  "importUndone": {
+    "message": "가져오기 전 상태로 되돌렸어요"
+  },
+  "restoreFailed": {
+    "message": "되돌리기에 실패했어요"
+  },
+  "beforeFileImport": {
+    "message": "로컬 파일 가져오기 전"
+  },
+  "importStopped": {
+    "message": "가져오기를 멈췄어요"
+  },
+  "libraryUnchangedSuffix": {
+    "message": "\n보관함은 그대로입니다."
+  },
+  "importFailed": {
+    "message": "가져오기 실패"
+  },
+  "invalidBackupUnchanged": {
+    "message": "올바른 백업 파일이 아니에요.\n보관함은 그대로입니다."
+  },
+  "selectedCount": {
+    "message": "$COUNT$개 선택",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelected": {
+    "message": "선택 삭제"
+  },
+  "deleteSelectedPrompt": {
+    "message": "$COUNT$개를 휴지통으로 옮길까요? (7일 후 자동 삭제)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedToFavoritesCount": {
+    "message": "$COUNT$개 즐겨찾기에 추가",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveSameKindOnly": {
+    "message": "같은 종류(유튜브 또는 웹)끼리만 폴더 이동돼요"
+  },
+  "noFoldersToMoveTo": {
+    "message": "이동할 폴더가 없어요 — 상단 폴더 메뉴에서 먼저 만들어주세요"
+  },
+  "moveToUnfiled": {
+    "message": "미분류로 빼기"
+  },
+  "moveToFolder": {
+    "message": "폴더로 이동"
+  },
+  "moveSelectedPrompt": {
+    "message": "선택한 $COUNT$개를 어느 폴더로 옮길까요?",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "movedCount": {
+    "message": "$COUNT$개 이동됨",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeTag": {
+    "message": "태그 제거"
+  },
+  "frequentTags": {
+    "message": "자주 쓴 태그"
+  },
+  "noTags": {
+    "message": "아직 태그가 없어요."
+  },
+  "totalClips": {
+    "message": "총 클립"
+  },
+  "savedThisWeek": {
+    "message": "이번 주 저장"
+  },
+  "categoryDistribution": {
+    "message": "카테고리 분포"
+  },
+  "youtubeCount": {
+    "message": "유튜브 $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "webCount": {
+    "message": "웹 $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRestorePoints": {
+    "message": "아직 복원 지점이 없어요. JSON 파일을 가져오면 직전 상태가 여기에 자동 저장됩니다."
+  },
+  "restorePointMeta": {
+    "message": "$DATE$ · 링크 $LINKS$ · 폴더 $FOLDERS$ · 즐겨찾기 폴더 $FAVORITE_FOLDERS$",
+    "placeholders": {
+      "date": {
+        "content": "$1"
+      },
+      "links": {
+        "content": "$2"
+      },
+      "folders": {
+        "content": "$3"
+      },
+      "favorite_folders": {
+        "content": "$4"
+      }
+    }
+  },
+  "revert": {
+    "message": "되돌리기"
+  },
+  "revertPrompt": {
+    "message": "이 복원 지점으로 되돌릴까요?"
+  },
+  "revertDetails": {
+    "message": "$LABEL$\n$DATE$\n\n되돌린 뒤: 링크 $RESTORED_LINKS$ · 폴더 $RESTORED_FOLDERS$ · 즐겨찾기 폴더 $RESTORED_FAVORITE_FOLDERS$\n지금:      링크 $CURRENT_LINKS$ · 폴더 $CURRENT_FOLDERS$ · 즐겨찾기 폴더 $CURRENT_FAVORITE_FOLDERS$\n\n지금 상태도 복원 지점으로 자동 저장돼서, 이 되돌리기도 다시 취소할 수 있어요.",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      },
+      "restored_links": {
+        "content": "$3"
+      },
+      "restored_folders": {
+        "content": "$4"
+      },
+      "restored_favorite_folders": {
+        "content": "$5"
+      },
+      "current_links": {
+        "content": "$6"
+      },
+      "current_folders": {
+        "content": "$7"
+      },
+      "current_favorite_folders": {
+        "content": "$8"
+      }
+    }
+  },
+  "reverted": {
+    "message": "복원 지점으로 되돌렸어요"
+  },
+  "recoveredFolder": {
+    "message": "복구된 폴더"
+  },
+  "serializeFailed": {
+    "message": "데이터를 저장 형식으로 바꾸지 못했어요"
+  },
+  "savingRecovered": {
+    "message": "저장이 다시 정상 동작해요"
+  },
+  "storageFull": {
+    "message": "저장 공간이 가득 찼어요 · 휴지통을 비우거나 백업 후 정리해 주세요"
+  },
+  "storageFailed": {
+    "message": "저장 실패 — 방금 변경사항이 반영되지 않았어요"
+  },
+  "defaultFolderName": {
+    "message": "폴더 $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "movedToFolder": {
+    "message": "폴더로 이동됨"
+  },
+  "removedFromFolder": {
+    "message": "폴더에서 빼냄"
+  },
+  "defaultFavoriteFolderName": {
+    "message": "즐겨찾기 폴더 $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "movedToFavoriteFolder": {
+    "message": "즐겨찾기 폴더로 이동됨"
+  },
+  "movedToUnfiledFavorites": {
+    "message": "즐겨찾기 미분류로"
+  },
+  "trashedItem": {
+    "message": "휴지통으로 이동 · 7일 후 삭제"
+  },
+  "restored": {
+    "message": "복원됨"
+  },
+  "deletedForever": {
+    "message": "영구 삭제됨"
+  },
+  "trashEmptied": {
+    "message": "휴지통을 비웠어요"
+  },
+  "backupExported": {
+    "message": "백업 파일을 내보냈어요 · $COUNT$개",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "exportFailed": {
+    "message": "내보내기에 실패했어요"
+  },
+  "backupNotObject": {
+    "message": "백업 파일 형식이 아니에요 (JSON 객체가 아님)"
+  },
+  "backupNoItems": {
+    "message": "백업 파일에 items 목록이 없어요"
+  },
+  "backupTooNew": {
+    "message": "더 새로운 버전의 백업이에요 (형식 v$VERSION$). 클립을 먼저 업데이트해 주세요.",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "backupUnreadable": {
+    "message": "JSON을 읽지 못했어요. 올바른 백업 파일인지 확인해 주세요."
+  },
+  "importWriteFailed": {
+    "message": "저장하지 못해 가져오기를 멈췄어요. 기존 보관함은 그대로입니다."
+  },
+  "restorePointWriteFailed": {
+    "message": "복원 지점을 만들지 못해 작업을 멈췄어요. 저장 공간이 부족할 수 있어요 · 휴지통을 비우거나 파일로 내보낸 뒤 다시 시도해 주세요."
+  },
+  "beforeRevert": {
+    "message": "되돌리기 직전"
+  },
+  "youtube": {
+    "message": "유튜브"
+  },
+  "justNow": {
+    "message": "방금"
+  },
+  "menuOpenLibrary": {
+    "message": "보관함 열기"
+  },
+  "menuEnterUrl": {
+    "message": "주소 직접 입력…"
+  },
+  "aboutClip": {
+    "message": "클립 정보"
+  },
+  "donate": {
+    "message": "Ko-fi로 후원하기"
+  },
+  "searchInScope": {
+    "message": "$SCOPE$에서 제목·사이트·태그·메모 검색",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeFavorite": {
+    "message": "즐겨찾기 해제"
+  },
+  "addFavorite": {
+    "message": "즐겨찾기 추가"
+  },
+  "favoriteWebsitesEmpty": {
+    "message": "이 폴더에 즐겨찾기한 웹사이트가 아직 없어요."
+  },
+  "favoriteVideosEmpty": {
+    "message": "이 폴더에 즐겨찾기한 영상이 아직 없어요."
+  },
+  "videoFallbackTitle": {
+    "message": "유튜브 영상 · $VIDEO_ID$",
+    "placeholders": {
+      "video_id": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesAgo": {
+    "message": "$MINUTES$분 전",
+    "placeholders": {
+      "minutes": {
+        "content": "$1"
+      }
+    }
+  },
+  "hoursAgo": {
+    "message": "$HOURS$시간 전",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "daysAgo": {
+    "message": "$DAYS$일 전",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "addWebsiteFolder": {
+    "message": "웹사이트 폴더 추가"
+  },
+  "addVideoFolder": {
+    "message": "영상 폴더 추가"
+  },
+  "favoriteType": {
+    "message": "즐겨찾기 $TYPE$",
+    "placeholders": {
+      "type": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupCurrent": {
+    "message": "지금 보는 페이지"
+  },
+  "popupSave": {
+    "message": "이 페이지 저장"
+  },
+  "popupSaving": {
+    "message": "저장 중…"
+  },
+  "popupEdit": {
+    "message": "태그·메모 편집"
+  },
+  "popupSearch": {
+    "message": "제목·사이트·태그·메모 검색"
+  },
+  "recentSaved": {
+    "message": "최근 저장"
+  },
+  "popupHint": {
+    "message": "로 바로 저장"
+  },
+  "popupEmpty": {
+    "message": "저장한 링크가 없어요"
+  },
+  "popupDemoTitle": {
+    "message": "주말 사워도우 만들기 — 발효 시간 정리"
+  },
+  "popupDemoBread": {
+    "message": "주말 사워도우"
+  },
+  "popupDemoTravel": {
+    "message": "교토 여행 지도"
+  },
+  "popupDemoCss": {
+    "message": "CSS 레이아웃"
+  },
+  "popupDemoPoster": {
+    "message": "포스터 영감"
+  },
+  "popupDemoVideo": {
+    "message": "5분 아침 스트레칭 · 예시"
+  },
+  "welcomeTitle": {
+    "message": "Welcome to Clip"
+  },
+  "welcomeSubtitle": {
+    "message": "클립에 오신 걸 환영해요"
+  },
+  "welcomeSkip": {
+    "message": "건너뛰기"
+  },
+  "welcomeBack": {
+    "message": "이전"
+  },
+  "welcomeNext": {
+    "message": "다음"
+  },
+  "welcomeStart": {
+    "message": "시작하기"
+  },
+  "welcomeShortcutsTitle": {
+    "message": "시작하기 · 저장은 이렇게 해요"
+  },
+  "welcomeIcon": {
+    "message": "클립 아이콘 클릭 → 대시보드 열기"
+  },
+  "welcomeIconDesc": {
+    "message": "저장·검색·최근 링크를 한곳에서 봐요. 열기만 해서는 저장되지 않아요"
+  },
+  "welcomeSave": {
+    "message": "바로 저장"
+  },
+  "welcomeSaveDesc": {
+    "message": "지금 보는 페이지를 보관함에 넣어요"
+  },
+  "welcomeUndo": {
+    "message": "저장 취소"
+  },
+  "welcomeUndoDesc": {
+    "message": "방금 한 저장을 되돌려요 (60초 이내)"
+  },
+  "welcomeJump": {
+    "message": "검색창으로 이동"
+  },
+  "welcomeJumpDesc": {
+    "message": "보관함 화면에서 눌러요"
+  },
+  "welcomeDashboardTitle": {
+    "message": "대시보드 · 아이콘 하나로 열려요"
+  },
+  "welcomeDashboardSave": {
+    "message": "지금 보는 페이지를 한 번에 저장해요. 이미 저장했다면 “저장됨”이 보여요."
+  },
+  "welcomeDashboardSearch": {
+    "message": "제목·사이트·태그·메모를 바로 찾아요."
+  },
+  "welcomeDashboardRecent": {
+    "message": "최근 저장한 5개예요. 누르면 링크가 열려요."
+  },
+  "welcomeDashboardLibrary": {
+    "message": "전체 링크는 보관함에서 정리해요."
+  },
+  "welcomeOrganizeTitle": {
+    "message": "정리 · 쌓인 링크를 다시 찾기 쉽게"
+  },
+  "welcomeTags": {
+    "message": "태그 달기"
+  },
+  "welcomeTagsDesc": {
+    "message": "링크마다 태그를 달아 두고, 위쪽 태그 칩으로 골라 볼 수 있어요."
+  },
+  "welcomeSearch": {
+    "message": "검색"
+  },
+  "welcomeSearchDesc": {
+    "message": "제목·사이트·태그·메모를 한 번에 찾아요."
+  },
+  "welcomeNotes": {
+    "message": "메모 쓰기"
+  },
+  "welcomeFolders": {
+    "message": "폴더"
+  },
+  "welcomeFoldersDesc": {
+    "message": "폴더로 나눠 두면 왼쪽 목록에서 바로 열 수 있어요."
+  },
+  "welcomeBackupTitle": {
+    "message": "백업 · 내 링크를 안전하게"
+  },
+  "welcomeLocalOnly": {
+    "message": "이 브라우저에만"
+  },
+  "welcomeExportDesc": {
+    "message": "링크를 파일 하나로 저장해요"
+  },
+  "welcomeImportDesc": {
+    "message": "백업 파일로 링크를 되살려요"
+  },
+  "welcomeBackupWarning": {
+    "message": "확장을 지우면 링크도 함께 지워질 수 있어요. 가끔 내보내기로 백업해 두세요."
+  },
+  "welcomeGuide": {
+    "message": "사용법"
+  },
+  "welcomeReplay": {
+    "message": "다시 보기"
+  },
+  "welcomeReplayDesc": {
+    "message": "클립 사용법을 다시 볼 수 있어요"
+  },
+  "welcomePage": {
+    "message": "$PAGE$ / $TOTAL$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "welcomeChangeShortcuts": {
+    "message": "단축키는 $LOCATION$ 에서 바꿀 수 있어요",
+    "placeholders": {
+      "location": {
+        "content": "$1"
+      }
+    }
+  },
+  "welcomeNotesDesc": {
+    "message": "카드 ··· 메뉴의 “$EDIT$”에서 적어 둬요.",
+    "placeholders": {
+      "edit": {
+        "content": "$1"
+      }
+    }
+  },
+  "welcomeLocalStorage": {
+    "message": "링크 목록은 $LOCAL$ 저장돼요.",
+    "placeholders": {
+      "local": {
+        "content": "$1"
+      }
+    }
+  },
+  "welcomeBackupPath": {
+    "message": "$SETTINGS$ → $BACKUP$ → $ACTION$",
+    "placeholders": {
+      "settings": {
+        "content": "$1"
+      },
+      "backup": {
+        "content": "$2"
+      },
+      "action": {
+        "content": "$3"
+      }
+    }
+  }
+}

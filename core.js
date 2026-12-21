@@ -2,6 +2,7 @@
    Pages set window.onStateChange() to re-render after data changes. */
 
 const KEY = "clip-yt-saver-v1";
+const $ = (id) => document.getElementById(id);
 const FOLDER_COLORS = ["#E8503A","#5B4BC7","#0F9E75","#E0991A","#D4537E","#378ADD"];
 let state = { items: [], folders: [] };
 const selfWrites = new Set(); // exact JSON of writes this context made, to ignore our own echoes
@@ -39,7 +40,7 @@ function normalize(){
   // than orphaning the items. Never silently null a favFolder link — that loses data.
   state.items.forEach(it=>{
     if(it.favFolder && !state.favFolders.some(f=>f.id===it.favFolder)){
-      state.favFolders.push({ id: it.favFolder, name:"복구된 폴더", color: FOLDER_COLORS[state.favFolders.length % FOLDER_COLORS.length], pos: state.favFolders.length, u: (it.u||Date.now()) });
+      state.favFolders.push({ id: it.favFolder, name:msg("recoveredFolder"), color: FOLDER_COLORS[state.favFolders.length % FOLDER_COLORS.length], pos: state.favFolders.length, u: (it.u||Date.now()) });
     }
   });
   // backfill any folder missing a color/pos (e.g. reconstructed by an older sync path) — deterministic by pos
@@ -72,18 +73,18 @@ function save(){
   _saveChain = _saveChain.then(async ()=>{
     let snap;
     try{ snap = JSON.stringify(state); }
-    catch(e){ notifySaveFail("데이터를 저장 형식으로 바꾸지 못했어요"); return; }
+    catch(e){ notifySaveFail(msg("serializeFailed")); return; }
     selfWrites.add(snap);
     if(selfWrites.size > 30) selfWrites.delete(selfWrites.values().next().value);
     try{
       if(hasChromeStorage()){ await chrome.storage.local.set({ [KEY]: state }); }
       else { localStorage.setItem(KEY, snap); }
-      if(_saveFailed){ _saveFailed = false; toast("저장이 다시 정상 동작해요"); }
+      if(_saveFailed){ _saveFailed = false; toast(msg("savingRecovered")); }
     }catch(e){
       selfWrites.delete(snap);
       const q = /quota|QUOTA|exceeded/i.test(e && (e.message||String(e)));
-      notifySaveFail(q ? "저장 공간이 가득 찼어요 · 휴지통을 비우거나 백업 후 정리해 주세요"
-                      : "저장 실패 — 방금 변경사항이 반영되지 않았어요");
+      notifySaveFail(q ? msg("storageFull")
+                      : msg("storageFailed"));
       try{ console.error("[clip] save failed:", e); }catch(_){}
     }
   });
@@ -152,12 +153,19 @@ function toUrl(raw){
   if(/^[\w-]+(\.[\w-]+)+(\/[^\s]*)?$/i.test(raw)){ try{ const u="https://"+raw; new URL(u); return u; }catch(e){ return null; } }
   return null;
 }
-function normalizeUrl(u){ try{ const url=new URL(u); url.hash=""; return url.toString().replace(/\/$/,""); }catch(e){ return u; } }
-function hostOf(u){ try{ return new URL(u).hostname.replace(/^www\./,""); }catch(e){ return u; } }
 function shortHost(u){ const h=hostOf(u); return h.length>26 ? h.slice(0,24)+"…" : h; }
 function favicon(host){ return `https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=128`; }
 function looksLikeLink(text){
   return (text||"").split(/[\s\n]+/).some(c => /^https?:\/\//i.test(c) || /youtu\.?be|youtube\.com/i.test(c) || toUrl(c));
+}
+
+function matchesQuery(it, q){
+  let hay = (it.title||"").toLowerCase();
+  if(it.kind === "web") hay += " " + hostOf(it.url).toLowerCase() + " " + (it.url||"").toLowerCase();
+  else hay += msg("youtubeSearchAliases");
+  if(Array.isArray(it.tags) && it.tags.length) hay += " " + it.tags.join(" ").toLowerCase();
+  if(it.note) hay += " " + it.note.toLowerCase();
+  return hay.indexOf(q) !== -1;
 }
 
 /* ---------- mutations ---------- */
@@ -170,8 +178,8 @@ async function addFromText(text, pageTitle){
     const ytId = extractId(c);
     if(ytId){
       const ex = state.items.find(it => it.kind==="yt" && it.id === ytId);
-      if(ex){ if(ex.deletedAt || ex.purged){ ex.deletedAt=null; ex.purged=null; ex.addedAt=Date.now(); ex.title=knownTitle || ("유튜브 영상 · " + ytId); ex.titleTried=false; ex.mTry=0; touch(ex); added++; } continue; }
-      const item = { id: ytId, kind:"yt", url: watchUrl(ytId), title:knownTitle || ("유튜브 영상 · " + ytId), folderId: addTargetFolder("yt"), tags:[], opens:0, addedAt: Date.now(), deletedAt: null, u: nextU() };
+      if(ex){ if(ex.deletedAt || ex.purged){ ex.deletedAt=null; ex.purged=null; ex.addedAt=Date.now(); ex.title=knownTitle || msg("videoFallbackTitle", ytId); ex.titleTried=false; ex.mTry=0; touch(ex); added++; } continue; }
+      const item = { id: ytId, kind:"yt", url: watchUrl(ytId), title:knownTitle || msg("videoFallbackTitle", ytId), folderId: addTargetFolder("yt"), tags:[], opens:0, addedAt: Date.now(), deletedAt: null, u: nextU() };
       state.items.unshift(item); added++;
       continue;
     }
@@ -189,7 +197,7 @@ async function addFromText(text, pageTitle){
 function addFolder(cat){
   cat = (cat === "web") ? "web" : "yt";
   const same = state.folders.filter(f=>f.cat===cat && !f.deleted).length;
-  state.folders.push({ id:"f"+Date.now()+Math.random().toString(36).slice(2,5), name:`폴더 ${same+1}`, color: FOLDER_COLORS[state.folders.length % FOLDER_COLORS.length], cat, u: nextU() });
+  state.folders.push({ id:"f"+Date.now()+Math.random().toString(36).slice(2,5), name:msg("defaultFolderName", same+1), color: FOLDER_COLORS[state.folders.length % FOLDER_COLORS.length], cat, u: nextU() });
   save(); changed();
 }
 function deleteFolder(fid){
@@ -201,12 +209,12 @@ function deleteFolder(fid){
 }
 function moveToFolder(itemId, fid){
   const it = state.items.find(i=>i.id===itemId);
-  if(it){ it.folderId = fid; touch(it); save(); changed(); toast(fid? "폴더로 이동됨":"폴더에서 빼냄"); }
+  if(it){ it.folderId = fid; touch(it); save(); changed(); toast(fid? msg("movedToFolder"):msg("removedFromFolder")); }
 }
 function addFavFolder(){
   if(!Array.isArray(state.favFolders)) state.favFolders = [];
   const n = state.favFolders.filter(f=>!f.deleted).length;
-  state.favFolders.push({ id:"ff"+Date.now()+Math.random().toString(36).slice(2,5), name:`즐겨찾기 폴더 ${n+1}`, color: FOLDER_COLORS[state.favFolders.length % FOLDER_COLORS.length], pos: state.favFolders.length, u: nextU() });
+  state.favFolders.push({ id:"ff"+Date.now()+Math.random().toString(36).slice(2,5), name:msg("defaultFavoriteFolderName", n+1), color: FOLDER_COLORS[state.favFolders.length % FOLDER_COLORS.length], pos: state.favFolders.length, u: nextU() });
   save(); changed();
 }
 function deleteFavFolder(fid){
@@ -220,14 +228,14 @@ function moveToFavFolder(itemId, favId){
   const it = state.items.find(i=>i.id===itemId);
   if(!it) return;
   it.fav = true; it.favFolder = favId || null; touch(it); save(); changed();
-  toast(favId ? "즐겨찾기 폴더로 이동됨" : "즐겨찾기 미분류로");
+  toast(favId ? msg("movedToFavoriteFolder") : msg("movedToUnfiledFavorites"));
 }
 
 /* ---------- tags & note ---------- */
 function allTags(){
   const s = new Set();
   state.items.forEach(it=>{ if(!it.deletedAt && !it.purged && Array.isArray(it.tags)) it.tags.forEach(t=>s.add(t)); });
-  return [...s].sort((a,b)=>a.localeCompare(b,"ko"));
+  return [...s].sort((a,b)=>a.localeCompare(b,UI_LOCALE));
 }
 function addTagTo(itemId, tag){
   tag = (tag||"").trim().replace(/^[#＃]/,"").trim();
@@ -253,12 +261,12 @@ const TOMB_MS = 30*24*60*60*1000;   // keep delete tombstones ~30d so the deleti
 function activeItems(){ return state.items.filter(it=>!it.deletedAt && !it.purged); }
 function trashedItems(){ return state.items.filter(it=>it.deletedAt && !it.purged); }
 function daysLeft(it){ return Math.max(0, Math.ceil((it.deletedAt + TRASH_MS - Date.now()) / (24*60*60*1000))); }
-function trashItem(itemId){ const it = state.items.find(i=>i.id===itemId); if(it){ it.deletedAt = Date.now(); touch(it); save(); changed(); toast("휴지통으로 이동 · 7일 후 삭제"); } }
-function restoreItem(itemId){ const it = state.items.find(i=>i.id===itemId); if(it){ it.deletedAt = null; touch(it); save(); changed(); toast("복원됨"); } }
+function trashItem(itemId){ const it = state.items.find(i=>i.id===itemId); if(it){ it.deletedAt = Date.now(); touch(it); save(); changed(); toast(msg("trashedItem")); } }
+function restoreItem(itemId){ const it = state.items.find(i=>i.id===itemId); if(it){ it.deletedAt = null; touch(it); save(); changed(); toast(msg("restored")); } }
 // permanent delete = tombstone (keep a lightweight record so the delete propagates through the union-merge sync)
 function tombstone(it){ it.purged = Date.now(); if(!it.deletedAt) it.deletedAt = Date.now(); it.title = ""; it.thumb = null; it.fav = false; it.favFolder = null; it.folderId = null; it.titleTried = false; it.mTry = 0; touch(it); }
-function purgeItem(itemId){ const it = state.items.find(i=>i.id===itemId); if(it){ tombstone(it); save(); changed(); toast("영구 삭제됨"); } }
-function emptyTrash(){ state.items.forEach(it=>{ if(it.deletedAt && !it.purged) tombstone(it); }); save(); changed(); toast("휴지통을 비웠어요"); }
+function purgeItem(itemId){ const it = state.items.find(i=>i.id===itemId); if(it){ tombstone(it); save(); changed(); toast(msg("deletedForever")); } }
+function emptyTrash(){ state.items.forEach(it=>{ if(it.deletedAt && !it.purged) tombstone(it); }); save(); changed(); toast(msg("trashEmptied")); }
 function sweepTrash(){
   let dirty = false;
   state.items.forEach(it=>{ if(it.deletedAt && !it.purged && (Date.now()-it.deletedAt) >= TRASH_MS){ tombstone(it); dirty = true; } });
@@ -300,8 +308,8 @@ function exportData(){
     a.download = `clip-backup-${new Date().toISOString().slice(0,10)}.json`;
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(()=>URL.revokeObjectURL(url), 1000);
-    toast(`백업 파일을 내보냈어요 · ${activeItems().length}개`);
-  }catch(e){ toast("내보내기에 실패했어요"); }
+    toast(msg("backupExported", activeItems().length));
+  }catch(e){ toast(msg("exportFailed")); }
 }
 
 /* ---------- 검증 ---------- */
@@ -359,7 +367,7 @@ function sanitizeFolder(raw, isFav){
   if(!id) return null;
   const f = {
     id,
-    name: strOr(raw.name, "폴더").slice(0, 120),
+    name: strOr(raw.name, msg("folder")).slice(0, 120),
     color: colorOr(raw.color, null),
     pos: numOr(raw.pos, null),
     u: numOr(raw.u, 0)
@@ -380,14 +388,14 @@ function sanitizeCatOrder(raw){
    잘못된 레코드는 전체 실패 대신 제외하고, 몇 개를 제외했는지 돌려준다. */
 function validateBackup(obj){
   if(!obj || typeof obj !== "object" || Array.isArray(obj)){
-    return { ok:false, reason:"백업 파일 형식이 아니에요 (JSON 객체가 아님)" };
+    return { ok:false, reason:msg("backupNotObject") };
   }
   if(!Array.isArray(obj.items)){
-    return { ok:false, reason:"백업 파일에 items 목록이 없어요" };
+    return { ok:false, reason:msg("backupNoItems") };
   }
   const sv = numOr(obj.schemaVersion, 1);
   if(sv > SCHEMA_VERSION){
-    return { ok:false, reason:`더 새로운 버전의 백업이에요 (형식 v${sv}). 클립을 먼저 업데이트해 주세요.` };
+    return { ok:false, reason:msg("backupTooNew", sv) };
   }
   const dropped = { items:0, folders:0, favFolders:0 };
   const items = [];
@@ -472,14 +480,14 @@ function mergeImported(obj){
 async function importFromFile(file){
   let obj;
   try{ obj = JSON.parse(await file.text()); }
-  catch(e){ return { ok:false, reason:"JSON을 읽지 못했어요. 올바른 백업 파일인지 확인해 주세요." }; }
+  catch(e){ return { ok:false, reason:msg("backupUnreadable") }; }
   const before = JSON.parse(JSON.stringify(state));
   const result = mergeImported(obj);
   if(!result.ok) return result;
   await _saveChain;
   if(saveFailed()){
     state = before; changed();
-    return { ok:false, reason:"저장하지 못해 가져오기를 멈췄어요. 기존 보관함은 그대로입니다." };
+    return { ok:false, reason:msg("importWriteFailed") };
   }
   return result;
 }
@@ -507,7 +515,7 @@ async function makeSnapshot(label){
   try{
     const snap = {
       at: Date.now(),
-      label: label || "복원 지점",
+      label: label || msg("restorePoint"),
       counts: { items: activeItems().length, folders: state.folders.length, favFolders: (state.favFolders||[]).length },
       data: JSON.parse(JSON.stringify({ items:state.items, folders:state.folders, favFolders:state.favFolders||[], catOrder:state.catOrder }))
     };
@@ -523,14 +531,14 @@ async function makeSnapshot(label){
    복원 지점 없이 덮어쓰면 되돌릴 수 없으므로 실패하면 멈춘다. */
 async function withSnapshot(label, action){
   const snapAt = await makeSnapshot(label);
-  if(!snapAt) return { ok:false, reason:"복원 지점을 만들지 못해 작업을 멈췄어요. 저장 공간이 부족할 수 있어요 · 휴지통을 비우거나 파일로 내보낸 뒤 다시 시도해 주세요." };
+  if(!snapAt) return { ok:false, reason:msg("restorePointWriteFailed") };
   return { ok:true, snapAt, result: await action(snapAt) };
 }
 async function restoreSnapshot(at){
   const list = await readSnapshots();
   const snap = list.find(s=>s.at === at) || list[0];
   if(!snap || !snap.data) return false;
-  if(!await makeSnapshot("되돌리기 직전")) return false; // 되돌리기 자체도 취소할 수 있게
+  if(!await makeSnapshot(msg("beforeRevert"))) return false; // 되돌리기 자체도 취소할 수 있게
   const before = state;
   state = {
     items: Array.isArray(snap.data.items) ? snap.data.items : [],
@@ -546,13 +554,13 @@ async function restoreSnapshot(at){
 }
 
 /* ---------- helpers ---------- */
-function catLabel(cat){ return cat === "web" ? "웹페이지" : "유튜브"; }
+function catLabel(cat){ return cat === "web" ? msg("webPage") : msg("youtube"); }
 function catColor(cat){ return cat === "web" ? "var(--pro)" : "var(--accent)"; }
 function escapeHtml(s){ return (s||"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
 function timeAgo(ts){
   const d = Math.floor((Date.now()-ts)/1000);
-  if(d<60) return "방금"; if(d<3600) return Math.floor(d/60)+"분 전";
-  if(d<86400) return Math.floor(d/3600)+"시간 전"; return Math.floor(d/86400)+"일 전";
+  if(d<60) return msg("justNow"); if(d<3600) return msg("minutesAgo", Math.floor(d/60));
+  if(d<86400) return msg("hoursAgo", Math.floor(d/3600)); return msg("daysAgo", Math.floor(d/86400));
 }
 let toastT;
 function toast(msg){ const t = document.getElementById("toast"); if(!t) return; t.textContent = msg; t.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(()=>t.classList.remove("show"), 1800); }

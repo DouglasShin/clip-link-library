@@ -1,29 +1,62 @@
-# 클립 — 링크 보관함
+<p align="center"><img src="icons/icon128.png" width="96" alt="Clip"></p>
 
-유튜브와 웹 링크를 저장하고, 다시 찾고, 정리하는 크롬 확장 프로그램입니다.
-모든 데이터는 **이 브라우저 안에만** 저장됩니다. 계정, 서버, 광고, 사용 기록 수집이 없습니다.
-(링크 제목과 썸네일을 가져올 때만 해당 페이지에 접속합니다.)
+<h1 align="center">Clip — Link Library</h1>
 
-## 설치 (개발자 모드)
+<p align="center">
+  Save web pages and YouTube videos, find them again in seconds, and keep them organized.<br>
+  No ads, no tracking, no account — your library stays in your browser.
+</p>
 
-1. 이 저장소를 ZIP으로 받아 압축을 풉니다. (Code → Download ZIP)
-2. 크롬 주소창에 `chrome://extensions`를 엽니다.
-3. 오른쪽 위 **개발자 모드**를 켭니다.
-4. **압축해제된 확장 프로그램을 로드**를 누르고, `manifest.json`이 있는 폴더를 고릅니다.
+<p align="center">
+  <b>English</b> · <a href="README.ko.md">한국어</a> · <a href="PRIVACY.md">Privacy Policy</a> · <a href="https://ko-fi.com/douglasshin">Support on Ko-fi</a>
+</p>
 
-업데이트는 자동으로 되지 않습니다. 새 버전을 받아 같은 폴더에 덮어쓴 뒤, 확장 카드의 새로고침(↻)을 누르세요.
-확장을 삭제하면 저장한 링크도 지워질 수 있으니, 먼저 **설정 → 내보내기**로 백업하세요.
+---
 
-## 기능
+<p align="center"><img src="docs/screenshots/en/2_dashboard.png" width="760" alt="Dashboard"></p>
 
-- 클립 아이콘 클릭 또는 **Alt+C**: 보고 있는 페이지 저장. **Alt+Z**: 방금 저장 취소(60초 이내).
-- 아이콘 우클릭 → 보관함 열기 / 주소 직접 입력. 여러 링크 한 번에 붙여넣기.
-- **펼쳐보기**: 자주 가는 사이트 바로 가기, 최근 웹사이트·영상, 안 읽은 링크 다시 발견.
-- **보관함**: 카드/목록 보기, 검색·정렬·기간·태그·종류 필터, 폴더와 태그로 정리.
-- 내보내기/가져오기(JSON 파일)로 백업.
+## Features
 
-## 라이선스와 출처
+- **Dashboard in one click** — Click the Clip icon to open a small dashboard. Opening it doesn't save anything. Choose **Save this page**, search your links, or jump to your 5 most recent saves.
+- **Instant shortcuts** — `Alt+C` saves the current page right away. `Alt+Z` undoes it within 60 seconds. In the library, press `/` to search.
+- **Titles and thumbnails fill in automatically**, and titles you edit yourself are never overwritten.
+- **Organize your way** — tags, folders, notes, favorites, card or list view, filters by date, tag and type.
+- **Overview page** — up to 6 pinned top sites, recent websites and videos, and unread links resurfaced.
+- **Welcome tour** — a 4-step guide on first install. Replay it anytime from Settings.
+- **Light / dark / system theme**, English and Korean UI (follows your browser language).
+- **Backups** — export and import everything as a JSON file. Clip keeps up to 3 restore points before each import.
 
-- 글꼴: Hahmlet, IBM Plex Sans KR, IBM Plex Mono — SIL Open Font License (`fonts/OFL.txt`).
-- 아이콘: Lucide — `LUCIDE-LICENSE.txt`.
-- 클립 자체 코드는 별도 라이선스를 정하지 않았습니다(모든 권리 보유). 보기와 개인 사용은 자유입니다.
+<table>
+  <tr>
+    <td><img src="docs/screenshots/en/0_home.png" alt="Overview"></td>
+    <td><img src="docs/screenshots/en/1_library.png" alt="Library"></td>
+  </tr>
+</table>
+
+## Install
+
+Clip is being prepared for the Chrome Web Store. Until then, you can install it manually:
+
+1. Download this repository (**Code → Download ZIP**) and unzip it.
+2. Open `chrome://extensions` in Chrome.
+3. Turn on **Developer mode** (top right).
+4. Click **Load unpacked** and choose the folder that contains `manifest.json`.
+
+Manual installs don't update automatically. To update, replace the folder with the new version and click reload (↻) on the extension card.
+Uninstalling may delete your saved links, so **export a backup from Settings first**.
+
+## Privacy
+
+Everything is stored only in this browser (`chrome.storage.local`). There is no Clip server, no account, no analytics and no ads.
+Clip connects to other sites only to fetch the title and thumbnail of links you save. See the full [Privacy Policy](PRIVACY.md).
+
+## Support
+
+Clip is free. If it saves you time, you can support development on **[Ko-fi](https://ko-fi.com/douglasshin)** ☕
+The support link inside Clip opens Ko-fi in a new tab only when you click it — every feature works the same either way.
+
+## Credits & license
+
+- Fonts: Hahmlet, IBM Plex Sans KR, IBM Plex Mono — SIL Open Font License (`fonts/OFL.txt`)
+- Icons: Lucide — `LUCIDE-LICENSE.txt`
+- Clip's own code: all rights reserved. You're free to read it and use it personally.
