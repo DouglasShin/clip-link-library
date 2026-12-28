@@ -50,6 +50,9 @@
   "frequent": {
     "message": "자주 가는 곳"
   },
+  "homeQuickCount": {
+    "message": "자주 가는 곳 개수"
+  },
   "editPins": {
     "message": "고정 편집"
   },
@@ -270,7 +273,7 @@
     "message": "방금 저장 취소"
   },
   "pinLimit": {
-    "message": "고정은 최대 6개예요. 먼저 다른 사이트의 고정을 해제해주세요."
+    "message": "고정은 최대 15개예요. 먼저 다른 사이트의 고정을 해제해주세요."
   },
   "pinSaveFailed": {
     "message": "고정 설정을 저장하지 못했어요. 다시 시도해주세요."
@@ -656,7 +659,7 @@
     "message": "완료"
   },
   "pinSlots": {
-    "message": "더 고정하기 · $COUNT$/6",
+    "message": "더 고정하기 · $COUNT$/15",
     "placeholders": {
       "count": {
         "content": "$1"
@@ -1096,6 +1099,9 @@
   },
   "donate": {
     "message": "Ko-fi로 후원하기"
+  },
+  "donateShort": {
+    "message": "후원"
   },
   "searchInScope": {
     "message": "$SCOPE$에서 제목·사이트·태그·메모 검색",

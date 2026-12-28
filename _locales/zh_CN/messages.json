@@ -1,0 +1,1371 @@
+{
+  "pageTitle": {
+    "message": "Clip · 链接库"
+  },
+  "brandHome": {
+    "message": "Clip 首页"
+  },
+  "mainNav": {
+    "message": "主导航"
+  },
+  "home": {
+    "message": "首页"
+  },
+  "favorites": {
+    "message": "收藏"
+  },
+  "library": {
+    "message": "链接库"
+  },
+  "search": {
+    "message": "搜索标题、网站、标签和备注"
+  },
+  "clearSearch": {
+    "message": "清除搜索"
+  },
+  "toggleTheme": {
+    "message": "切换浅色和深色主题"
+  },
+  "saveLinks": {
+    "message": "保存链接"
+  },
+  "libraryNav": {
+    "message": "链接库导航"
+  },
+  "coverKicker": {
+    "message": "收藏每一份心动。"
+  },
+  "coverTitleFirst": {
+    "message": "喜欢的"
+  },
+  "coverTitleSecond": {
+    "message": "都收藏"
+  },
+  "coverDescriptionFirst": {
+    "message": "常用网站，一键直达。"
+  },
+  "coverDescriptionSecond": {
+    "message": "往下就是你的收藏。"
+  },
+  "frequent": {
+    "message": "常用网站"
+  },
+  "homeQuickCount": {
+    "message": "常用网站显示数量"
+  },
+  "editPins": {
+    "message": "编辑固定项"
+  },
+  "pinOrder": {
+    "message": "置顶优先 · 其余按访问次数排列"
+  },
+  "favoriteFolders": {
+    "message": "收藏文件夹"
+  },
+  "viewFavoritesInLibrary": {
+    "message": "在链接库中查看全部 →"
+  },
+  "libraryKicker": {
+    "message": "链接收藏"
+  },
+  "libraryDescription": {
+    "message": "用文件夹、标签和搜索整理已保存的链接。"
+  },
+  "pasteUrl": {
+    "message": "粘贴链接"
+  },
+  "linkTypes": {
+    "message": "链接类型"
+  },
+  "allTypes": {
+    "message": "全部"
+  },
+  "websites": {
+    "message": "网站"
+  },
+  "videos": {
+    "message": "视频"
+  },
+  "sort": {
+    "message": "排序"
+  },
+  "newestFirst": {
+    "message": "最新优先"
+  },
+  "oldestFirst": {
+    "message": "最早优先"
+  },
+  "titleOrder": {
+    "message": "标题（A–Z）"
+  },
+  "mostOpened": {
+    "message": "打开次数"
+  },
+  "savedThisWeekOnly": {
+    "message": "本周保存"
+  },
+  "timeRange": {
+    "message": "日期范围"
+  },
+  "allTime": {
+    "message": "不限时间"
+  },
+  "today": {
+    "message": "今天"
+  },
+  "thisWeek": {
+    "message": "本周"
+  },
+  "thisMonth": {
+    "message": "本月"
+  },
+  "layout": {
+    "message": "布局"
+  },
+  "gridView": {
+    "message": "卡片视图"
+  },
+  "cards": {
+    "message": "卡片"
+  },
+  "listView": {
+    "message": "列表视图"
+  },
+  "list": {
+    "message": "列表"
+  },
+  "selectMode": {
+    "message": "选择模式"
+  },
+  "selectedItems": {
+    "message": "已选项目"
+  },
+  "noSelection": {
+    "message": "已选 0 项"
+  },
+  "bulkFavorite": {
+    "message": "★ 收藏"
+  },
+  "moveFolderShort": {
+    "message": "移动"
+  },
+  "delete": {
+    "message": "删除"
+  },
+  "clearSelection": {
+    "message": "取消选择"
+  },
+  "all": {
+    "message": "全部"
+  },
+  "viewLibrary": {
+    "message": "在链接库中查看全部"
+  },
+  "rediscoverLinks": {
+    "message": "重温已保存的链接"
+  },
+  "pickOfTheDay": {
+    "message": "今日回顾"
+  },
+  "rediscoverKicker": {
+    "message": "好链接，值得再看。"
+  },
+  "openPick": {
+    "message": "打开链接"
+  },
+  "nextUnread": {
+    "message": "下一条未读链接"
+  },
+  "footerTagline": {
+    "message": "把好奇心收藏起来。"
+  },
+  "secondaryNav": {
+    "message": "辅助导航"
+  },
+  "trash": {
+    "message": "回收站"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "mobileNav": {
+    "message": "主导航（移动版）"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "close": {
+    "message": "关闭"
+  },
+  "pasteMultiple": {
+    "message": "粘贴或输入链接（支持多个）"
+  },
+  "fromClipboard": {
+    "message": "从剪贴板粘贴"
+  },
+  "currentPage": {
+    "message": "当前页面"
+  },
+  "captureShortcuts": {
+    "message": "Alt+C 保存页面 · Alt+Z 在 60 秒内撤销"
+  },
+  "editItem": {
+    "message": "编辑项目"
+  },
+  "title": {
+    "message": "标题"
+  },
+  "note": {
+    "message": "备注"
+  },
+  "notePlaceholder": {
+    "message": "保存理由（可选）"
+  },
+  "tags": {
+    "message": "标签"
+  },
+  "tagPlaceholder": {
+    "message": "输入标签后按 Enter"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "theme": {
+    "message": "主题"
+  },
+  "themeSystem": {
+    "message": "跟随系统"
+  },
+  "themeLight": {
+    "message": "浅色"
+  },
+  "themeDark": {
+    "message": "深色"
+  },
+  "backup": {
+    "message": "备份"
+  },
+  "export": {
+    "message": "导出"
+  },
+  "import": {
+    "message": "导入"
+  },
+  "restorePoint": {
+    "message": "还原点"
+  },
+  "stats": {
+    "message": "统计"
+  },
+  "extensionName": {
+    "message": "Clip — 链接收藏库"
+  },
+  "extensionDescription": {
+    "message": "保存网页和 YouTube 链接，用标签、文件夹和搜索整理。自动填充标题和缩略图，无广告。"
+  },
+  "actionTitle": {
+    "message": "Clip · 打开控制面板"
+  },
+  "saveCommand": {
+    "message": "将当前页面保存到 Clip"
+  },
+  "undoCommand": {
+    "message": "撤销上次保存"
+  },
+  "pinLimit": {
+    "message": "最多可固定 15 个网站，请先取消固定一个。"
+  },
+  "pinSaveFailed": {
+    "message": "无法保存固定项，请重试。"
+  },
+  "shortcutUnpinned": {
+    "message": "已取消固定"
+  },
+  "shortcutPinned": {
+    "message": "已固定"
+  },
+  "movedToTrashCount": {
+    "message": "已移入回收站：$COUNT$ 项",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoritedCount": {
+    "message": "已收藏 $COUNT$ 项",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "wrongTypeSkipped": {
+    "message": " · 类型不符，已跳过 $COUNT$ 项",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveCountWithDetails": {
+    "message": "已移动 $COUNT$ 项$DETAILS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "details": {
+        "content": "$2"
+      }
+    }
+  },
+  "noMatchingFolderItems": {
+    "message": "此文件夹只能存放同一类型的链接。"
+  },
+  "folderName": {
+    "message": "文件夹名称"
+  },
+  "deleteFolderPrompt": {
+    "message": "删除此文件夹？"
+  },
+  "deleteNamedFolder": {
+    "message": "即将删除“$NAME$”。\n",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFolderKeepLinks": {
+    "message": "将把 $COUNT$ 条链接移至“未分类”。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteEmptyFolder": {
+    "message": "此文件夹为空。"
+  },
+  "folderDeleted": {
+    "message": "已删除文件夹"
+  },
+  "toggleNamedFolder": {
+    "message": "展开或收起“$NAME$”",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "renameNamedFolder": {
+    "message": "重命名“$NAME$”",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "rename": {
+    "message": "重命名"
+  },
+  "deleteNamed": {
+    "message": "删除“$NAME$”",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "namedMenu": {
+    "message": "“$NAME$”的菜单",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unread": {
+    "message": "未读"
+  },
+  "unfiled": {
+    "message": "未分类"
+  },
+  "websiteFolders": {
+    "message": "网站文件夹"
+  },
+  "videoFolders": {
+    "message": "视频文件夹"
+  },
+  "smartFolders": {
+    "message": "分类浏览"
+  },
+  "addFavoriteFolder": {
+    "message": "添加收藏文件夹"
+  },
+  "libraryFolders": {
+    "message": "链接库文件夹"
+  },
+  "folderShortcuts": {
+    "message": "文件夹快捷入口"
+  },
+  "web": {
+    "message": "网页"
+  },
+  "collapse": {
+    "message": "收起"
+  },
+  "moreTags": {
+    "message": "更多 +$COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "webPage": {
+    "message": "网页"
+  },
+  "select": {
+    "message": "选择"
+  },
+  "openNamed": {
+    "message": "打开“$TITLE$”",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "editItemDetails": {
+    "message": "编辑标题、备注和标签"
+  },
+  "edit": {
+    "message": "编辑"
+  },
+  "moveToTrash": {
+    "message": "移入回收站"
+  },
+  "itemMenu": {
+    "message": "项目菜单"
+  },
+  "restore": {
+    "message": "恢复"
+  },
+  "deleteForever": {
+    "message": "永久删除"
+  },
+  "favoritePath": {
+    "message": "收藏 / "
+  },
+  "trashDaysLeft": {
+    "message": "$DAYS$ 天后自动删除",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleted": {
+    "message": "已删除"
+  },
+  "savedYouTubeVideos": {
+    "message": "已保存的 YouTube 视频"
+  },
+  "viewAll": {
+    "message": "查看全部"
+  },
+  "youtubeSearchAliases": {
+    "message": " youtube 油管"
+  },
+  "unfiledFavoritePath": {
+    "message": "收藏 / 未分类"
+  },
+  "youtubeVideos": {
+    "message": "YouTube 视频"
+  },
+  "unfiledWebsitePath": {
+    "message": "网站 / 未分类"
+  },
+  "unfiledVideoPath": {
+    "message": "YouTube 视频 / 未分类"
+  },
+  "libraryPath": {
+    "message": "链接库 / "
+  },
+  "itemCount": {
+    "message": "$COUNT$ 项",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "trashRetention": {
+    "message": "项目将在 7 天后删除。"
+  },
+  "trashEmpty": {
+    "message": "回收站为空"
+  },
+  "trashEmptyHint": {
+    "message": "删除的链接会在这里保留 7 天。"
+  },
+  "emptyTrash": {
+    "message": "清空回收站"
+  },
+  "recent": {
+    "message": "最近保存"
+  },
+  "recentEmpty": {
+    "message": "保存你的第一条链接"
+  },
+  "recentEmptyHint": {
+    "message": "点击“保存链接”，或在网页上点击 Clip 图标。"
+  },
+  "recentLibrary": {
+    "message": "链接库 →"
+  },
+  "searchResults": {
+    "message": "搜索结果"
+  },
+  "searchResultsFor": {
+    "message": "“$QUERY$”的搜索结果",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchEmpty": {
+    "message": "无搜索结果"
+  },
+  "searchEmptyHint": {
+    "message": "试试其他关键词。"
+  },
+  "clearQuery": {
+    "message": "清除搜索"
+  },
+  "filteredByTag": {
+    "message": "已按标签筛选。"
+  },
+  "tagEmpty": {
+    "message": "没有使用此标签的链接"
+  },
+  "libraryEmpty": {
+    "message": "链接库为空"
+  },
+  "libraryEmptyHint": {
+    "message": "复制网页或 YouTube 链接并粘贴到上方。"
+  },
+  "frequentDescription": {
+    "message": "打开至少 $MINIMUM$ 次的链接，收藏项除外。",
+    "placeholders": {
+      "minimum": {
+        "content": "$1"
+      }
+    }
+  },
+  "frequentEmpty": {
+    "message": "暂无常用链接"
+  },
+  "frequentEmptyHint": {
+    "message": "链接打开满 $MINIMUM$ 次后会显示在这里，收藏项除外。",
+    "placeholders": {
+      "minimum": {
+        "content": "$1"
+      }
+    }
+  },
+  "unreadDescription": {
+    "message": "保存后还未打开的链接。"
+  },
+  "unreadEmpty": {
+    "message": "未读链接已看完"
+  },
+  "unreadEmptyHint": {
+    "message": "保存后还未打开的链接会显示在这里。"
+  },
+  "favoritesDescription": {
+    "message": "用文件夹整理你的收藏。"
+  },
+  "favoritesEmpty": {
+    "message": "暂无收藏"
+  },
+  "favoritesEmptyHint": {
+    "message": "点击卡片上的 ★ 即可收藏。"
+  },
+  "unfiledFavoriteHeading": {
+    "message": "收藏 · 未分类"
+  },
+  "folderEmpty": {
+    "message": "此文件夹为空"
+  },
+  "favoriteFolderEmptyHint": {
+    "message": "将收藏卡片拖到这里。"
+  },
+  "favoriteHeading": {
+    "message": "收藏 · "
+  },
+  "folderEmptyHint": {
+    "message": "将卡片拖入此文件夹。"
+  },
+  "unfiledHeadingSuffix": {
+    "message": " · 未分类"
+  },
+  "folder": {
+    "message": "文件夹"
+  },
+  "unpinShortcut": {
+    "message": "取消固定快捷入口"
+  },
+  "pinShortcut": {
+    "message": "固定快捷入口"
+  },
+  "noMatchingCategoryItems": {
+    "message": "没有符合此分类的链接。"
+  },
+  "pinnedPrefix": {
+    "message": "已固定 · "
+  },
+  "unpin": {
+    "message": "取消固定"
+  },
+  "pin": {
+    "message": "固定"
+  },
+  "namedPin": {
+    "message": "“$TITLE$”的快捷入口：“$ACTION$”",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "action": {
+        "content": "$2"
+      }
+    }
+  },
+  "favoritesShelfEmptyHint": {
+    "message": "点击卡片上的 ★，即可在这里快速打开。"
+  },
+  "seeAllCount": {
+    "message": "查看全部 $COUNT$ 项 →",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "done": {
+    "message": "完成"
+  },
+  "pinSlots": {
+    "message": "添加固定项 · $COUNT$/15",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSitesToPin": {
+    "message": "没有可固定的网站"
+  },
+  "rediscoverEmptyTitle": {
+    "message": "期待下一次发现"
+  },
+  "rediscoverDefaultNote": {
+    "message": "这条链接保存后还没打开过。"
+  },
+  "rediscoverEmptyHint": {
+    "message": "未读链接会显示在这里。"
+  },
+  "shortcutsEmpty": {
+    "message": "保存网站，方便下次打开"
+  },
+  "shortcutsEmptyHint": {
+    "message": "试着保存你常去的网站，例如 YouTube 首页。"
+  },
+  "savedCount": {
+    "message": "已保存 $COUNT$ 条链接",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "已保存"
+  },
+  "alreadySaved": {
+    "message": "已经保存过了"
+  },
+  "noLinkFound": {
+    "message": "未找到链接"
+  },
+  "clipboardEmpty": {
+    "message": "剪贴板为空"
+  },
+  "clipboardBlocked": {
+    "message": "无法访问剪贴板。请按 Ctrl+V 或 ⌘V 粘贴。"
+  },
+  "cannotSavePage": {
+    "message": "无法保存此页面，请粘贴链接。"
+  },
+  "ok": {
+    "message": "确定"
+  },
+  "exportDescription": {
+    "message": "将此浏览器中的链接库备份为 JSON 文件。"
+  },
+  "exportFile": {
+    "message": "保存到文件"
+  },
+  "importDescription": {
+    "message": "将 JSON 文件合并到链接库。Clip 会先创建还原点。"
+  },
+  "importFile": {
+    "message": "从文件导入"
+  },
+  "importLinksResult": {
+    "message": "链接：新增 $ADDED$ 条 · 已保存 $DUPLICATES$ 条",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "duplicates": {
+        "content": "$2"
+      }
+    }
+  },
+  "importInvalidItems": {
+    "message": "      已跳过 $COUNT$ 条无效链接",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importSkipped": {
+    "message": " · 已跳过 $COUNT$ 项",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importFoldersResult": {
+    "message": "文件夹：新增 $ADDED$ 个 · 更新 $UPDATED$ 个$DETAILS$",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "updated": {
+        "content": "$2"
+      },
+      "details": {
+        "content": "$3"
+      }
+    }
+  },
+  "importFavoriteFoldersResult": {
+    "message": "收藏文件夹：新增 $ADDED$ 个 · 更新 $UPDATED$ 个$DETAILS$",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "updated": {
+        "content": "$2"
+      },
+      "details": {
+        "content": "$3"
+      }
+    }
+  },
+  "importFavoritesKept": {
+    "message": "保留在原收藏文件夹：$COUNT$ 条链接",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importOrphanFavorites": {
+    "message": "移入恢复的收藏文件夹：$COUNT$ 条链接",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importCategoryOrder": {
+    "message": "已从备份恢复分类顺序"
+  },
+  "importLegacyBackup": {
+    "message": "\n此旧版备份没有收藏文件夹信息。\n现有收藏文件夹已保留。"
+  },
+  "importCurrentTotals": {
+    "message": "\n当前链接库：$LINKS$ 条链接 · $FOLDERS$ 个文件夹 · $FAVORITE_FOLDERS$ 个收藏文件夹",
+    "placeholders": {
+      "links": {
+        "content": "$1"
+      },
+      "folders": {
+        "content": "$2"
+      },
+      "favorite_folders": {
+        "content": "$3"
+      }
+    }
+  },
+  "importComplete": {
+    "message": "导入完成"
+  },
+  "undoImport": {
+    "message": "撤销导入"
+  },
+  "importUndone": {
+    "message": "已撤销导入"
+  },
+  "restoreFailed": {
+    "message": "无法还原链接库"
+  },
+  "beforeFileImport": {
+    "message": "文件导入前"
+  },
+  "importStopped": {
+    "message": "导入已停止"
+  },
+  "libraryUnchangedSuffix": {
+    "message": "\n链接库保持原样。"
+  },
+  "importFailed": {
+    "message": "导入失败"
+  },
+  "invalidBackupUnchanged": {
+    "message": "此备份文件无效。\n链接库保持原样。"
+  },
+  "selectedCount": {
+    "message": "已选 $COUNT$ 项",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelected": {
+    "message": "删除已选项"
+  },
+  "deleteSelectedPrompt": {
+    "message": "将选中的 $COUNT$ 条链接移入回收站？这些链接将在 7 天后删除。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedToFavoritesCount": {
+    "message": "已收藏 $COUNT$ 项",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveSameKindOnly": {
+    "message": "请只选择视频或只选择网站，再进行移动。"
+  },
+  "noFoldersToMoveTo": {
+    "message": "请先创建文件夹。"
+  },
+  "moveToUnfiled": {
+    "message": "移至未分类"
+  },
+  "moveToFolder": {
+    "message": "移至文件夹"
+  },
+  "moveSelectedPrompt": {
+    "message": "请选择这 $COUNT$ 条链接的目标文件夹。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "movedCount": {
+    "message": "已移动 $COUNT$ 项",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeTag": {
+    "message": "移除标签"
+  },
+  "frequentTags": {
+    "message": "常用标签"
+  },
+  "noTags": {
+    "message": "暂无标签。"
+  },
+  "totalClips": {
+    "message": "链接总数"
+  },
+  "savedThisWeek": {
+    "message": "本周保存"
+  },
+  "categoryDistribution": {
+    "message": "按分类统计"
+  },
+  "youtubeCount": {
+    "message": "YouTube $COUNT$ 条",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "webCount": {
+    "message": "网页 $COUNT$ 条",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRestorePoints": {
+    "message": "暂无还原点。导入 JSON 文件时，系统会在这里保存当前链接库。"
+  },
+  "restorePointMeta": {
+    "message": "$DATE$ · $LINKS$ 条链接 · $FOLDERS$ 个文件夹 · $FAVORITE_FOLDERS$ 个收藏文件夹",
+    "placeholders": {
+      "date": {
+        "content": "$1"
+      },
+      "links": {
+        "content": "$2"
+      },
+      "folders": {
+        "content": "$3"
+      },
+      "favorite_folders": {
+        "content": "$4"
+      }
+    }
+  },
+  "revert": {
+    "message": "还原"
+  },
+  "revertPrompt": {
+    "message": "还原到此还原点？"
+  },
+  "revertDetails": {
+    "message": "“$LABEL$”\n$DATE$\n\n还原后：$RESTORED_LINKS$ 条链接 · $RESTORED_FOLDERS$ 个文件夹 · $RESTORED_FAVORITE_FOLDERS$ 个收藏文件夹\n当前：$CURRENT_LINKS$ 条链接 · $CURRENT_FOLDERS$ 个文件夹 · $CURRENT_FAVORITE_FOLDERS$ 个收藏文件夹\n\nClip 会先保存当前链接库，以便撤销此次还原。",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      },
+      "restored_links": {
+        "content": "$3"
+      },
+      "restored_folders": {
+        "content": "$4"
+      },
+      "restored_favorite_folders": {
+        "content": "$5"
+      },
+      "current_links": {
+        "content": "$6"
+      },
+      "current_folders": {
+        "content": "$7"
+      },
+      "current_favorite_folders": {
+        "content": "$8"
+      }
+    }
+  },
+  "reverted": {
+    "message": "已还原链接库"
+  },
+  "recoveredFolder": {
+    "message": "已恢复的文件夹"
+  },
+  "serializeFailed": {
+    "message": "无法准备待保存的数据"
+  },
+  "savingRecovered": {
+    "message": "保存功能已恢复"
+  },
+  "storageFull": {
+    "message": "存储空间已满。请清空回收站，或备份后释放空间。"
+  },
+  "storageFailed": {
+    "message": "无法保存更改。"
+  },
+  "defaultFolderName": {
+    "message": "文件夹 $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "movedToFolder": {
+    "message": "已移至文件夹"
+  },
+  "removedFromFolder": {
+    "message": "已从文件夹移出"
+  },
+  "defaultFavoriteFolderName": {
+    "message": "收藏文件夹 $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "movedToFavoriteFolder": {
+    "message": "已移至收藏文件夹"
+  },
+  "movedToUnfiledFavorites": {
+    "message": "已移至收藏中的“未分类”"
+  },
+  "trashedItem": {
+    "message": "已移入回收站，保留 7 天"
+  },
+  "restored": {
+    "message": "已恢复"
+  },
+  "deletedForever": {
+    "message": "已永久删除"
+  },
+  "trashEmptied": {
+    "message": "已清空回收站"
+  },
+  "backupExported": {
+    "message": "已导出备份 · $COUNT$ 条链接",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "exportFailed": {
+    "message": "无法导出备份"
+  },
+  "backupNotObject": {
+    "message": "备份必须是 JSON 对象。"
+  },
+  "backupNoItems": {
+    "message": "备份中没有项目列表。"
+  },
+  "backupTooNew": {
+    "message": "此备份使用 v$VERSION$ 格式，请先更新 Clip。",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "backupUnreadable": {
+    "message": "无法读取 JSON，请确认备份文件有效。"
+  },
+  "importWriteFailed": {
+    "message": "无法保存导入结果，链接库保持原样。"
+  },
+  "restorePointWriteFailed": {
+    "message": "无法创建还原点。若存储空间已满，请清空回收站或导出备份后重试。"
+  },
+  "beforeRevert": {
+    "message": "还原前"
+  },
+  "youtube": {
+    "message": "YouTube"
+  },
+  "justNow": {
+    "message": "刚刚"
+  },
+  "menuOpenLibrary": {
+    "message": "打开链接库"
+  },
+  "menuEnterUrl": {
+    "message": "输入网址…"
+  },
+  "aboutClip": {
+    "message": "关于 Clip"
+  },
+  "donate": {
+    "message": "在 Ko-fi 上支持"
+  },
+  "donateShort": {
+    "message": "Ko-fi"
+  },
+  "searchInScope": {
+    "message": "在“$SCOPE$”中搜索",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeFavorite": {
+    "message": "取消收藏"
+  },
+  "addFavorite": {
+    "message": "加入收藏"
+  },
+  "favoriteWebsitesEmpty": {
+    "message": "此文件夹还没有收藏的网站。"
+  },
+  "favoriteVideosEmpty": {
+    "message": "此文件夹还没有收藏的视频。"
+  },
+  "videoFallbackTitle": {
+    "message": "YouTube 视频 · $VIDEO_ID$",
+    "placeholders": {
+      "video_id": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesAgo": {
+    "message": "$MINUTES$ 分钟前",
+    "placeholders": {
+      "minutes": {
+        "content": "$1"
+      }
+    }
+  },
+  "hoursAgo": {
+    "message": "$HOURS$ 小时前",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "daysAgo": {
+    "message": "$DAYS$ 天前",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "addWebsiteFolder": {
+    "message": "添加网站文件夹"
+  },
+  "addVideoFolder": {
+    "message": "添加视频文件夹"
+  },
+  "favoriteType": {
+    "message": "收藏的“$TYPE$”",
+    "placeholders": {
+      "type": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupCurrent": {
+    "message": "当前页面"
+  },
+  "popupSave": {
+    "message": "保存此页面"
+  },
+  "popupSaving": {
+    "message": "正在保存…"
+  },
+  "popupEdit": {
+    "message": "编辑标签和备注"
+  },
+  "popupSearch": {
+    "message": "搜索标题、网站、标签和备注"
+  },
+  "recentSaved": {
+    "message": "最近保存"
+  },
+  "popupHint": {
+    "message": "快速保存"
+  },
+  "popupEmpty": {
+    "message": "暂无已保存的链接"
+  },
+  "popupDemoTitle": {
+    "message": "周末做酸面包：发酵时间笔记"
+  },
+  "popupDemoBread": {
+    "message": "周末做酸面包"
+  },
+  "popupDemoTravel": {
+    "message": "京都旅行地图"
+  },
+  "popupDemoCss": {
+    "message": "CSS 布局"
+  },
+  "popupDemoPoster": {
+    "message": "海报灵感"
+  },
+  "popupDemoVideo": {
+    "message": "晨间 5 分钟拉伸 · 示例"
+  },
+  "welcomeTitle": {
+    "message": "欢迎使用 Clip"
+  },
+  "welcomeSubtitle": {
+    "message": "快速了解 Clip 的用法"
+  },
+  "welcomeSkip": {
+    "message": "跳过"
+  },
+  "welcomeBack": {
+    "message": "上一步"
+  },
+  "welcomeNext": {
+    "message": "下一步"
+  },
+  "welcomeStart": {
+    "message": "开始使用"
+  },
+  "welcomeShortcutsTitle": {
+    "message": "快速入门 · 保存链接"
+  },
+  "welcomeIcon": {
+    "message": "点击 Clip 图标 → 打开控制面板"
+  },
+  "welcomeIconDesc": {
+    "message": "在同一处保存、搜索和查看最近的链接。打开面板时不会自动保存页面。"
+  },
+  "welcomeSave": {
+    "message": "快速保存"
+  },
+  "welcomeSaveDesc": {
+    "message": "将当前页面添加到链接库。"
+  },
+  "welcomeUndo": {
+    "message": "撤销保存"
+  },
+  "welcomeUndoDesc": {
+    "message": "撤销上次保存（60 秒内）。"
+  },
+  "welcomeJump": {
+    "message": "跳到搜索框"
+  },
+  "welcomeJumpDesc": {
+    "message": "在链接库中按此键。"
+  },
+  "welcomeDashboardTitle": {
+    "message": "控制面板 · 点击图标即可打开"
+  },
+  "welcomeDashboardSave": {
+    "message": "一键保存当前页面。已经保存的页面会显示“已保存”。"
+  },
+  "welcomeDashboardSearch": {
+    "message": "快速搜索标题、网站、标签和备注。"
+  },
+  "welcomeDashboardRecent": {
+    "message": "显示最近保存的 5 条链接，点击即可打开。"
+  },
+  "welcomeDashboardLibrary": {
+    "message": "在链接库中整理所有链接。"
+  },
+  "welcomeOrganizeTitle": {
+    "message": "整理 · 快速找回链接"
+  },
+  "welcomeTags": {
+    "message": "添加标签"
+  },
+  "welcomeTagsDesc": {
+    "message": "为链接添加标签，再点击顶部标签进行筛选。"
+  },
+  "welcomeSearch": {
+    "message": "搜索"
+  },
+  "welcomeSearchDesc": {
+    "message": "同时搜索标题、网站、标签和备注。"
+  },
+  "welcomeNotes": {
+    "message": "添加备注"
+  },
+  "welcomeFolders": {
+    "message": "文件夹"
+  },
+  "welcomeFoldersDesc": {
+    "message": "将链接分类存入文件夹，从左侧列表打开。"
+  },
+  "welcomeBackupTitle": {
+    "message": "备份 · 保护你的链接"
+  },
+  "welcomeLocalOnly": {
+    "message": "仅在此浏览器中"
+  },
+  "welcomeExportDesc": {
+    "message": "将链接保存为一个文件。"
+  },
+  "welcomeImportDesc": {
+    "message": "从备份文件恢复链接。"
+  },
+  "welcomeBackupWarning": {
+    "message": "移除扩展程序时，链接也可能被删除。请定期导出备份。"
+  },
+  "welcomeGuide": {
+    "message": "使用指南"
+  },
+  "welcomeReplay": {
+    "message": "再看一遍"
+  },
+  "welcomeReplayDesc": {
+    "message": "重看 Clip 使用指南"
+  },
+  "welcomePage": {
+    "message": "$PAGE$ / $TOTAL$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "welcomeChangeShortcuts": {
+    "message": "你可以在 $LOCATION$ 修改快捷键。",
+    "placeholders": {
+      "location": {
+        "content": "$1"
+      }
+    }
+  },
+  "welcomeNotesDesc": {
+    "message": "在卡片的“···”菜单中选择“$EDIT$”。",
+    "placeholders": {
+      "edit": {
+        "content": "$1"
+      }
+    }
+  },
+  "welcomeLocalStorage": {
+    "message": "链接库$LOCAL$保存。",
+    "placeholders": {
+      "local": {
+        "content": "$1"
+      }
+    }
+  },
+  "welcomeBackupPath": {
+    "message": "“$SETTINGS$”→“$BACKUP$”→“$ACTION$”",
+    "placeholders": {
+      "settings": {
+        "content": "$1"
+      },
+      "backup": {
+        "content": "$2"
+      },
+      "action": {
+        "content": "$3"
+      }
+    }
+  }
+}

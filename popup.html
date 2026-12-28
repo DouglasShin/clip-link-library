@@ -13,7 +13,12 @@
 </head>
 <body class="clip-popup" hidden>
   <main>
-    <header class="popup-brand"><img src="icons/icon48.png" width="26" height="26" alt=""><b>clip<span>.</span></b></header>
+    <header class="popup-brand">
+      <img src="icons/icon48.png" width="26" height="26" alt=""><b>clip<span>.</span></b>
+      <a id="popupDonate" target="_blank" rel="noopener noreferrer" aria-label="__MSG_donate__" title="__MSG_donate__" hidden>
+        <span data-icon="coffee"></span><span>__MSG_donateShort__</span>
+      </a>
+    </header>
     <section class="popup-current" aria-labelledby="currentLabel">
       <h1 id="currentLabel">__MSG_popupCurrent__</h1>
       <div class="popup-current-page">
@@ -46,7 +51,6 @@
         <button type="button" id="popupSettings" class="popup-secondary" aria-label="__MSG_settings__" title="__MSG_settings__"><span data-icon="settings" data-icon-size="18"></span></button>
       </div>
       <div class="popup-hint" id="popupHint" hidden><span id="popupKeys"></span><span>__MSG_popupHint__</span></div>
-      <a id="popupDonate" target="_blank" rel="noopener noreferrer" hidden>__MSG_donate__</a>
     </footer>
   </main>
   <script src="icons.js"></script>

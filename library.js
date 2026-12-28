@@ -47,8 +47,22 @@ let kindFilter = "all";
 let pickOffset = 0;
 // UI preference only: keep storage/backup schema unchanged (see UX_ANCHORS.md).
 const QUICK_PIN_KEY = "clip-quick-pins-v1";
-let quickPins = [];
-try{const pins=JSON.parse(localStorage.getItem(QUICK_PIN_KEY)||"[]");if(Array.isArray(pins))quickPins=[...new Set(pins.filter(id=>typeof id==="string"))].slice(0,6);}catch(e){}
+const QUICK_PIN_LIMIT = 15;
+const HOME_QUICK_COUNT_KEY = "clip-home-quick-count";
+let quickPins = readQuickPins();
+function readQuickPins(){
+  try{
+    const pins=JSON.parse(localStorage.getItem(QUICK_PIN_KEY));
+    return Array.isArray(pins)?[...new Set(pins.filter(id=>typeof id==="string"))].slice(0,QUICK_PIN_LIMIT):[];
+  }catch(e){return [];}
+}
+function homeQuickCount(){
+  try{
+    const count=Number(localStorage.getItem(HOME_QUICK_COUNT_KEY));
+    if([5,10,15].includes(count))return count;
+  }catch(e){}
+  return 10;
+}
 function isQuickPinned(id){return quickPins.includes(id);}
 function toggleQuickPin(id){
   const it=activeItems().find(x=>x.id===id && x.kind==="web");
@@ -56,7 +70,7 @@ function toggleQuickPin(id){
   const liveIds=new Set(activeItems().filter(x=>x.kind==="web").map(x=>x.id));
   const current=quickPins.filter(x=>liveIds.has(x));
   const pinned=current.includes(id);
-  if(!pinned && current.length>=6){toast(msg("pinLimit"));return;}
+  if(!pinned && current.length>=QUICK_PIN_LIMIT){toast(msg("pinLimit"));return;}
   const next=pinned?current.filter(x=>x!==id):[...current,id];
   try{localStorage.setItem(QUICK_PIN_KEY,JSON.stringify(next));}catch(e){toast(msg("pinSaveFailed"));return;}
   quickPins=next;renderHome();toast(pinned?msg("shortcutUnpinned"):msg("shortcutPinned"));
@@ -533,6 +547,7 @@ document.addEventListener("keydown", e=>{
   if(e.key !== "Escape") return;
   if(_menuAnchor){ closeMenu(); return; }
   if(!$("capture").hidden){ hideCapture(); return; }
+  if($("settingsModal").classList.contains("is-open") && !$("confirmModal").classList.contains("is-open")){ closeSettings(); return; }
   if(selectMode && !document.querySelector(".clip-modal-backdrop.is-open")){ exitSelect(); return; }
   if(drawerOpen()) closeDrawer();
 });
@@ -1041,7 +1056,7 @@ function quickItems(){
   const byId=new Map(pool.map(it=>[it.id,it]));
   const pins=quickPins.map(id=>byId.get(id)).filter(Boolean);
   const rest=pool.filter(it=>!isQuickPinned(it.id)).sort((a,b)=>(b.opens||0)-(a.opens||0)||Number(!!b.fav)-Number(!!a.fav)||(b.lastOpen||0)-(a.lastOpen||0)||a.id.localeCompare(b.id));
-  return [...pins,...rest].slice(0,6);
+  return [...pins,...rest].slice(0,homeQuickCount());
 }
 
 function recentRowHtml(it){
@@ -1146,6 +1161,11 @@ $("seeAll").onclick=()=>goLibrary(null);
 $("footerFrequent").onclick=()=>{clearSearch();tagFilter=null;kindFilter="all";goLibrary("__frequent__");};
 $("footerTrash").onclick=()=>{clearSearch();tagFilter=null;kindFilter="all";goLibrary("__trash__");};
 $("footerSettings").onclick=openSettings;
+$("quickSettings").onclick=()=>{
+  openSettings();
+  settingsFromHeader = true;
+  $("setClose").focus();
+};
 document.querySelectorAll("[data-kind-filter]").forEach(b=>b.onclick=()=>{kindFilter=b.dataset.kindFilter;renderCards();});
 document.addEventListener("keydown",e=>{
   if(e.key==="/"&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!document.querySelector(".clip-modal-backdrop.is-open")&&!e.target.closest("input,textarea,select,[contenteditable]")){
@@ -1516,6 +1536,11 @@ function renderThemeSeg(){
   document.querySelectorAll("#themeSeg [data-theme-choice]").forEach(b=> b.classList.toggle("is-active", b.dataset.themeChoice===c));
 }
 document.querySelectorAll("#themeSeg [data-theme-choice]").forEach(b=> b.onclick=()=> applyThemeChoice(b.dataset.themeChoice));
+$("homeQuickCount").onchange=e=>{
+  try{localStorage.setItem(HOME_QUICK_COUNT_KEY,e.target.value);}catch(err){}
+  e.target.value=homeQuickCount();
+  renderHome();
+};
 if(window.matchMedia){
   try{
     window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", ()=>{
@@ -1586,8 +1611,20 @@ async function renderSnapshots(){
     toast(ok ? msg("reverted") : msg("restoreFailed"));
   });
 }
-function openSettings(){ renderThemeSeg(); renderStats(); renderSnapshots(); $("settingsModal").classList.add("is-open"); }
-function closeSettings(){ $("settingsModal").classList.remove("is-open"); }
+let settingsFromHeader = false;
+function openSettings(){
+  settingsFromHeader = false;
+  renderThemeSeg();
+  $("homeQuickCount").value=homeQuickCount();
+  renderStats();
+  renderSnapshots();
+  $("settingsModal").classList.add("is-open");
+}
+function closeSettings(){
+  $("settingsModal").classList.remove("is-open");
+  if(settingsFromHeader) $("quickSettings").focus();
+  settingsFromHeader = false;
+}
 $("setClose").addEventListener("click", closeSettings);
 $("settingsModal").addEventListener("click", e=>{ if(e.target.id==="settingsModal") closeSettings(); });
 $("setExport").addEventListener("click", ()=>{ closeSettings(); doExport(); });
@@ -1656,4 +1693,9 @@ document.documentElement.setAttribute("data-theme", resolveTheme(themeChoice()))
   }
 })();
 
-window.addEventListener("storage",e=>{if(e.key!==QUICK_PIN_KEY)return;try{const pins=JSON.parse(e.newValue||"[]");quickPins=Array.isArray(pins)?[...new Set(pins.filter(id=>typeof id==="string"))].slice(0,6):[];}catch(err){quickPins=[];}renderHome();});
+window.addEventListener("storage",e=>{
+  if(e.key===QUICK_PIN_KEY)quickPins=readQuickPins();
+  else if(e.key===HOME_QUICK_COUNT_KEY)$("homeQuickCount").value=homeQuickCount();
+  else return;
+  renderHome();
+});

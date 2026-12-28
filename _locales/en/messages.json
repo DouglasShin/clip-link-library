@@ -50,6 +50,9 @@
   "frequent": {
     "message": "Top sites"
   },
+  "homeQuickCount": {
+    "message": "Number of top sites"
+  },
   "editPins": {
     "message": "Edit pins"
   },
@@ -270,7 +273,7 @@
     "message": "Undo last save"
   },
   "pinLimit": {
-    "message": "You can pin up to 6 sites. Unpin one first."
+    "message": "You can pin up to 15 sites. Unpin one first."
   },
   "pinSaveFailed": {
     "message": "Couldn’t save your pins. Try again."
@@ -656,7 +659,7 @@
     "message": "Done"
   },
   "pinSlots": {
-    "message": "Add pins · $COUNT$/6",
+    "message": "Add pins · $COUNT$/15",
     "placeholders": {
       "count": {
         "content": "$1"
@@ -1096,6 +1099,9 @@
   },
   "donate": {
     "message": "Support on Ko-fi"
+  },
+  "donateShort": {
+    "message": "Ko-fi"
   },
   "searchInScope": {
     "message": "Search in $SCOPE$",

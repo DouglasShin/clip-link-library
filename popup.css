@@ -6,6 +6,9 @@ html:has(.clip-popup){ scrollbar-gutter:auto; background:var(--clip-surface); }
 .popup-brand img{ border-radius:7px; }
 .popup-brand b{ font:900 19px var(--clip-font-display); letter-spacing:-.04em; }
 .popup-brand b span{ color:var(--clip-orange); }
+#popupDonate{ display:inline-flex; align-items:center; gap:5px; height:28px; margin-left:auto; padding:0 10px; border:1px solid var(--clip-border); border-radius:999px; color:var(--clip-text-secondary); font-size:12px; font-weight:600; text-decoration:none; }
+#popupDonate:hover, #popupDonate:focus-visible{ border-color:var(--clip-orange); background:var(--clip-orange); color:var(--clip-on-orange); }
+#popupDonate:focus-visible{ outline:2px solid var(--clip-orange); outline-offset:2px; }
 .popup-current{ padding:12px; border:1px solid var(--clip-border); border-radius:14px; background:var(--clip-bg); }
 .popup-current h1, #popupListLabel{ font:400 12px/1.5 var(--clip-font-ui); color:var(--clip-text-muted); margin:0 0 8px; }
 .popup-current-page{ display:flex; align-items:center; gap:10px; margin-bottom:12px; }
@@ -48,4 +51,3 @@ html:has(.clip-popup){ scrollbar-gutter:auto; background:var(--clip-surface); }
 .popup-hint,#popupKeys{ display:flex; align-items:center; justify-content:center; gap:4px; }
 .popup-hint{ margin-top:10px; font-size:12px; color:var(--clip-text-muted); }
 .popup-hint kbd{ display:grid; place-items:center; min-width:22px; height:22px; padding:0 6px; border:1px solid var(--clip-border-strong); border-bottom-width:2px; border-radius:6px; background:var(--clip-bg); color:var(--clip-text); font:11px var(--clip-font-number); }
-#popupDonate{ display:block; width:max-content; margin:8px auto 0; font-size:12px; color:var(--clip-text-secondary); text-underline-offset:3px; }

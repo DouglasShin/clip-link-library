@@ -1,8 +1,8 @@
 /* icons.js — Lucide 아이콘 로컬 번들 (CDN·원격 스크립트 없음)
 
-   출처   : 기존 lucide-static v1.34.0 / 추가 play·sun-moon: lucide v1.8.0 — https://lucide.dev
+   출처   : 기존 lucide-static v1.34.0 / play·sun-moon: lucide v1.8.0 / coffee: Lucide 0.468.0 — https://lucide.dev
    라이선스: ISC © Lucide Icons and Contributors — 전문은 LUCIDE-LICENSE.txt
-   범위   : 아래 아이콘만 추출 (play/sun-moon: 로컬 lucide 번들 추가). 원본 path 데이터는 손대지 않았다.
+   범위   : 아래 아이콘만 추출. 원본 path 데이터는 손대지 않았다.
    규격   : viewBox "0 0 24 24" · fill none · stroke currentColor · stroke-width 2
             · stroke-linecap round · stroke-linejoin round
    크기   : 기본 16x16, 컴포넌트별 크기는 edition.css에서 지정
@@ -27,6 +27,7 @@ const LUCIDE = {
   "layout-grid": "<rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\"/>",
   "clock-3": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6h4\"/>",
   "heart": "<path d=\"M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z\"/>",
+  "coffee": "<path d=\"M10 2v2\"/><path d=\"M14 2v2\"/><path d=\"M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1\"/><path d=\"M6 2v2\"/>",
   "star": "<path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\"/>",
   "trending-up": "<path d=\"M16 7h6v6\"/><path d=\"m22 7-8.5 8.5-5-5L2 17\"/>",
   "folder": "<path d=\"M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z\"/>",

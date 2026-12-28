@@ -1,0 +1,1371 @@
+{
+  "pageTitle": {
+    "message": "Clip · 連結庫"
+  },
+  "brandHome": {
+    "message": "Clip 首頁"
+  },
+  "mainNav": {
+    "message": "主要導覽"
+  },
+  "home": {
+    "message": "首頁"
+  },
+  "favorites": {
+    "message": "收藏"
+  },
+  "library": {
+    "message": "連結庫"
+  },
+  "search": {
+    "message": "搜尋標題、網站、標籤和備註"
+  },
+  "clearSearch": {
+    "message": "清除搜尋"
+  },
+  "toggleTheme": {
+    "message": "切換淺色／深色主題"
+  },
+  "saveLinks": {
+    "message": "儲存連結"
+  },
+  "libraryNav": {
+    "message": "連結庫導覽"
+  },
+  "coverKicker": {
+    "message": "把心動的瞬間留下來。"
+  },
+  "coverTitleFirst": {
+    "message": "喜歡的"
+  },
+  "coverTitleSecond": {
+    "message": "慢慢收藏"
+  },
+  "coverDescriptionFirst": {
+    "message": "常用網站，點一下就開啟。"
+  },
+  "coverDescriptionSecond": {
+    "message": "往下就能看到你的收藏。"
+  },
+  "frequent": {
+    "message": "常用網站"
+  },
+  "homeQuickCount": {
+    "message": "常用網站顯示數量"
+  },
+  "editPins": {
+    "message": "編輯釘選"
+  },
+  "pinOrder": {
+    "message": "先顯示釘選項目 · 其餘依瀏覽次數排序"
+  },
+  "favoriteFolders": {
+    "message": "收藏資料夾"
+  },
+  "viewFavoritesInLibrary": {
+    "message": "在連結庫查看全部 →"
+  },
+  "libraryKicker": {
+    "message": "連結收藏"
+  },
+  "libraryDescription": {
+    "message": "用資料夾、標籤與搜尋整理已儲存的連結。"
+  },
+  "pasteUrl": {
+    "message": "貼上連結"
+  },
+  "linkTypes": {
+    "message": "連結類型"
+  },
+  "allTypes": {
+    "message": "全部"
+  },
+  "websites": {
+    "message": "網站"
+  },
+  "videos": {
+    "message": "影片"
+  },
+  "sort": {
+    "message": "排序"
+  },
+  "newestFirst": {
+    "message": "最新優先"
+  },
+  "oldestFirst": {
+    "message": "最早優先"
+  },
+  "titleOrder": {
+    "message": "標題（A–Z）"
+  },
+  "mostOpened": {
+    "message": "開啟次數"
+  },
+  "savedThisWeekOnly": {
+    "message": "本週儲存"
+  },
+  "timeRange": {
+    "message": "日期範圍"
+  },
+  "allTime": {
+    "message": "不限時間"
+  },
+  "today": {
+    "message": "今天"
+  },
+  "thisWeek": {
+    "message": "本週"
+  },
+  "thisMonth": {
+    "message": "本月"
+  },
+  "layout": {
+    "message": "版面配置"
+  },
+  "gridView": {
+    "message": "卡片檢視"
+  },
+  "cards": {
+    "message": "卡片"
+  },
+  "listView": {
+    "message": "清單檢視"
+  },
+  "list": {
+    "message": "清單"
+  },
+  "selectMode": {
+    "message": "選取模式"
+  },
+  "selectedItems": {
+    "message": "已選取項目"
+  },
+  "noSelection": {
+    "message": "已選取 0 項"
+  },
+  "bulkFavorite": {
+    "message": "★ 加入收藏"
+  },
+  "moveFolderShort": {
+    "message": "移動"
+  },
+  "delete": {
+    "message": "刪除"
+  },
+  "clearSelection": {
+    "message": "取消選取"
+  },
+  "all": {
+    "message": "全部"
+  },
+  "viewLibrary": {
+    "message": "在連結庫查看全部"
+  },
+  "rediscoverLinks": {
+    "message": "重新發現已儲存的連結"
+  },
+  "pickOfTheDay": {
+    "message": "今天再看一眼"
+  },
+  "rediscoverKicker": {
+    "message": "留下的連結，值得再看。"
+  },
+  "openPick": {
+    "message": "開啟連結"
+  },
+  "nextUnread": {
+    "message": "下一則未讀連結"
+  },
+  "footerTagline": {
+    "message": "把好奇心留住。"
+  },
+  "secondaryNav": {
+    "message": "次要導覽"
+  },
+  "trash": {
+    "message": "垃圾桶"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "mobileNav": {
+    "message": "主要導覽（行動版）"
+  },
+  "save": {
+    "message": "儲存"
+  },
+  "close": {
+    "message": "關閉"
+  },
+  "pasteMultiple": {
+    "message": "貼上或輸入連結（可一次輸入多筆）"
+  },
+  "fromClipboard": {
+    "message": "從剪貼簿貼上"
+  },
+  "currentPage": {
+    "message": "目前頁面"
+  },
+  "captureShortcuts": {
+    "message": "Alt+C 儲存頁面 · Alt+Z 可在 60 秒內復原"
+  },
+  "editItem": {
+    "message": "編輯項目"
+  },
+  "title": {
+    "message": "標題"
+  },
+  "note": {
+    "message": "備註"
+  },
+  "notePlaceholder": {
+    "message": "儲存原因（選填）"
+  },
+  "tags": {
+    "message": "標籤"
+  },
+  "tagPlaceholder": {
+    "message": "輸入標籤後按 Enter"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "theme": {
+    "message": "主題"
+  },
+  "themeSystem": {
+    "message": "跟隨系統"
+  },
+  "themeLight": {
+    "message": "淺色"
+  },
+  "themeDark": {
+    "message": "深色"
+  },
+  "backup": {
+    "message": "備份"
+  },
+  "export": {
+    "message": "匯出"
+  },
+  "import": {
+    "message": "匯入"
+  },
+  "restorePoint": {
+    "message": "還原點"
+  },
+  "stats": {
+    "message": "統計"
+  },
+  "extensionName": {
+    "message": "Clip — 連結收藏庫"
+  },
+  "extensionDescription": {
+    "message": "儲存網頁與 YouTube 連結，用標籤、資料夾和搜尋快速整理。自動帶入標題與縮圖，沒有廣告。"
+  },
+  "actionTitle": {
+    "message": "Clip · 開啟控制台"
+  },
+  "saveCommand": {
+    "message": "將目前頁面儲存到 Clip"
+  },
+  "undoCommand": {
+    "message": "復原上次儲存"
+  },
+  "pinLimit": {
+    "message": "最多可釘選 15 個網站，請先取消釘選一個。"
+  },
+  "pinSaveFailed": {
+    "message": "無法儲存釘選項目，請再試一次。"
+  },
+  "shortcutUnpinned": {
+    "message": "已取消釘選"
+  },
+  "shortcutPinned": {
+    "message": "已釘選"
+  },
+  "movedToTrashCount": {
+    "message": "已將 $COUNT$ 個項目移到垃圾桶",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoritedCount": {
+    "message": "已將 $COUNT$ 個項目加入收藏",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "wrongTypeSkipped": {
+    "message": " · 類型不符，已略過 $COUNT$ 個項目",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveCountWithDetails": {
+    "message": "已移動 $COUNT$ 個項目$DETAILS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "details": {
+        "content": "$2"
+      }
+    }
+  },
+  "noMatchingFolderItems": {
+    "message": "這個資料夾只能收納相同類型的連結。"
+  },
+  "folderName": {
+    "message": "資料夾名稱"
+  },
+  "deleteFolderPrompt": {
+    "message": "要刪除這個資料夾嗎？"
+  },
+  "deleteNamedFolder": {
+    "message": "即將刪除「$NAME$」。\n",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFolderKeepLinks": {
+    "message": "$COUNT$ 則連結將移至「未分類」。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteEmptyFolder": {
+    "message": "這個資料夾是空的。"
+  },
+  "folderDeleted": {
+    "message": "已刪除資料夾"
+  },
+  "toggleNamedFolder": {
+    "message": "展開或收合「$NAME$」",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "renameNamedFolder": {
+    "message": "重新命名「$NAME$」",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "rename": {
+    "message": "重新命名"
+  },
+  "deleteNamed": {
+    "message": "刪除「$NAME$」",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "namedMenu": {
+    "message": "「$NAME$」選單",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unread": {
+    "message": "未讀"
+  },
+  "unfiled": {
+    "message": "未分類"
+  },
+  "websiteFolders": {
+    "message": "網站資料夾"
+  },
+  "videoFolders": {
+    "message": "影片資料夾"
+  },
+  "smartFolders": {
+    "message": "分類瀏覽"
+  },
+  "addFavoriteFolder": {
+    "message": "新增收藏資料夾"
+  },
+  "libraryFolders": {
+    "message": "連結庫資料夾"
+  },
+  "folderShortcuts": {
+    "message": "資料夾捷徑"
+  },
+  "web": {
+    "message": "網頁"
+  },
+  "collapse": {
+    "message": "收合"
+  },
+  "moreTags": {
+    "message": "再顯示 $COUNT$ 個",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "webPage": {
+    "message": "網頁"
+  },
+  "select": {
+    "message": "選取"
+  },
+  "openNamed": {
+    "message": "開啟「$TITLE$」",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "editItemDetails": {
+    "message": "編輯標題、備註和標籤"
+  },
+  "edit": {
+    "message": "編輯"
+  },
+  "moveToTrash": {
+    "message": "移到垃圾桶"
+  },
+  "itemMenu": {
+    "message": "項目選單"
+  },
+  "restore": {
+    "message": "還原"
+  },
+  "deleteForever": {
+    "message": "永久刪除"
+  },
+  "favoritePath": {
+    "message": "收藏 / "
+  },
+  "trashDaysLeft": {
+    "message": "$DAYS$ 天後自動刪除",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleted": {
+    "message": "已刪除"
+  },
+  "savedYouTubeVideos": {
+    "message": "已儲存的 YouTube 影片"
+  },
+  "viewAll": {
+    "message": "查看全部"
+  },
+  "youtubeSearchAliases": {
+    "message": " youtube 影音"
+  },
+  "unfiledFavoritePath": {
+    "message": "收藏 / 未分類"
+  },
+  "youtubeVideos": {
+    "message": "YouTube 影片"
+  },
+  "unfiledWebsitePath": {
+    "message": "網站 / 未分類"
+  },
+  "unfiledVideoPath": {
+    "message": "YouTube 影片 / 未分類"
+  },
+  "libraryPath": {
+    "message": "連結庫 / "
+  },
+  "itemCount": {
+    "message": "$COUNT$ 個項目",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "trashRetention": {
+    "message": "項目會在 7 天後刪除。"
+  },
+  "trashEmpty": {
+    "message": "垃圾桶是空的"
+  },
+  "trashEmptyHint": {
+    "message": "刪除的連結會在這裡保留 7 天。"
+  },
+  "emptyTrash": {
+    "message": "清空垃圾桶"
+  },
+  "recent": {
+    "message": "最近儲存的連結"
+  },
+  "recentEmpty": {
+    "message": "儲存你的第一則連結"
+  },
+  "recentEmptyHint": {
+    "message": "選擇「儲存連結」，或在網頁上點選 Clip 圖示。"
+  },
+  "recentLibrary": {
+    "message": "連結庫 →"
+  },
+  "searchResults": {
+    "message": "搜尋結果"
+  },
+  "searchResultsFor": {
+    "message": "「$QUERY$」的搜尋結果",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchEmpty": {
+    "message": "找不到結果"
+  },
+  "searchEmptyHint": {
+    "message": "試試其他關鍵字。"
+  },
+  "clearQuery": {
+    "message": "清除搜尋"
+  },
+  "filteredByTag": {
+    "message": "已依標籤篩選。"
+  },
+  "tagEmpty": {
+    "message": "沒有使用這個標籤的連結"
+  },
+  "libraryEmpty": {
+    "message": "連結庫是空的"
+  },
+  "libraryEmptyHint": {
+    "message": "複製網頁或 YouTube 連結，再貼到上方。"
+  },
+  "frequentDescription": {
+    "message": "開啟至少 $MINIMUM$ 次的連結，收藏項目除外。",
+    "placeholders": {
+      "minimum": {
+        "content": "$1"
+      }
+    }
+  },
+  "frequentEmpty": {
+    "message": "目前沒有常用連結"
+  },
+  "frequentEmptyHint": {
+    "message": "連結開啟滿 $MINIMUM$ 次後會顯示在這裡，收藏項目除外。",
+    "placeholders": {
+      "minimum": {
+        "content": "$1"
+      }
+    }
+  },
+  "unreadDescription": {
+    "message": "儲存後還沒開啟的連結。"
+  },
+  "unreadEmpty": {
+    "message": "未讀連結都看完了"
+  },
+  "unreadEmptyHint": {
+    "message": "儲存後還沒開啟的連結會顯示在這裡。"
+  },
+  "favoritesDescription": {
+    "message": "用資料夾整理你收藏的連結。"
+  },
+  "favoritesEmpty": {
+    "message": "還沒有收藏"
+  },
+  "favoritesEmptyHint": {
+    "message": "點選卡片上的 ★ 就能加入收藏。"
+  },
+  "unfiledFavoriteHeading": {
+    "message": "收藏 · 未分類"
+  },
+  "folderEmpty": {
+    "message": "這個資料夾是空的"
+  },
+  "favoriteFolderEmptyHint": {
+    "message": "將已收藏的卡片拖曳到這裡。"
+  },
+  "favoriteHeading": {
+    "message": "收藏 · "
+  },
+  "folderEmptyHint": {
+    "message": "將卡片拖曳到這個資料夾。"
+  },
+  "unfiledHeadingSuffix": {
+    "message": " · 未分類"
+  },
+  "folder": {
+    "message": "資料夾"
+  },
+  "unpinShortcut": {
+    "message": "取消釘選捷徑"
+  },
+  "pinShortcut": {
+    "message": "釘選捷徑"
+  },
+  "noMatchingCategoryItems": {
+    "message": "這個分類沒有符合條件的連結。"
+  },
+  "pinnedPrefix": {
+    "message": "已釘選 · "
+  },
+  "unpin": {
+    "message": "取消釘選"
+  },
+  "pin": {
+    "message": "釘選"
+  },
+  "namedPin": {
+    "message": "「$TITLE$」的捷徑：「$ACTION$」",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "action": {
+        "content": "$2"
+      }
+    }
+  },
+  "favoritesShelfEmptyHint": {
+    "message": "點選卡片上的 ★，就能從這裡快速開啟連結。"
+  },
+  "seeAllCount": {
+    "message": "查看全部 $COUNT$ 個項目 →",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "done": {
+    "message": "完成"
+  },
+  "pinSlots": {
+    "message": "新增釘選 · $COUNT$/15",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSitesToPin": {
+    "message": "沒有其他網站可釘選"
+  },
+  "rediscoverEmptyTitle": {
+    "message": "等你來發掘下一個好連結"
+  },
+  "rediscoverDefaultNote": {
+    "message": "這則連結儲存後還沒開啟過。"
+  },
+  "rediscoverEmptyHint": {
+    "message": "未讀連結會顯示在這裡。"
+  },
+  "shortcutsEmpty": {
+    "message": "儲存網站，下次更快開啟"
+  },
+  "shortcutsEmptyHint": {
+    "message": "試著儲存常去的網站，例如 YouTube 首頁。"
+  },
+  "savedCount": {
+    "message": "已儲存 $COUNT$ 則連結",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "已儲存"
+  },
+  "alreadySaved": {
+    "message": "這則連結已經儲存過了"
+  },
+  "noLinkFound": {
+    "message": "找不到連結"
+  },
+  "clipboardEmpty": {
+    "message": "剪貼簿是空的"
+  },
+  "clipboardBlocked": {
+    "message": "無法存取剪貼簿，請按 Ctrl+V 或 ⌘V 貼上。"
+  },
+  "cannotSavePage": {
+    "message": "無法儲存這個頁面，請貼上連結。"
+  },
+  "ok": {
+    "message": "確定"
+  },
+  "exportDescription": {
+    "message": "將這個瀏覽器的連結庫備份成 JSON 檔案。"
+  },
+  "exportFile": {
+    "message": "儲存至檔案"
+  },
+  "importDescription": {
+    "message": "將 JSON 檔案合併到連結庫。Clip 會先建立還原點。"
+  },
+  "importFile": {
+    "message": "從檔案匯入"
+  },
+  "importLinksResult": {
+    "message": "連結：新增 $ADDED$ 則 · 已儲存 $DUPLICATES$ 則",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "duplicates": {
+        "content": "$2"
+      }
+    }
+  },
+  "importInvalidItems": {
+    "message": "      已略過 $COUNT$ 則無效連結",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importSkipped": {
+    "message": " · 略過 $COUNT$ 個項目",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importFoldersResult": {
+    "message": "資料夾：新增 $ADDED$ 個 · 更新 $UPDATED$ 個$DETAILS$",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "updated": {
+        "content": "$2"
+      },
+      "details": {
+        "content": "$3"
+      }
+    }
+  },
+  "importFavoriteFoldersResult": {
+    "message": "收藏資料夾：新增 $ADDED$ 個 · 更新 $UPDATED$ 個$DETAILS$",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "updated": {
+        "content": "$2"
+      },
+      "details": {
+        "content": "$3"
+      }
+    }
+  },
+  "importFavoritesKept": {
+    "message": "保留在原收藏資料夾：$COUNT$ 則連結",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importOrphanFavorites": {
+    "message": "移至已還原的收藏資料夾：$COUNT$ 則連結",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importCategoryOrder": {
+    "message": "已從備份還原分類順序"
+  },
+  "importLegacyBackup": {
+    "message": "\n這份舊版備份沒有收藏資料夾的資訊。\n原有的收藏資料夾已保留。"
+  },
+  "importCurrentTotals": {
+    "message": "\n目前的連結庫：$LINKS$ 則連結 · $FOLDERS$ 個資料夾 · $FAVORITE_FOLDERS$ 個收藏資料夾",
+    "placeholders": {
+      "links": {
+        "content": "$1"
+      },
+      "folders": {
+        "content": "$2"
+      },
+      "favorite_folders": {
+        "content": "$3"
+      }
+    }
+  },
+  "importComplete": {
+    "message": "匯入完成"
+  },
+  "undoImport": {
+    "message": "復原匯入"
+  },
+  "importUndone": {
+    "message": "已復原匯入"
+  },
+  "restoreFailed": {
+    "message": "無法還原連結庫"
+  },
+  "beforeFileImport": {
+    "message": "檔案匯入前"
+  },
+  "importStopped": {
+    "message": "匯入已停止"
+  },
+  "libraryUnchangedSuffix": {
+    "message": "\n連結庫維持原狀。"
+  },
+  "importFailed": {
+    "message": "匯入失敗"
+  },
+  "invalidBackupUnchanged": {
+    "message": "這不是有效的備份檔案。\n連結庫維持原狀。"
+  },
+  "selectedCount": {
+    "message": "已選取 $COUNT$ 項",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelected": {
+    "message": "刪除已選取的項目"
+  },
+  "deleteSelectedPrompt": {
+    "message": "要把選取的 $COUNT$ 則連結移到垃圾桶嗎？這些連結會在 7 天後刪除。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedToFavoritesCount": {
+    "message": "已將 $COUNT$ 個項目加入收藏",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveSameKindOnly": {
+    "message": "請只選取影片或只選取網站，再進行移動。"
+  },
+  "noFoldersToMoveTo": {
+    "message": "請先建立資料夾。"
+  },
+  "moveToUnfiled": {
+    "message": "移至未分類"
+  },
+  "moveToFolder": {
+    "message": "移至資料夾"
+  },
+  "moveSelectedPrompt": {
+    "message": "選擇這 $COUNT$ 則連結要移入的資料夾。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "movedCount": {
+    "message": "已移動 $COUNT$ 個項目",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeTag": {
+    "message": "移除標籤"
+  },
+  "frequentTags": {
+    "message": "常用標籤"
+  },
+  "noTags": {
+    "message": "目前沒有標籤。"
+  },
+  "totalClips": {
+    "message": "連結總數"
+  },
+  "savedThisWeek": {
+    "message": "本週儲存"
+  },
+  "categoryDistribution": {
+    "message": "依分類統計"
+  },
+  "youtubeCount": {
+    "message": "YouTube $COUNT$ 則",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "webCount": {
+    "message": "網頁 $COUNT$ 則",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRestorePoints": {
+    "message": "目前沒有還原點。匯入 JSON 檔案時，Clip 會在這裡儲存目前的連結庫。"
+  },
+  "restorePointMeta": {
+    "message": "$DATE$ · $LINKS$ 則連結 · $FOLDERS$ 個資料夾 · $FAVORITE_FOLDERS$ 個收藏資料夾",
+    "placeholders": {
+      "date": {
+        "content": "$1"
+      },
+      "links": {
+        "content": "$2"
+      },
+      "folders": {
+        "content": "$3"
+      },
+      "favorite_folders": {
+        "content": "$4"
+      }
+    }
+  },
+  "revert": {
+    "message": "還原"
+  },
+  "revertPrompt": {
+    "message": "要將連結庫還原至這個時間點嗎？"
+  },
+  "revertDetails": {
+    "message": "「$LABEL$」\n$DATE$\n\n還原後：$RESTORED_LINKS$ 則連結 · $RESTORED_FOLDERS$ 個資料夾 · $RESTORED_FAVORITE_FOLDERS$ 個收藏資料夾\n目前：$CURRENT_LINKS$ 則連結 · $CURRENT_FOLDERS$ 個資料夾 · $CURRENT_FAVORITE_FOLDERS$ 個收藏資料夾\n\nClip 會先儲存目前的連結庫，讓你之後可以復原這次操作。",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      },
+      "restored_links": {
+        "content": "$3"
+      },
+      "restored_folders": {
+        "content": "$4"
+      },
+      "restored_favorite_folders": {
+        "content": "$5"
+      },
+      "current_links": {
+        "content": "$6"
+      },
+      "current_folders": {
+        "content": "$7"
+      },
+      "current_favorite_folders": {
+        "content": "$8"
+      }
+    }
+  },
+  "reverted": {
+    "message": "已還原連結庫"
+  },
+  "recoveredFolder": {
+    "message": "已還原的資料夾"
+  },
+  "serializeFailed": {
+    "message": "無法準備要儲存的資料"
+  },
+  "savingRecovered": {
+    "message": "已可正常儲存"
+  },
+  "storageFull": {
+    "message": "儲存空間已滿。請清空垃圾桶，或先備份再騰出空間。"
+  },
+  "storageFailed": {
+    "message": "無法儲存變更。"
+  },
+  "defaultFolderName": {
+    "message": "資料夾 $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "movedToFolder": {
+    "message": "已移至資料夾"
+  },
+  "removedFromFolder": {
+    "message": "已從資料夾移除"
+  },
+  "defaultFavoriteFolderName": {
+    "message": "收藏資料夾 $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "movedToFavoriteFolder": {
+    "message": "已移至收藏資料夾"
+  },
+  "movedToUnfiledFavorites": {
+    "message": "已移至收藏中的「未分類」"
+  },
+  "trashedItem": {
+    "message": "已移到垃圾桶，將保留 7 天"
+  },
+  "restored": {
+    "message": "已還原"
+  },
+  "deletedForever": {
+    "message": "已永久刪除"
+  },
+  "trashEmptied": {
+    "message": "已清空垃圾桶"
+  },
+  "backupExported": {
+    "message": "備份已匯出 · $COUNT$ 則連結",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "exportFailed": {
+    "message": "無法匯出備份"
+  },
+  "backupNotObject": {
+    "message": "備份必須是 JSON 物件。"
+  },
+  "backupNoItems": {
+    "message": "備份中沒有項目清單。"
+  },
+  "backupTooNew": {
+    "message": "這份備份採用 v$VERSION$ 格式，請先更新 Clip。",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "backupUnreadable": {
+    "message": "無法讀取 JSON，請確認備份檔案有效。"
+  },
+  "importWriteFailed": {
+    "message": "無法儲存匯入結果，連結庫維持原狀。"
+  },
+  "restorePointWriteFailed": {
+    "message": "無法建立還原點。如果儲存空間已滿，請清空垃圾桶或匯出備份後再試。"
+  },
+  "beforeRevert": {
+    "message": "還原前"
+  },
+  "youtube": {
+    "message": "YouTube"
+  },
+  "justNow": {
+    "message": "剛剛"
+  },
+  "menuOpenLibrary": {
+    "message": "開啟連結庫"
+  },
+  "menuEnterUrl": {
+    "message": "輸入網址…"
+  },
+  "aboutClip": {
+    "message": "關於 Clip"
+  },
+  "donate": {
+    "message": "在 Ko-fi 上贊助"
+  },
+  "donateShort": {
+    "message": "Ko-fi"
+  },
+  "searchInScope": {
+    "message": "在「$SCOPE$」中搜尋",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeFavorite": {
+    "message": "從收藏移除"
+  },
+  "addFavorite": {
+    "message": "加入收藏"
+  },
+  "favoriteWebsitesEmpty": {
+    "message": "這個資料夾還沒有收藏的網站。"
+  },
+  "favoriteVideosEmpty": {
+    "message": "這個資料夾還沒有收藏的影片。"
+  },
+  "videoFallbackTitle": {
+    "message": "YouTube 影片 · $VIDEO_ID$",
+    "placeholders": {
+      "video_id": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesAgo": {
+    "message": "$MINUTES$ 分鐘前",
+    "placeholders": {
+      "minutes": {
+        "content": "$1"
+      }
+    }
+  },
+  "hoursAgo": {
+    "message": "$HOURS$ 小時前",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "daysAgo": {
+    "message": "$DAYS$ 天前",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "addWebsiteFolder": {
+    "message": "新增網站資料夾"
+  },
+  "addVideoFolder": {
+    "message": "新增影片資料夾"
+  },
+  "favoriteType": {
+    "message": "收藏的「$TYPE$」",
+    "placeholders": {
+      "type": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupCurrent": {
+    "message": "目前頁面"
+  },
+  "popupSave": {
+    "message": "儲存這個頁面"
+  },
+  "popupSaving": {
+    "message": "儲存中…"
+  },
+  "popupEdit": {
+    "message": "編輯標籤與備註"
+  },
+  "popupSearch": {
+    "message": "搜尋標題、網站、標籤和備註"
+  },
+  "recentSaved": {
+    "message": "最近儲存的連結"
+  },
+  "popupHint": {
+    "message": "立即儲存"
+  },
+  "popupEmpty": {
+    "message": "還沒有儲存任何連結"
+  },
+  "popupDemoTitle": {
+    "message": "週末做酸種麵包：發酵時間筆記"
+  },
+  "popupDemoBread": {
+    "message": "週末做酸種麵包"
+  },
+  "popupDemoTravel": {
+    "message": "京都旅行地圖"
+  },
+  "popupDemoCss": {
+    "message": "CSS 版面配置"
+  },
+  "popupDemoPoster": {
+    "message": "海報靈感"
+  },
+  "popupDemoVideo": {
+    "message": "早晨 5 分鐘伸展 · 範例"
+  },
+  "welcomeTitle": {
+    "message": "歡迎使用 Clip"
+  },
+  "welcomeSubtitle": {
+    "message": "帶你快速認識 Clip"
+  },
+  "welcomeSkip": {
+    "message": "略過"
+  },
+  "welcomeBack": {
+    "message": "上一步"
+  },
+  "welcomeNext": {
+    "message": "下一步"
+  },
+  "welcomeStart": {
+    "message": "開始使用"
+  },
+  "welcomeShortcutsTitle": {
+    "message": "開始使用 · 儲存方式"
+  },
+  "welcomeIcon": {
+    "message": "點選 Clip 圖示 → 開啟控制台"
+  },
+  "welcomeIconDesc": {
+    "message": "在同一處儲存、搜尋與查看最近的連結。開啟控制台時不會自動儲存頁面。"
+  },
+  "welcomeSave": {
+    "message": "立即儲存"
+  },
+  "welcomeSaveDesc": {
+    "message": "將正在瀏覽的頁面加入連結庫。"
+  },
+  "welcomeUndo": {
+    "message": "復原儲存"
+  },
+  "welcomeUndoDesc": {
+    "message": "復原上次儲存（60 秒內）。"
+  },
+  "welcomeJump": {
+    "message": "跳到搜尋欄"
+  },
+  "welcomeJumpDesc": {
+    "message": "在連結庫內按這個快速鍵。"
+  },
+  "welcomeDashboardTitle": {
+    "message": "控制台 · 點選圖示即可開啟"
+  },
+  "welcomeDashboardSave": {
+    "message": "點一下就能儲存目前的頁面。已儲存的頁面會標示「已儲存」。"
+  },
+  "welcomeDashboardSearch": {
+    "message": "快速搜尋標題、網站、標籤和備註。"
+  },
+  "welcomeDashboardRecent": {
+    "message": "顯示最近儲存的 5 則連結，點一下即可開啟。"
+  },
+  "welcomeDashboardLibrary": {
+    "message": "在連結庫整理所有連結。"
+  },
+  "welcomeOrganizeTitle": {
+    "message": "整理連結 · 快速找回需要的內容"
+  },
+  "welcomeTags": {
+    "message": "新增標籤"
+  },
+  "welcomeTagsDesc": {
+    "message": "為連結加上標籤，再用上方的標籤按鈕篩選。"
+  },
+  "welcomeSearch": {
+    "message": "搜尋"
+  },
+  "welcomeSearchDesc": {
+    "message": "同時搜尋標題、網站、標籤和備註。"
+  },
+  "welcomeNotes": {
+    "message": "新增備註"
+  },
+  "welcomeFolders": {
+    "message": "資料夾"
+  },
+  "welcomeFoldersDesc": {
+    "message": "將連結分類存入資料夾，再從左側清單開啟。"
+  },
+  "welcomeBackupTitle": {
+    "message": "備份 · 妥善保存你的連結"
+  },
+  "welcomeLocalOnly": {
+    "message": "只在這個瀏覽器中"
+  },
+  "welcomeExportDesc": {
+    "message": "將連結儲存為一份檔案。"
+  },
+  "welcomeImportDesc": {
+    "message": "從備份檔案還原連結。"
+  },
+  "welcomeBackupWarning": {
+    "message": "移除擴充功能可能連同連結一起刪除。請定期匯出備份。"
+  },
+  "welcomeGuide": {
+    "message": "使用指南"
+  },
+  "welcomeReplay": {
+    "message": "再看一次"
+  },
+  "welcomeReplayDesc": {
+    "message": "重看 Clip 使用指南"
+  },
+  "welcomePage": {
+    "message": "$PAGE$ / $TOTAL$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "welcomeChangeShortcuts": {
+    "message": "你可以在 $LOCATION$ 變更快速鍵。",
+    "placeholders": {
+      "location": {
+        "content": "$1"
+      }
+    }
+  },
+  "welcomeNotesDesc": {
+    "message": "在卡片的「···」選單中選擇「$EDIT$」。",
+    "placeholders": {
+      "edit": {
+        "content": "$1"
+      }
+    }
+  },
+  "welcomeLocalStorage": {
+    "message": "連結庫$LOCAL$儲存。",
+    "placeholders": {
+      "local": {
+        "content": "$1"
+      }
+    }
+  },
+  "welcomeBackupPath": {
+    "message": "「$SETTINGS$」→「$BACKUP$」→「$ACTION$」",
+    "placeholders": {
+      "settings": {
+        "content": "$1"
+      },
+      "backup": {
+        "content": "$2"
+      },
+      "action": {
+        "content": "$3"
+      }
+    }
+  }
+}

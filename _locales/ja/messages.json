@@ -1,0 +1,1371 @@
+{
+  "pageTitle": {
+    "message": "Clip · ライブラリ"
+  },
+  "brandHome": {
+    "message": "Clip ホーム"
+  },
+  "mainNav": {
+    "message": "メインナビゲーション"
+  },
+  "home": {
+    "message": "ホーム"
+  },
+  "favorites": {
+    "message": "お気に入り"
+  },
+  "library": {
+    "message": "ライブラリ"
+  },
+  "search": {
+    "message": "タイトル・サイト・タグ・メモを検索"
+  },
+  "clearSearch": {
+    "message": "検索をクリア"
+  },
+  "toggleTheme": {
+    "message": "ライト／ダークを切り替え"
+  },
+  "saveLinks": {
+    "message": "リンクを保存"
+  },
+  "libraryNav": {
+    "message": "ライブラリのナビゲーション"
+  },
+  "coverKicker": {
+    "message": "心が動いたら、残そう。"
+  },
+  "coverTitleFirst": {
+    "message": "好きを"
+  },
+  "coverTitleSecond": {
+    "message": "集めよう"
+  },
+  "coverDescriptionFirst": {
+    "message": "よく見るサイトにすぐアクセス。"
+  },
+  "coverDescriptionSecond": {
+    "message": "その下にはお気に入り。"
+  },
+  "frequent": {
+    "message": "よく見るサイト"
+  },
+  "homeQuickCount": {
+    "message": "よく見るサイトの表示数"
+  },
+  "editPins": {
+    "message": "ピン留めを編集"
+  },
+  "pinOrder": {
+    "message": "ピン留め優先 · 訪問回数順"
+  },
+  "favoriteFolders": {
+    "message": "お気に入りフォルダ"
+  },
+  "viewFavoritesInLibrary": {
+    "message": "ライブラリですべて表示 →"
+  },
+  "libraryKicker": {
+    "message": "リンクコレクション"
+  },
+  "libraryDescription": {
+    "message": "フォルダやタグ、検索で保存したリンクを整理できます。"
+  },
+  "pasteUrl": {
+    "message": "リンクを貼り付け"
+  },
+  "linkTypes": {
+    "message": "リンクの種類"
+  },
+  "allTypes": {
+    "message": "すべて"
+  },
+  "websites": {
+    "message": "ウェブサイト"
+  },
+  "videos": {
+    "message": "動画"
+  },
+  "sort": {
+    "message": "並べ替え"
+  },
+  "newestFirst": {
+    "message": "新しい順"
+  },
+  "oldestFirst": {
+    "message": "古い順"
+  },
+  "titleOrder": {
+    "message": "タイトル（A〜Z）"
+  },
+  "mostOpened": {
+    "message": "開いた回数順"
+  },
+  "savedThisWeekOnly": {
+    "message": "今週保存"
+  },
+  "timeRange": {
+    "message": "期間"
+  },
+  "allTime": {
+    "message": "全期間"
+  },
+  "today": {
+    "message": "今日"
+  },
+  "thisWeek": {
+    "message": "今週"
+  },
+  "thisMonth": {
+    "message": "今月"
+  },
+  "layout": {
+    "message": "表示形式"
+  },
+  "gridView": {
+    "message": "カード表示"
+  },
+  "cards": {
+    "message": "カード"
+  },
+  "listView": {
+    "message": "リスト表示"
+  },
+  "list": {
+    "message": "リスト"
+  },
+  "selectMode": {
+    "message": "選択モード"
+  },
+  "selectedItems": {
+    "message": "選択した項目"
+  },
+  "noSelection": {
+    "message": "0件選択中"
+  },
+  "bulkFavorite": {
+    "message": "★ お気に入り"
+  },
+  "moveFolderShort": {
+    "message": "移動"
+  },
+  "delete": {
+    "message": "削除"
+  },
+  "clearSelection": {
+    "message": "選択を解除"
+  },
+  "all": {
+    "message": "すべて"
+  },
+  "viewLibrary": {
+    "message": "ライブラリですべて表示"
+  },
+  "rediscoverLinks": {
+    "message": "保存したリンクを再発見"
+  },
+  "pickOfTheDay": {
+    "message": "今日のおすすめ"
+  },
+  "rediscoverKicker": {
+    "message": "保存したリンク、もう一度。"
+  },
+  "openPick": {
+    "message": "リンクを開く"
+  },
+  "nextUnread": {
+    "message": "次の未読リンク"
+  },
+  "footerTagline": {
+    "message": "好奇心を、残しておこう。"
+  },
+  "secondaryNav": {
+    "message": "サブナビゲーション"
+  },
+  "trash": {
+    "message": "ゴミ箱"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "mobileNav": {
+    "message": "メインナビゲーション（モバイル）"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "close": {
+    "message": "閉じる"
+  },
+  "pasteMultiple": {
+    "message": "リンクを貼り付けるか入力（複数可）"
+  },
+  "fromClipboard": {
+    "message": "クリップボードから"
+  },
+  "currentPage": {
+    "message": "現在のページ"
+  },
+  "captureShortcuts": {
+    "message": "Alt+C でページを保存 · Alt+Z で60秒以内に取り消し"
+  },
+  "editItem": {
+    "message": "項目を編集"
+  },
+  "title": {
+    "message": "タイトル"
+  },
+  "note": {
+    "message": "メモ"
+  },
+  "notePlaceholder": {
+    "message": "保存した理由（任意）"
+  },
+  "tags": {
+    "message": "タグ"
+  },
+  "tagPlaceholder": {
+    "message": "タグを入力して Enter"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "theme": {
+    "message": "テーマ"
+  },
+  "themeSystem": {
+    "message": "システム設定"
+  },
+  "themeLight": {
+    "message": "ライト"
+  },
+  "themeDark": {
+    "message": "ダーク"
+  },
+  "backup": {
+    "message": "バックアップ"
+  },
+  "export": {
+    "message": "エクスポート"
+  },
+  "import": {
+    "message": "インポート"
+  },
+  "restorePoint": {
+    "message": "復元ポイント"
+  },
+  "stats": {
+    "message": "統計"
+  },
+  "extensionName": {
+    "message": "Clip — リンクライブラリ"
+  },
+  "extensionDescription": {
+    "message": "ウェブや YouTube のリンクを保存し、タグ・フォルダ・検索で整理。タイトルとサムネイルは自動取得。広告なし。"
+  },
+  "actionTitle": {
+    "message": "Clip · ダッシュボードを開く"
+  },
+  "saveCommand": {
+    "message": "現在のページを Clip に保存"
+  },
+  "undoCommand": {
+    "message": "直前の保存を取り消す"
+  },
+  "pinLimit": {
+    "message": "ピン留めできるのは15件までです。先に1件解除してください。"
+  },
+  "pinSaveFailed": {
+    "message": "ピン留めを保存できませんでした。もう一度お試しください。"
+  },
+  "shortcutUnpinned": {
+    "message": "ピン留めを解除しました"
+  },
+  "shortcutPinned": {
+    "message": "ピン留めしました"
+  },
+  "movedToTrashCount": {
+    "message": "ゴミ箱に移動：$COUNT$件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoritedCount": {
+    "message": "お気に入りに追加：$COUNT$件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "wrongTypeSkipped": {
+    "message": " · 種類が異なるためスキップ：$COUNT$件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveCountWithDetails": {
+    "message": "移動：$COUNT$件$DETAILS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "details": {
+        "content": "$2"
+      }
+    }
+  },
+  "noMatchingFolderItems": {
+    "message": "このフォルダには同じ種類のリンクだけを追加できます。"
+  },
+  "folderName": {
+    "message": "フォルダ名"
+  },
+  "deleteFolderPrompt": {
+    "message": "このフォルダを削除しますか？"
+  },
+  "deleteNamedFolder": {
+    "message": "「$NAME$」を削除します。\n",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFolderKeepLinks": {
+    "message": "$COUNT$件のリンクを「未分類」に移動します。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteEmptyFolder": {
+    "message": "このフォルダは空です。"
+  },
+  "folderDeleted": {
+    "message": "フォルダを削除しました"
+  },
+  "toggleNamedFolder": {
+    "message": "「$NAME$」を展開／折りたたむ",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "renameNamedFolder": {
+    "message": "「$NAME$」の名前を変更",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "rename": {
+    "message": "名前を変更"
+  },
+  "deleteNamed": {
+    "message": "「$NAME$」を削除",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "namedMenu": {
+    "message": "「$NAME$」のメニュー",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unread": {
+    "message": "未読"
+  },
+  "unfiled": {
+    "message": "未分類"
+  },
+  "websiteFolders": {
+    "message": "ウェブサイトのフォルダ"
+  },
+  "videoFolders": {
+    "message": "動画フォルダ"
+  },
+  "smartFolders": {
+    "message": "コレクション"
+  },
+  "addFavoriteFolder": {
+    "message": "お気に入りフォルダを追加"
+  },
+  "libraryFolders": {
+    "message": "ライブラリのフォルダ"
+  },
+  "folderShortcuts": {
+    "message": "フォルダのショートカット"
+  },
+  "web": {
+    "message": "ウェブ"
+  },
+  "collapse": {
+    "message": "折りたたむ"
+  },
+  "moreTags": {
+    "message": "ほか +$COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "webPage": {
+    "message": "ウェブページ"
+  },
+  "select": {
+    "message": "選択"
+  },
+  "openNamed": {
+    "message": "「$TITLE$」を開く",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "editItemDetails": {
+    "message": "タイトル・メモ・タグを編集"
+  },
+  "edit": {
+    "message": "編集"
+  },
+  "moveToTrash": {
+    "message": "ゴミ箱に移動"
+  },
+  "itemMenu": {
+    "message": "項目メニュー"
+  },
+  "restore": {
+    "message": "元に戻す"
+  },
+  "deleteForever": {
+    "message": "完全に削除"
+  },
+  "favoritePath": {
+    "message": "お気に入り / "
+  },
+  "trashDaysLeft": {
+    "message": "あと $DAYS$ 日で自動削除",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleted": {
+    "message": "削除しました"
+  },
+  "savedYouTubeVideos": {
+    "message": "保存した YouTube 動画"
+  },
+  "viewAll": {
+    "message": "すべて表示"
+  },
+  "youtubeSearchAliases": {
+    "message": " youtube ユーチューブ"
+  },
+  "unfiledFavoritePath": {
+    "message": "お気に入り / 未分類"
+  },
+  "youtubeVideos": {
+    "message": "YouTube 動画"
+  },
+  "unfiledWebsitePath": {
+    "message": "ウェブサイト / 未分類"
+  },
+  "unfiledVideoPath": {
+    "message": "YouTube 動画 / 未分類"
+  },
+  "libraryPath": {
+    "message": "ライブラリ / "
+  },
+  "itemCount": {
+    "message": "$COUNT$件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "trashRetention": {
+    "message": "項目は7日後に削除されます。"
+  },
+  "trashEmpty": {
+    "message": "ゴミ箱は空です"
+  },
+  "trashEmptyHint": {
+    "message": "削除したリンクは7日間ここに残ります。"
+  },
+  "emptyTrash": {
+    "message": "ゴミ箱を空にする"
+  },
+  "recent": {
+    "message": "最近保存したリンク"
+  },
+  "recentEmpty": {
+    "message": "最初のリンクを保存しよう"
+  },
+  "recentEmptyHint": {
+    "message": "「リンクを保存」を選ぶか、ウェブページで Clip アイコンをクリックしてください。"
+  },
+  "recentLibrary": {
+    "message": "ライブラリ →"
+  },
+  "searchResults": {
+    "message": "検索結果"
+  },
+  "searchResultsFor": {
+    "message": "「$QUERY$」の検索結果",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchEmpty": {
+    "message": "見つかりませんでした"
+  },
+  "searchEmptyHint": {
+    "message": "別のキーワードで検索してください。"
+  },
+  "clearQuery": {
+    "message": "検索をクリア"
+  },
+  "filteredByTag": {
+    "message": "タグで絞り込み中。"
+  },
+  "tagEmpty": {
+    "message": "このタグのリンクはありません"
+  },
+  "libraryEmpty": {
+    "message": "ライブラリは空です"
+  },
+  "libraryEmptyHint": {
+    "message": "ウェブや YouTube のリンクをコピーして、上の欄に貼り付けてください。"
+  },
+  "frequentDescription": {
+    "message": "$MINIMUM$回以上開いた、お気に入り以外のリンクです。",
+    "placeholders": {
+      "minimum": {
+        "content": "$1"
+      }
+    }
+  },
+  "frequentEmpty": {
+    "message": "よく開くリンクはまだありません"
+  },
+  "frequentEmptyHint": {
+    "message": "お気に入り以外のリンクを $MINIMUM$ 回開くと、ここに表示されます。",
+    "placeholders": {
+      "minimum": {
+        "content": "$1"
+      }
+    }
+  },
+  "unreadDescription": {
+    "message": "まだ開いていない保存済みリンクです。"
+  },
+  "unreadEmpty": {
+    "message": "未読のリンクはありません"
+  },
+  "unreadEmptyHint": {
+    "message": "保存してから一度も開いていないリンクがここに表示されます。"
+  },
+  "favoritesDescription": {
+    "message": "お気に入りのリンクをフォルダで整理できます。"
+  },
+  "favoritesEmpty": {
+    "message": "お気に入りはまだありません"
+  },
+  "favoritesEmptyHint": {
+    "message": "カードの ★ をクリックすると、ここに追加されます。"
+  },
+  "unfiledFavoriteHeading": {
+    "message": "お気に入り · 未分類"
+  },
+  "folderEmpty": {
+    "message": "このフォルダは空です"
+  },
+  "favoriteFolderEmptyHint": {
+    "message": "お気に入りカードをここにドラッグしてください。"
+  },
+  "favoriteHeading": {
+    "message": "お気に入り · "
+  },
+  "folderEmptyHint": {
+    "message": "カードをこのフォルダにドラッグしてください。"
+  },
+  "unfiledHeadingSuffix": {
+    "message": " · 未分類"
+  },
+  "folder": {
+    "message": "フォルダ"
+  },
+  "unpinShortcut": {
+    "message": "ショートカットのピン留めを解除"
+  },
+  "pinShortcut": {
+    "message": "ショートカットをピン留め"
+  },
+  "noMatchingCategoryItems": {
+    "message": "このカテゴリに該当するリンクはありません。"
+  },
+  "pinnedPrefix": {
+    "message": "ピン留め済み · "
+  },
+  "unpin": {
+    "message": "ピンを外す"
+  },
+  "pin": {
+    "message": "ピン留め"
+  },
+  "namedPin": {
+    "message": "「$TITLE$」のショートカット：「$ACTION$」",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      },
+      "action": {
+        "content": "$2"
+      }
+    }
+  },
+  "favoritesShelfEmptyHint": {
+    "message": "カードの ★ をクリックすると、ここからすぐに開けます。"
+  },
+  "seeAllCount": {
+    "message": "すべて表示（$COUNT$件）→",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "done": {
+    "message": "完了"
+  },
+  "pinSlots": {
+    "message": "ピン留めを追加 · $COUNT$/15",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSitesToPin": {
+    "message": "追加できるサイトがありません"
+  },
+  "rediscoverEmptyTitle": {
+    "message": "次の発見を待っています"
+  },
+  "rediscoverDefaultNote": {
+    "message": "保存してから、まだこのリンクを開いていません。"
+  },
+  "rediscoverEmptyHint": {
+    "message": "未読のリンクがここに表示されます。"
+  },
+  "shortcutsEmpty": {
+    "message": "サイトを保存してすぐにアクセス"
+  },
+  "shortcutsEmptyHint": {
+    "message": "YouTube のホームなど、よく見るサイトを保存しましょう。"
+  },
+  "savedCount": {
+    "message": "リンクを保存：$COUNT$件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "保存済み"
+  },
+  "alreadySaved": {
+    "message": "すでに保存されています"
+  },
+  "noLinkFound": {
+    "message": "リンクが見つかりません"
+  },
+  "clipboardEmpty": {
+    "message": "クリップボードは空です"
+  },
+  "clipboardBlocked": {
+    "message": "クリップボードにアクセスできませんでした。Ctrl+V または ⌘V で貼り付けてください。"
+  },
+  "cannotSavePage": {
+    "message": "このページは保存できません。リンクを貼り付けてください。"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "exportDescription": {
+    "message": "このブラウザのライブラリを JSON ファイルにバックアップします。"
+  },
+  "exportFile": {
+    "message": "ファイルに保存"
+  },
+  "importDescription": {
+    "message": "JSON ファイルをライブラリに統合します。Clip が事前に復元ポイントを作成します。"
+  },
+  "importFile": {
+    "message": "ファイルから読み込む"
+  },
+  "importLinksResult": {
+    "message": "リンク：$ADDED$件追加 · $DUPLICATES$件は保存済み",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "duplicates": {
+        "content": "$2"
+      }
+    }
+  },
+  "importInvalidItems": {
+    "message": "      無効なリンクをスキップ：$COUNT$件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importSkipped": {
+    "message": " · $COUNT$件スキップ",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importFoldersResult": {
+    "message": "フォルダ：$ADDED$件追加 · $UPDATED$件更新$DETAILS$",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "updated": {
+        "content": "$2"
+      },
+      "details": {
+        "content": "$3"
+      }
+    }
+  },
+  "importFavoriteFoldersResult": {
+    "message": "お気に入りフォルダ：$ADDED$件追加 · $UPDATED$件更新$DETAILS$",
+    "placeholders": {
+      "added": {
+        "content": "$1"
+      },
+      "updated": {
+        "content": "$2"
+      },
+      "details": {
+        "content": "$3"
+      }
+    }
+  },
+  "importFavoritesKept": {
+    "message": "元のお気に入りフォルダに保持：$COUNT$件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importOrphanFavorites": {
+    "message": "復元したお気に入りフォルダへ移動：$COUNT$件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "importCategoryOrder": {
+    "message": "バックアップからカテゴリの順序を復元しました"
+  },
+  "importLegacyBackup": {
+    "message": "\nこの古いバックアップにはお気に入りフォルダの情報がありません。\n現在のお気に入りフォルダはそのままです。"
+  },
+  "importCurrentTotals": {
+    "message": "\n現在のライブラリ：リンク $LINKS$件 · フォルダ $FOLDERS$件 · お気に入りフォルダ $FAVORITE_FOLDERS$件",
+    "placeholders": {
+      "links": {
+        "content": "$1"
+      },
+      "folders": {
+        "content": "$2"
+      },
+      "favorite_folders": {
+        "content": "$3"
+      }
+    }
+  },
+  "importComplete": {
+    "message": "インポートが完了しました"
+  },
+  "undoImport": {
+    "message": "インポートを取り消す"
+  },
+  "importUndone": {
+    "message": "インポートを取り消しました"
+  },
+  "restoreFailed": {
+    "message": "ライブラリを復元できませんでした"
+  },
+  "beforeFileImport": {
+    "message": "ファイルのインポート前"
+  },
+  "importStopped": {
+    "message": "インポートを中止しました"
+  },
+  "libraryUnchangedSuffix": {
+    "message": "\nライブラリは変更されていません。"
+  },
+  "importFailed": {
+    "message": "インポートできませんでした"
+  },
+  "invalidBackupUnchanged": {
+    "message": "有効なバックアップファイルではありません。\nライブラリは変更されていません。"
+  },
+  "selectedCount": {
+    "message": "$COUNT$件選択中",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelected": {
+    "message": "選択した項目を削除"
+  },
+  "deleteSelectedPrompt": {
+    "message": "選択した $COUNT$ 件をゴミ箱に移動しますか？7日後に削除されます。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedToFavoritesCount": {
+    "message": "お気に入りに追加：$COUNT$件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "moveSameKindOnly": {
+    "message": "移動するには、動画かウェブサイトのどちらか一方を選んでください。"
+  },
+  "noFoldersToMoveTo": {
+    "message": "先にフォルダを作成してください。"
+  },
+  "moveToUnfiled": {
+    "message": "「未分類」に移動"
+  },
+  "moveToFolder": {
+    "message": "フォルダに移動"
+  },
+  "moveSelectedPrompt": {
+    "message": "選択した $COUNT$ 件の移動先フォルダを選んでください。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "movedCount": {
+    "message": "移動：$COUNT$件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeTag": {
+    "message": "タグを削除"
+  },
+  "frequentTags": {
+    "message": "よく使うタグ"
+  },
+  "noTags": {
+    "message": "タグはまだありません。"
+  },
+  "totalClips": {
+    "message": "リンクの総数"
+  },
+  "savedThisWeek": {
+    "message": "今週保存"
+  },
+  "categoryDistribution": {
+    "message": "カテゴリ別"
+  },
+  "youtubeCount": {
+    "message": "YouTube $COUNT$件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "webCount": {
+    "message": "ウェブ $COUNT$件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRestorePoints": {
+    "message": "復元ポイントはまだありません。JSON ファイルのインポート時に現在のライブラリを記録します。"
+  },
+  "restorePointMeta": {
+    "message": "$DATE$ · リンク $LINKS$件 · フォルダ $FOLDERS$件 · お気に入りフォルダ $FAVORITE_FOLDERS$件",
+    "placeholders": {
+      "date": {
+        "content": "$1"
+      },
+      "links": {
+        "content": "$2"
+      },
+      "folders": {
+        "content": "$3"
+      },
+      "favorite_folders": {
+        "content": "$4"
+      }
+    }
+  },
+  "revert": {
+    "message": "復元する"
+  },
+  "revertPrompt": {
+    "message": "この復元ポイントに戻しますか？"
+  },
+  "revertDetails": {
+    "message": "「$LABEL$」\n$DATE$\n\n復元後：リンク $RESTORED_LINKS$件 · フォルダ $RESTORED_FOLDERS$件 · お気に入りフォルダ $RESTORED_FAVORITE_FOLDERS$件\n現在：リンク $CURRENT_LINKS$件 · フォルダ $CURRENT_FOLDERS$件 · お気に入りフォルダ $CURRENT_FAVORITE_FOLDERS$件\n\n取り消せるように、復元前に現在のライブラリを保存します。",
+    "placeholders": {
+      "label": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      },
+      "restored_links": {
+        "content": "$3"
+      },
+      "restored_folders": {
+        "content": "$4"
+      },
+      "restored_favorite_folders": {
+        "content": "$5"
+      },
+      "current_links": {
+        "content": "$6"
+      },
+      "current_folders": {
+        "content": "$7"
+      },
+      "current_favorite_folders": {
+        "content": "$8"
+      }
+    }
+  },
+  "reverted": {
+    "message": "ライブラリを復元しました"
+  },
+  "recoveredFolder": {
+    "message": "復元したフォルダ"
+  },
+  "serializeFailed": {
+    "message": "保存するデータを準備できませんでした"
+  },
+  "savingRecovered": {
+    "message": "保存できるようになりました"
+  },
+  "storageFull": {
+    "message": "空き容量がありません。ゴミ箱を空にするか、バックアップを取ってから空き容量を確保してください。"
+  },
+  "storageFailed": {
+    "message": "変更を保存できませんでした。"
+  },
+  "defaultFolderName": {
+    "message": "フォルダ $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "movedToFolder": {
+    "message": "フォルダに移動しました"
+  },
+  "removedFromFolder": {
+    "message": "フォルダから外しました"
+  },
+  "defaultFavoriteFolderName": {
+    "message": "お気に入りフォルダ $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "movedToFavoriteFolder": {
+    "message": "お気に入りフォルダに移動しました"
+  },
+  "movedToUnfiledFavorites": {
+    "message": "お気に入りの「未分類」に移動しました"
+  },
+  "trashedItem": {
+    "message": "ゴミ箱に移動しました（7日間保管）"
+  },
+  "restored": {
+    "message": "元に戻しました"
+  },
+  "deletedForever": {
+    "message": "完全に削除しました"
+  },
+  "trashEmptied": {
+    "message": "ゴミ箱を空にしました"
+  },
+  "backupExported": {
+    "message": "バックアップをエクスポートしました · リンク：$COUNT$件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "exportFailed": {
+    "message": "バックアップをエクスポートできませんでした"
+  },
+  "backupNotObject": {
+    "message": "バックアップは JSON オブジェクトである必要があります。"
+  },
+  "backupNoItems": {
+    "message": "バックアップに項目のリストがありません。"
+  },
+  "backupTooNew": {
+    "message": "バックアップの形式は v$VERSION$ です。先に Clip を更新してください。",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "backupUnreadable": {
+    "message": "JSON を読み込めませんでした。有効なバックアップか確認してください。"
+  },
+  "importWriteFailed": {
+    "message": "インポート結果を保存できませんでした。ライブラリは変更されていません。"
+  },
+  "restorePointWriteFailed": {
+    "message": "復元ポイントを作成できませんでした。空き容量がない場合は、ゴミ箱を空にするかバックアップをエクスポートしてから再試行してください。"
+  },
+  "beforeRevert": {
+    "message": "復元前"
+  },
+  "youtube": {
+    "message": "YouTube"
+  },
+  "justNow": {
+    "message": "たった今"
+  },
+  "menuOpenLibrary": {
+    "message": "ライブラリを開く"
+  },
+  "menuEnterUrl": {
+    "message": "URL を入力…"
+  },
+  "aboutClip": {
+    "message": "Clip について"
+  },
+  "donate": {
+    "message": "Ko-fi で支援する"
+  },
+  "donateShort": {
+    "message": "Ko-fi"
+  },
+  "searchInScope": {
+    "message": "「$SCOPE$」内を検索",
+    "placeholders": {
+      "scope": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeFavorite": {
+    "message": "お気に入りから外す"
+  },
+  "addFavorite": {
+    "message": "お気に入りに追加"
+  },
+  "favoriteWebsitesEmpty": {
+    "message": "このフォルダにお気に入りのウェブサイトはまだありません。"
+  },
+  "favoriteVideosEmpty": {
+    "message": "このフォルダにお気に入りの動画はまだありません。"
+  },
+  "videoFallbackTitle": {
+    "message": "YouTube 動画 · $VIDEO_ID$",
+    "placeholders": {
+      "video_id": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesAgo": {
+    "message": "$MINUTES$分前",
+    "placeholders": {
+      "minutes": {
+        "content": "$1"
+      }
+    }
+  },
+  "hoursAgo": {
+    "message": "$HOURS$時間前",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "daysAgo": {
+    "message": "$DAYS$日前",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "addWebsiteFolder": {
+    "message": "ウェブサイトのフォルダを追加"
+  },
+  "addVideoFolder": {
+    "message": "動画フォルダを追加"
+  },
+  "favoriteType": {
+    "message": "お気に入りの「$TYPE$」",
+    "placeholders": {
+      "type": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupCurrent": {
+    "message": "現在のページ"
+  },
+  "popupSave": {
+    "message": "このページを保存"
+  },
+  "popupSaving": {
+    "message": "保存中…"
+  },
+  "popupEdit": {
+    "message": "タグ・メモを編集"
+  },
+  "popupSearch": {
+    "message": "タイトル・サイト・タグ・メモを検索"
+  },
+  "recentSaved": {
+    "message": "最近保存したリンク"
+  },
+  "popupHint": {
+    "message": "ですぐに保存"
+  },
+  "popupEmpty": {
+    "message": "保存したリンクはまだありません"
+  },
+  "popupDemoTitle": {
+    "message": "週末のサワードウ作り — 発酵時間の目安"
+  },
+  "popupDemoBread": {
+    "message": "週末のサワードウ作り"
+  },
+  "popupDemoTravel": {
+    "message": "京都の旅マップ"
+  },
+  "popupDemoCss": {
+    "message": "CSS レイアウト"
+  },
+  "popupDemoPoster": {
+    "message": "ポスターのアイデア"
+  },
+  "popupDemoVideo": {
+    "message": "朝の5分ストレッチ · サンプル"
+  },
+  "welcomeTitle": {
+    "message": "Clip へようこそ"
+  },
+  "welcomeSubtitle": {
+    "message": "使い方をかんたんにご紹介します"
+  },
+  "welcomeSkip": {
+    "message": "スキップ"
+  },
+  "welcomeBack": {
+    "message": "戻る"
+  },
+  "welcomeNext": {
+    "message": "次へ"
+  },
+  "welcomeStart": {
+    "message": "はじめる"
+  },
+  "welcomeShortcutsTitle": {
+    "message": "はじめに · リンクの保存"
+  },
+  "welcomeIcon": {
+    "message": "Clip アイコンをクリック → ダッシュボードを開く"
+  },
+  "welcomeIconDesc": {
+    "message": "保存・検索・最近のリンクがひとつの画面に。開くだけでは保存されません。"
+  },
+  "welcomeSave": {
+    "message": "すぐに保存"
+  },
+  "welcomeSaveDesc": {
+    "message": "表示中のページをライブラリに追加します。"
+  },
+  "welcomeUndo": {
+    "message": "保存を取り消す"
+  },
+  "welcomeUndoDesc": {
+    "message": "直前の保存を取り消します（60秒以内）。"
+  },
+  "welcomeJump": {
+    "message": "検索欄に移動"
+  },
+  "welcomeJumpDesc": {
+    "message": "ライブラリ画面で押してください。"
+  },
+  "welcomeDashboardTitle": {
+    "message": "ダッシュボード · アイコンからすぐに開く"
+  },
+  "welcomeDashboardSave": {
+    "message": "表示中のページをワンクリックで保存。追加済みの場合は「保存済み」と表示されます。"
+  },
+  "welcomeDashboardSearch": {
+    "message": "タイトル・サイト・タグ・メモをすぐに検索できます。"
+  },
+  "welcomeDashboardRecent": {
+    "message": "最近保存した5件が表示されます。クリックするとリンクが開きます。"
+  },
+  "welcomeDashboardLibrary": {
+    "message": "ライブラリですべてのリンクを整理できます。"
+  },
+  "welcomeOrganizeTitle": {
+    "message": "整理する · リンクをすぐに見つける"
+  },
+  "welcomeTags": {
+    "message": "タグを追加"
+  },
+  "welcomeTagsDesc": {
+    "message": "リンクにタグを付け、上部のタグボタンで絞り込めます。"
+  },
+  "welcomeSearch": {
+    "message": "検索"
+  },
+  "welcomeSearchDesc": {
+    "message": "タイトル・サイト・タグ・メモをまとめて検索できます。"
+  },
+  "welcomeNotes": {
+    "message": "メモを書く"
+  },
+  "welcomeFolders": {
+    "message": "フォルダ"
+  },
+  "welcomeFoldersDesc": {
+    "message": "リンクをフォルダに分け、左の一覧から開けます。"
+  },
+  "welcomeBackupTitle": {
+    "message": "バックアップ · リンクを安全に保管"
+  },
+  "welcomeLocalOnly": {
+    "message": "このブラウザ内にのみ"
+  },
+  "welcomeExportDesc": {
+    "message": "リンクを1つのファイルに保存します。"
+  },
+  "welcomeImportDesc": {
+    "message": "バックアップファイルからリンクを復元します。"
+  },
+  "welcomeBackupWarning": {
+    "message": "拡張機能を削除すると、リンクも消えることがあります。ときどきバックアップをエクスポートしてください。"
+  },
+  "welcomeGuide": {
+    "message": "使い方"
+  },
+  "welcomeReplay": {
+    "message": "もう一度見る"
+  },
+  "welcomeReplayDesc": {
+    "message": "Clip の使い方をもう一度見る"
+  },
+  "welcomePage": {
+    "message": "$PAGE$ / $TOTAL$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "welcomeChangeShortcuts": {
+    "message": "ショートカットは $LOCATION$ で変更できます。",
+    "placeholders": {
+      "location": {
+        "content": "$1"
+      }
+    }
+  },
+  "welcomeNotesDesc": {
+    "message": "カードの「···」メニューから「$EDIT$」を選びます。",
+    "placeholders": {
+      "edit": {
+        "content": "$1"
+      }
+    }
+  },
+  "welcomeLocalStorage": {
+    "message": "リンクライブラリは $LOCAL$ 保存されます。",
+    "placeholders": {
+      "local": {
+        "content": "$1"
+      }
+    }
+  },
+  "welcomeBackupPath": {
+    "message": "「$SETTINGS$」→「$BACKUP$」→「$ACTION$」",
+    "placeholders": {
+      "settings": {
+        "content": "$1"
+      },
+      "backup": {
+        "content": "$2"
+      },
+      "action": {
+        "content": "$3"
+      }
+    }
+  }
+}

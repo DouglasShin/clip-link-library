@@ -31,7 +31,7 @@
           <button type="button" class="clip-search-clear" id="searchClear" aria-label="__MSG_clearSearch__" hidden><span data-icon="x" data-icon-size="14"></span></button>
           <kbd class="clip-search-kbd" aria-hidden="true">/</kbd>
         </label>
-        <div class="clip-header-actions"><span class="clip-version"></span><button type="button" id="quickTheme" class="clip-tool-button" aria-label="__MSG_toggleTheme__"><span data-icon="sun-moon"></span></button><button type="button" class="clip-add" id="homeSaveBtn"><span data-icon="plus"></span><span>__MSG_saveLinks__</span></button></div>
+        <div class="clip-header-actions"><span class="clip-version"></span><button type="button" id="quickTheme" class="clip-tool-button" aria-label="__MSG_toggleTheme__"><span data-icon="sun-moon"></span></button><button type="button" id="quickSettings" class="clip-tool-button" aria-label="__MSG_settings__" title="__MSG_settings__"><span data-icon="settings"></span></button><button type="button" class="clip-add" id="homeSaveBtn"><span data-icon="plus"></span><span>__MSG_saveLinks__</span></button></div>
       </header>
       <aside class="clip-side" id="sidebar" aria-label="__MSG_libraryNav__"></aside>
       <div class="clip-drawer-backdrop" id="drawerBackdrop"></div>
@@ -181,6 +181,13 @@
       <button type="button" class="clip-theme-option" data-theme-choice="light">__MSG_themeLight__</button>
       <button type="button" class="clip-theme-option" data-theme-choice="dark">__MSG_themeDark__</button>
     </div>
+
+    <label class="clip-form-label" for="homeQuickCount">__MSG_homeQuickCount__</label>
+    <select class="clip-select" id="homeQuickCount">
+      <option value="5">5</option>
+      <option value="10" selected>10</option>
+      <option value="15">15</option>
+    </select>
 
     <span class="clip-form-label">__MSG_backup__</span>
     <div class="clip-set-row">

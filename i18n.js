@@ -1,7 +1,11 @@
 // Shared by the library page and MV3 service worker.
 const BROWSER_LOCALE = chrome.i18n.getUILanguage();
-const UI_LANGUAGE = /^ko(?:-|$)/i.test(BROWSER_LOCALE) ? "ko" : "en";
-const UI_LOCALE = UI_LANGUAGE === "ko" ? "ko-KR" : /^en(?:-|$)/i.test(BROWSER_LOCALE) ? BROWSER_LOCALE : "en";
+const UI_LANGUAGE = /^zh-(?:TW|Hant)(?:-|$)/i.test(BROWSER_LOCALE) ? "zh-TW"
+  : /^zh-(?:CN|Hans)(?:-|$)/i.test(BROWSER_LOCALE) ? "zh-CN"
+  : /^ja(?:-|$)/i.test(BROWSER_LOCALE) ? "ja"
+  : /^ko(?:-|$)/i.test(BROWSER_LOCALE) ? "ko" : "en";
+const UI_LOCALE = UI_LANGUAGE === "ko" ? "ko-KR"
+  : /^en(?:-|$)/i.test(BROWSER_LOCALE) ? BROWSER_LOCALE : UI_LANGUAGE;
 const uiNumber = new Intl.NumberFormat(UI_LOCALE, { useGrouping: UI_LANGUAGE !== "ko" });
 
 function msg(key, ...values){

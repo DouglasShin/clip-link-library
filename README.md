@@ -8,10 +8,12 @@
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="README.ko.md">한국어</a> · <a href="PRIVACY.md">Privacy Policy</a> · <a href="https://ko-fi.com/douglasshin">Support on Ko-fi</a>
+  <a href="https://chromewebstore.google.com/detail/acelojhpglmjjlpiepbmoenjdjnebemj"><b>Chrome Web Store</b></a> · <b>English</b> · <a href="README.ko.md">한국어</a> · <a href="PRIVACY.md">Privacy Policy</a> · <a href="https://ko-fi.com/douglasshin">Support on Ko-fi</a>
 </p>
 
 ---
+
+<p align="center"><a href="https://douglasshin.github.io/clip/"><img src="docs/video/intro-en.png" width="760" alt="Watch the 36-second intro video"></a><br><a href="https://douglasshin.github.io/clip/">▶ Watch the 36-second intro</a></p>
 
 <p align="center"><img src="docs/screenshots/en/2_dashboard.png" width="760" alt="Dashboard"></p>
 
@@ -22,8 +24,8 @@
 - **Titles and thumbnails fill in automatically**, and titles you edit yourself are never overwritten.
 - **Organize your way** — tags, folders, notes, favorites, card or list view, filters by date, tag and type.
 - **Overview page** — up to 6 pinned top sites, recent websites and videos, and unread links resurfaced.
-- **Welcome tour** — a 4-step guide on first install. Replay it anytime from Settings.
-- **Light / dark / system theme**, English and Korean UI (follows your browser language).
+- **Welcome tour** — a 4-step guide on first install. Replay it anytime from Settings (the gear at the top of the library).
+- **Light / dark / system theme**, UI in English, Korean, Japanese, and Chinese (Simplified and Traditional), following your browser language.
 - **Backups** — export and import everything as a JSON file. Clip keeps up to 3 restore points before each import.
 
 <table>
@@ -35,7 +37,9 @@
 
 ## Install
 
-Clip is being prepared for the Chrome Web Store. Until then, you can install it manually:
+Install Clip from the **[Chrome Web Store](https://chromewebstore.google.com/detail/acelojhpglmjjlpiepbmoenjdjnebemj)**. Store installs update automatically.
+
+To install it manually instead:
 
 1. Download this repository (**Code → Download ZIP**) and unzip it.
 2. Open `chrome://extensions` in Chrome.
